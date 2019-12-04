@@ -1,0 +1,137 @@
+= SUSE Manager Documentation Wiki
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+:develop: false
+
+
+
+== Welcome!
+
+This is the official wiki for SUSE Manager documentation.
+
+
+
+== Our Toolchain
+
+We use a combination of the following tools to publish and build our documentation:
+
+link:https://asciidoctor.org/[Asciidoctor] A fast text processor and publishing toolchain for converting AsciiDoc to HTML5, DocBook and more.
+
+link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] Asciidoctor PDF is a native PDF converter for AsciiDoc.
+
+link:https://antora.org/[Antora] The multi-repository documentation site generator.
+
+
+
+=== Setup and Build (Manual Method)
+
+Want to help improve our documentation? The following guides will get your development environment up and running:
+
+.**Procedure: Setup The Toolchain**
+. link:wiki/setup-ruby-and-rbenv[Setup rbenv and Ruby]
++
+Easily manage your Ruby versions and gems with rbenv
+
+. link:wiki/install-nvm[Install NVM]
++
+Easily manage your node package versions with the Node Version Manager.
+
+. link:wiki/install-antora[Install Antora]
++
+Upstream  tool for generating our static HTML documentation pages.
+
+. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor Gems]
++
+Upstream gems for our adoc and pdf outputs.
+
+. link:wiki/building-documentation[How to Build Docs]
++
+How to build our docs, tips and some gotchas.
+
+. link:wiki/optional-tools[Optional Tools]
++ 
+List of optional tools that work with our toolchain.
+
+
+// Commented out this block until lunrjs is included in upstream.
+ifeval::[{develop} == true]
+=== Setup and Build Alternative Method (Coming soon)
+
+You can skip the above installation path and use docker.
+This simplifies setup but this option will remain unavailable until lunrjs is integrated into the upstream docker containers. Coming soon! (I do not want to maintain containers.)
+For the docker installation you only need docker and the upstream **antora** and **asciidoctor** images pulled from docker hub.
+
+.**Procedure: Configuring Docker with Antora and Asciidoctor**
+. link:wiki/setup-docker-for-antora[Setup Docker for Antora]
+
+endif::[]
+
+=== Having Trouble?
+
+* link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
+
+
+
+=== Publishing Content
+
+Publish documentation to our end points.
+
+* link:wiki/publishing-to-obs[Publishing to OBS]
+
+* link:wiki/publishing-to-enterprise-endpoints[Publishing Enterprise Documentation]
+
+* link:wiki/publishing-to-master-branches-on-github-pages[Publishing on Github Pages]
+
+
+
+== Contributing
+
+.Word Usage Guide:
+
+* link:wiki/wug[Word Usage Guide]
+
+.Markup and Syntax Guide:
+
+* link:wiki/markup-syntax[Asciidoc Markup & Syntax Guide]
+
+.AsciiDoctor Guides:
+
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[Asciidoc Syntax Quick Reference]
+
+* link:https://asciidoctor.org/docs/asciidoc-writers-guide/[Asciidoctor Writer's Guide]
+
+* link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
+
+
+
+== Latest Projects
+
+* link:wiki/Reference-Guide-Updates[Reference Guide] In progress, November 2019
+* link:wiki/branding-guide[Branding Guide - In progress July 23, 2019]
+* link:wiki/information-architecture-index[Information Architecture Rework __2018 - 2019__]
+* link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
+
+
+
+
+== Resources
+
+* link:http://yaml.org/[YAML Documentation]
+
+* link:https://docs.travis-ci.com/user/getting-started/[TravisCI Documentation]
+
+* link:https://www.algolia.com/doc/[Algolia Documenation]

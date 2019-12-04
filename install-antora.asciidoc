@@ -1,0 +1,51 @@
+= Assumptions
+
+__Excerpts from Antora docs__
+
+To generate and publish documentation sites with Antora, you need the Antora command line interface (CLI) and an Antora site generator pipeline.
+
+Assumptions::
+
+* You’ve installed an active Node LTS release on your Linux, Windows, or macOS machine using NVM.
+
+On this page, you’ll learn::
+
+* How to install Antora globally. with the *-g* option. (recommended)
+
+* How to install the Antora CLI
+
+* How to install the **antora-site-generator-lunr**. This generator will simultaneously create a lunr.js index for use with search and generate the HTML pages for our docs.
+
+
+== Install Antora globally using npm
+
+To install the Antora CLI and the default site generator packages globally, open a terminal and type:
+
+----
+npm i -g @antora/cli@2.0 @antora/site-generator-default@2.0
+----
+
+Verify the antora command is available on your PATH by running:
+
+----
+antora version
+----
+
+== Install antora-site-generator-lunr
+
+When you run **make antora-suma** or **make antora-uyuni** this module builds a lunrjs index for use with search along side the static site that is generated.
+
+----
+npm i -g antora-site-generator-lunr
+----
+
+
+This module is maintained by upstream __Dan Allen__ and __Guillaume Grossetie__.
+For more information:
+
+* https://github.com/Mogztter/antora-site-generator-lunr
+
+* https://github.com/Mogztter/antora-lunr
+
+
+Continue by installing link:install-asciidoctor-and-pdf[Asciidoctor and Asciidoctor PDF]

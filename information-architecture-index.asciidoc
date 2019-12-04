@@ -1,0 +1,27 @@
+[information-arch]
+= Information Architecture
+
+[process-and-planning]
+== Process and Planning
+
+link:IA-Project---Phase-I---Information-Plan[Phase I Information Plan ]
+
+link:IA-Project---Phase-II---Content-Specification[Phase II Content Specification]
+
+link:IA-Project---Phase-III---Development[Phase III Development]
+
+link:IA-Project---Phase-IV---Implementation[Phase IV Implementation]
+
+link:IA-Project---Phase-V---Evaluation[Phase V Evaluation]
+
+
+[interviews]
+== Interviews with SMEs
+
+link:IA-Project---Interviews---Interview-1[Interview 1]
+
+link:IA-Project---Interviews---Interview-2[Interview 2]
+
+link:IA-Project---Interviews---Interview-3[Interview 3]
+
+

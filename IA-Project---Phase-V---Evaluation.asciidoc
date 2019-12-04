@@ -1,0 +1,42 @@
+= Phase V - Evaluation
+Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname: SUSE Manager
+:imagesdir: ./images/
+:toclevels: 5
+:sectnums:
+:sectanchors:
+:sectlinks:
+
+== Evaluation
+
+[quote]
+____
+The project wrap-up report should be a complete record of the project milestones as they were actually achieved in comparison with how the were planned.
+____
+
+=== What Went Right
+
+=== What Went Wrong
+
+=== How to Build on the Actions that Led to Success
+
+=== How to Change the Actions that Caused Problems or Failures
+
+=== Questions to Ask
+
+* Did we do what we said we would do?
+* Did the scope of the project change?
+* Did the final product resemble the one we initially described?
+* Did the project dependencies remain the same?
+* Was the original schedule maintained?
+* Did the original estimates remain accurate?
+* Did the staff remain the same (and sane) throughout the project?

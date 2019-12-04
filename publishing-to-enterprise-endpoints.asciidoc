@@ -1,0 +1,11 @@
+= Publishing to Enterprise Endpoints
+
+The following documents will walk you through publishing to our Enterprise endpoint.
+
+Our enterprise endpoint is located at: link:https://www.suse.com/documentation/suse-manager-4/index.html[www.suse.com].
+
+link:wiki/Online-Documentation-Update[How to Update SUSE Manager Online Documentation]
+
+link:wiki/Publishing-API-Documentation-Online[How to Update SUSE Manager API Documentation]
+
+link:wiki/Publishing-Release-Notes[How to Publish Release Notes (Uyuni/SUMA)]

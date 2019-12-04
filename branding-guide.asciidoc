@@ -1,0 +1,157 @@
+= SUSE Manager and Uyuni Branding
+:toc:
+:imagesdir: images
+:linkattrs: true
+:sectlinks: true
+:icons: font
+:experimental: true
+
+This project aims to cleanup the collection of UIs that accumulated during development of our outputs.
+This cleanup will reduce our maintenance efforts and remove redundancy.
+
+Disclaimer:: This is a work in progress. Theoretically you should see this move from pure chaos to a thing of beauty.
+
+== Goals
+
+The following two goals should be met:
+
+* A base default UI that works across all of our outputs (antora-default)
+
+* Supplemental UI configurations that can be called in our Antora **uyuni-site.yml** and **suma-site.yml** files for our endpoints
+
+.**The current Directory Structure**
+image::branding-dirs.png[]
+
+
+
+== Branding Folder Structure
+
+branding/::
+Branding contains all files and configurations for our documentation outputs.
+
+
+
+=== Default Antora UI
+
+branding/default-ui/::
+Default base Antora user interface. Use one of the following depending on your end point in **suma-site.yml** for SUSE Manager or in **uyuni-site.yml** for Uyuni:
+
+suma/:::
+* suma-susecom.zip
+* suma-product.zip
+
+uyuni/:::
+* uyuni-default.zip
+* uyuni-primary.zip
+
+For example:::
++
+.**suma-site.yml**
+----
+ui:
+  # specify the default UI here
+  bundle:
+    url: ./branding/default-ui/suma/suma-product.zip
+----
+
+
+
+
+
+=== PDF Branding
+
+branding/pdf/::
+Asciidoctor-pdf theme resources. This directory contains the configurations for our pdf outputs.
+
+entities.adoc:::
+SUSE entities used by Ascidoctor-pdf during the build process.
+
+fonts/:::
+Fonts Used when building PDF's. Fonts are specified in our **theme.yml** files along with other block specific settings.
+
+themes/:::
+
+* **suma-theme.yml** __SUMA PDF theme configuration file__
+* **suma-draft-theme.yml** __SUMA draft PDF theme configuration file__
+* **uyuni-theme.yml** __UYUNI PDF theme configuration file__
+* **uyuni-draft-theme.yml** __UYUNI draft PDF theme configuration file__
+
+images/:::
+PDF cover images and logos for branding.
+
+
+=== Supplemental UI  Product Configurations
+branding/supplemental-ui/::
+Contains user interface configurations for our various antora outputs.
+
+
+
+==== Uyuni Supplemental UI Configuration
+uyuni/::
+You need to specify a Uyuni user interface Configuration **value** before building in **uyuni-site.yml** under the **supplemental_files** key.
+The following Uyuni user interface configurations are available:
+
+ * `uyuni-github/` Master branch uyuni-project published to gh-pages
+ * `uyuni-webui/` Master branch uyuni-project published to Uyuni WebUI
+ * `uyuni-depreciated/` Master branch uyuni-project published to gh-pages will be depreciated in favor of the new UI. **should be used until landing page update**
++
+
+For example:
++
+.**uyuni-site.yml**
+----
+# Specify the supplemental UI here
+supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-depreciated
+----
+
+
+==== SUMA Supplemental UI Configuration
+
+suma/::
+You need to specify a SUMA user interface Configuration **value** before building in **suma-site.yml** under the **supplemental_files** key.
+The following SUMA user interface configurations are available:
+
+* `suma-github/` Used for publishing the master branch of **doc-susemanager** published to gh-pages (__Represents nightly develop/head with draft watermark__)
+* `suma-webui/` Used for SUSE Manager WebUI with **lunr.js enabled for local search**. (__Frozen and tagged doc release__)
+* `suma-susecom/` Used for SUSE.com documentation (__Frozen and tagged doc release__)
++
+
+For example:
++
+.**suma-site.yml**
+----
+# Specify the supplemental UI here
+supplemental_files: ./branding/supplemental-ui/suma/suma-webui
+----
+
+Make the required changes for the production output **only in your suma-site.yml or uyuni-site.yml** file then push to master. Antora will build off the remote repository and create a sitemap.xml file for our search.
+
+
+
+== Uyuni Branding Example
+
+Using **uyuni-primary.zip** (based on the antora-default ui) with **uyuni-webui** supplemental files should provide you with the following theme:
+
+.Expected Output for Uyuni Branding
+image::uyuni-branding.png[]
+
+
+
+== SUMA Branding Example
+
+Using **suma-susecom.zip** (based on the antora-default ui) with **suma-susecom** supplemental files will provide you with the following theme:
+
+.Expected Output for SUSE.com Branding
+image::susecom-branding.png[]
+
+
+
+
+
+
+
+
+
+
+
+

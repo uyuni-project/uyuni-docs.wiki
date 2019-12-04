@@ -1,0 +1,56 @@
+= Install Asciidoctor and Asciidoctor PDF Gems
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+
+
+This guide will help you install the gems required to build documents from *adoc* sources in a local environment via *asciidoctor* or to build PDF documents from local sources via the *asciidoctor-pdf* gem.
+
+Now that you have link:setup-ruby-and-rbenv[Ruby and rbev installed] you can proceed with installation of **asciidoctor** and **asciidoctor-pdf**. __We have also included support packages for various syntax highlighting options__:
+
+== Installing Asciidoctor Gem
+
+
+Install Asciidoctor:
+
+----
+gem install asciidoctor
+----
+
+== Installing Asciidoctor PDF
+
+Install Asciidoctor PDF:
+
+----
+gem install asciidoctor-pdf -v 1.5.0.beta.2
+----
+
+== Installing Support Packages
+
+Install support packages:
+
+----
+gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
+----
+
+
+Now that the primary build tools are installed and setup lets build the docs. link:building-documentation[Building the Docs!]
+
+
+
+
+
+
+

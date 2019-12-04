@@ -1,0 +1,48 @@
+= Building Documentation
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+== Introduction
+
+[NOTE]
+====
+These pages are in progress. Keep an eye on them!
+====
+
+From this page you will find an overview of our build process and resources for building and publishing our outputs.
+
+Starting Assumptions::
+* **You have setup our toolchain**
+* **You have cloned the doc-susemanager repository (master branch)**
+
+
+
+== Overview and Guides
+
+* link:antora-playbook[Our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
+
+* link:component-descriptor[Our Component Descriptor] - (antora.yml)
+
+* link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
+
+* link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, API, Publishing)
+
+
+
+
+
+

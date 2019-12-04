@@ -1,0 +1,27 @@
+= Publishing to OBS
+Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+
+
+We package our documentation in **RPM format using OBS**. You will need to have OBS installed and configured locally on your system and have an account with SUSE Dev team.
+
+link:configuring-obs-for-packaging[How to Configure OBS for Packaging on a Local Machine]
+
+link:Docs-Package-Update[How to Update SUMA Packages on OBS]
+
+link:Docs-Package-Update-Uyuni[How to Update Uyuni Packages on OBS]

@@ -1,0 +1,30 @@
+= Publishing to Master Branches on Github Pages
+Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+
+
+We produce documentation sources for two additional endpoints using **Github Pages**.
+
+
+
+{productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[uyuni-docs].
+{productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[doc-susemanager]
+
+link:wiki/github-pages-update-uyuni[How to Update Uyuni Documentation on Github Pages]
+
+link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
