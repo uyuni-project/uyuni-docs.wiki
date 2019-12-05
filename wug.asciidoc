@@ -289,6 +289,21 @@ Use ``proxy`` or ``SUSE Manager Proxy`` instead.
 While a proxy is technically a proxy server, it is much clearer to have a ``SUSE Manager Proxy`` and a ``SUSE Manager Server`` as two distinct things.
 
 
+=== Upgrade/Update/Migrate
+
+Upgrade: Replace software with a newer (probably major) version of the same software. 
+This will probably involve some downtime, and could take minutes or hours. 
+For example: I upgrade SUMA 3.2 to SUMA 4.0.
+
+Update: Replace software with a newer (probably minor) version of the same software. 
+This will not require downtime, and could take seconds or minutes. 
+For example: I update my clients by using the package manager to check for new versions of installed software.
+
+Migrate: Move data, applications, or software to a new program, platform, or environment. 
+This will require downtime, requires planning, and could take many hours. 
+For example: I migrate the data in my database from MariaDB to PostgreSQL.
+
+
 === Utilize
 
 Do not use.
