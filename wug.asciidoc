@@ -321,3 +321,10 @@ Do not ``Click on``.
 * ``Select`` an item in a menu
 * ``Deselect`` an item in a menu
 * ``Navigate`` to a page or location in a graphical user interface
+
+
+=== Will
+
+Avoid where possible.
+The word ``will`` usually indicates that you are writing in future tense, rather than present tense.
+Instead of ``When you click the [Save] button, a dialog will appear``, use ``Click the [save] button, a dialog appears``, or ``Click [Save] to see the dialog``.
