@@ -52,7 +52,7 @@ The above command will install the latest version of the latest Node LTS release
 To set the latest version of Node as the default for any new terminal, type:
 
 ----
-$ nvm alias default 10
+$ nvm alias default 12
 ----
 
 Now that you have Node set up, you can link:install-antora[Install Antora].
