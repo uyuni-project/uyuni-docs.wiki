@@ -8,11 +8,11 @@ To install or update NVM, you can use the install script using cURL or Wget:
 
 .**Using Curl**
 ----
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 ----
 .**Using Wget**
 ----
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+wget -qO- wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 ----
 
 Next, apply the changes that the nvm installer did to your ~/.bashrc file to your current shell session:
