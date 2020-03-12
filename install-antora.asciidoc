@@ -22,7 +22,7 @@ On this page, you’ll learn::
 To install the Antora CLI and the default site generator packages globally, open a terminal and type:
 
 ----
-npm i -g @antora/cli@2.0 @antora/site-generator-default@2.0
+npm i -g @antora/cli@2.2 @antora/site-generator-default@2.2
 ----
 
 Verify the antora command is available on your PATH by running:
