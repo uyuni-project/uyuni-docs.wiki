@@ -34,7 +34,7 @@ gem install asciidoctor
 Install Asciidoctor PDF:
 
 ----
-gem install asciidoctor-pdf -v 1.5.0.alpha.6 --pre
+gem install asciidoctor-pdf --pre
 ----
 
 == Installing Support Packages
