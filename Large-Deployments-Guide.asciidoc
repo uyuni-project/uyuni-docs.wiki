@@ -35,9 +35,10 @@ This draft Information Plan is to determine if a new "Large Deployment Guide" c
 
 == Project Plan
 
-----
+[quote]
+____
 The Project Plan takes the creative ideas of the Information Plan and sets a course for their development ... A Project Plan that carefully specifies what can be built in the allotted time and at the designated level of quality removes some of the risk.
-----
+____
 
 === Estimate of Scope and Complexity
 
