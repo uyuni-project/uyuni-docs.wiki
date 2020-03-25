@@ -56,9 +56,9 @@ There is also some planned content around monitoring large scale installations w
 ** (Ask Moio for more?)
 * Using multiple Servers to manage large scale deployments (Hub)
 ** Installation
-￼** Using the API
-￼** Namespaces
-￼** Authentication modes
+** Using the API
+** Namespaces
+** Authentication modes
 * Managing large scale deployments in a Retail environment 
 ** Basic overview, link to SMR Guide
 * Tuning large scale installations (Salt Guide)
