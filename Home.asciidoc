@@ -124,7 +124,7 @@ Publish documentation to our end points.
 * link:wiki/branding-guide[Branding Guide] - In progress, March 2020
 * link:wiki/information-architecture-index[Information Architecture Rework] Completed, 2018 - 2019
 * link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
-* link:wiki/large-deployments[Large Deployments Guide] Drafting, March 2020
+* link:wiki/large-deployments-guide[Large Deployments Guide] Drafting, March 2020
 
 
 
