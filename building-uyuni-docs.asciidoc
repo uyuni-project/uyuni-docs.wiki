@@ -282,6 +282,13 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 ----
 +
 
+. Update the spec version in both **uyuni-docs_en.spec** and **uyuni-doc-indexes.spec**:
++
+----
+Version:        2020.04
+----
++
+
 . Checkin the changes:
 +
 ----
