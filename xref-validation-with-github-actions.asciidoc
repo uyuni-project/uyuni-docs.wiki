@@ -1,4 +1,4 @@
-= Using Xref Validation with Antora in Github Actions
+= Using XREF Validation with Antora in Github Actions
 
 Documenting conversation on antora gitter for using xref validation in our github actions:
 
