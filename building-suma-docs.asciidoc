@@ -161,6 +161,7 @@ site:
 
 . Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
 +
+
 ----
     productname: 'SUSE Manager'
     productnumber: '4.1'
@@ -175,8 +176,8 @@ site:
 ----
 +
 
-. Check the following attributes in the `/branding/pdf/entities.adoc` ensuring the file version numbers are correct:
- +
+. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
++
 
 ----
 :smrproductnumber: 4.1
