@@ -159,6 +159,36 @@ site:
 ----
 +
 
+. Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
++
+----
+    productname: 'SUSE Manager'
+    productnumber: '4.1'
+    docversion: '4.1'
+    minorversion402: '4.0.2'
+    saltversion: 3000
+    sles-version: 15
+    sp-version: SP2 #use for normal text
+    sp-vert: sp2 #use for terminal block
+    sp-version-l: sp1
+    smrproductnumber: 4.1
+----
++
+
+. Check the following attributes in the `/branding/pdf/entities.adoc` ensuring the file version numbers are correct:
+ +
+
+----
+:smrproductnumber: 4.1
+:productnumber: 4.1
+:docversion: 4.1
+:saltversion: 3000
+:sles-version: 15
+:sp-version: SP2
+:sp-version-l: sp2
+----
++
+
 . Under the *content.sources* key comment out the local key, you want to build from the remote:
 +
 
