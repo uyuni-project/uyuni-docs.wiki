@@ -278,6 +278,7 @@ cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
 osc vc susemanager-docs_en.changes
 ----
++
 Copy the changes from the .changelog file under the timestamp, and save.
 It should look something like this:
 +
@@ -298,6 +299,7 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 
 ----
 . Repeat for the other file:
++
 ----
 osc vc susemanager-doc-indexes.changes
 ----
