@@ -135,8 +135,13 @@ For more information on setting up OBS see the link:https://en.opensuse.org/open
 === Preparing to Package
 
 .**Procedure: Packaging SUMA Docs**
-
-. From your local git checkout of doc-susemanager *modify* your *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI since the files are stored locally.
+. Create a new branch from master for this release, and push it:
++
+----
+git checkout -b manager-x.y-betax
+git push
+----
+. From your local git checkout of uyuni-docs *modify* your *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI since the files are stored locally.
 +
 [source, yaml]
 ----
@@ -190,7 +195,7 @@ site:
 ----
 +
 
-. Under the *content.sources* key comment out the local key, you want to build from the remote:
+. In the ``suma-site.yml`` file, under the *content.sources* key comment out the local key, you want to build from the remote:
 +
 
 [source, yaml]
@@ -202,7 +207,7 @@ content:
   #- url: .
 
   # Uncomment to build from the remote github repository.
-  - url: https://github.com/SUSE/doc-susemanager.git
+  - url: https://github.com/uyuni-project/uyuni-docs.git
 
     # To build locally ensure you have your current local branch listed.
     branches:
@@ -250,12 +255,6 @@ OBS_USER=lbrindley
 ----
 Add for Head:
 OBS_REPO=Devel:Galaxy:Manager:Head
-
-Add for 3.0
-OBS_REPO=Devel:Galaxy:Manager:3.0
-
-Add for 3.1
-OBS_REPO=Devel:Galaxy:Manager:3.1
 ----
 
 . Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build):
@@ -263,7 +262,9 @@ OBS_REPO=Devel:Galaxy:Manager:3.1
 ----
 osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 ----
-
++
+If this fails with a 404, go to the internal IBS site and log in, then try again.
++ 
 . Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
 
 . Change into the OBS checkout dir:
@@ -272,19 +273,13 @@ osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
 
-. Make a new version change before checkin. You need to have the exact same changes in two files:
-+
-----
-susemanager-docs_en.changes
-susemanager-doc-indexes.changes
-----
-+
-
-I usually make the changes to one then copy them to the other file. They must have the same timestamps see the examples below:
+. Create the changes files. You need to have the exact same changes in two files, called ``susemanager-docs_en.changes`` and ``susemanager-doc-indexes.changes``.
 +
 ----
 osc vc susemanager-docs_en.changes
 ----
+Copy the changes from the .changelog file under the timestamp, and save.
+It should look something like this:
 +
 .*susemanager-docs_en.changes*
 ----
@@ -302,14 +297,13 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 -------------------------------------------------------------------
 
 ----
-+
-Make an exact copy of your changes above including white space and add them to the doc indexes.
-+
+. Repeat for the other file:
 ----
 osc vc susemanager-doc-indexes.changes
 ----
 +
-
+Make sure the changes are exactly the same:
++
 .*susemanager-doc-indexes.changes*
 ----
 
@@ -328,13 +322,13 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 ----
 +
 
-. Checkin the changes:
+. Check in the changes. This will also start the build:
 +
 ----
 osc ci -m "update"
 ----
 
-. You can check the build results in your home project; e.g. with:
+. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
 +
 ----
 osc pr
