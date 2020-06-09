@@ -333,8 +333,17 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 - Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
-
 ----
++
+For Uyuni, you also need to add the release number as the top entry in both files, like this:
++
+----
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
+
+- Version 2020.06
+- Updated wording for prometheus section
+----
+
 . Repeat for the other file:
 +
 ----
@@ -347,25 +356,18 @@ Or:
 osc vc uyuni-doc-indexes.changes
 ----
 +
-Make sure the changes are exactly the same:
+Make sure the changes are exactly the same!
+
+. For Uyuni, you also need to update the version number in the .spec files.
+Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
 +
-.*susemanager-doc-indexes.changes*
 ----
-
--------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
-
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
-
--------------------------------------------------------------------
-
+Name:           uyuni-doc-indexes
+Version:        2020.06
+Release:        0
 ----
 +
+Save the files.
 
 . Check in the changes. This will also start the build:
 +
