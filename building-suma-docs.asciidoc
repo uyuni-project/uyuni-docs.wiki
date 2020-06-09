@@ -236,10 +236,18 @@ ui:
   supplemental_files: ./branding/supplemental-ui/suma/suma-webui
 ----
 
-. Build the OBS packages:
+. Build the OBS packages.
++
+For SUSE Manager:
 +
 ----
 make obs-packages-suma
+----
++
+For Uyuni:
++
+----
+make obs-packages-uyuni
 ----
 
 . Now that you have the packages built configure your environment variables for OBS on the CLI:
@@ -250,33 +258,62 @@ OBS_USER=jcayouette
 OBS_USER=lbrindley
 ----
 
-. Add the target repo, in most cases this will be Head:
+. Add the target repo.
++
+For SUSE Manager:
 +
 ----
-Add for Head:
 OBS_REPO=Devel:Galaxy:Manager:Head
 ----
++
+For Uyuni:
++
+----
+OBS_REPO=systemsmanagement:Uyuni:Master
+----
 
-. Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build):
+. Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build).
++
+For SUSE Manager:
 +
 ----
 osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 ----
 +
-If this fails with a 404, go to the internal IBS site and log in, then try again.
+For Uyuni:
++
+----
+osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
+----
++
+If this fails with a 404, go to the IBS (for SUMA) or the OBS (for Uyuni) site and log in, then try again.
 + 
-. Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
+. Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* or *home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en*
 
 . Change into the OBS checkout dir:
 +
 ----
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
++
+Or:
++
+----
+cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
+----
 
-. Create the changes files. You need to have the exact same changes in two files, called ``susemanager-docs_en.changes`` and ``susemanager-doc-indexes.changes``.
+. Create the changes files. You need to have the exact same changes in two files.
+For SUSE Manager, they are called ``susemanager-docs_en.changes`` and ``susemanager-doc-indexes.changes``.
+For Uyuni, they are called ``uyuni-docs_en.changes`` and ``uyuni-doc-indexes.changes``
 +
 ----
 osc vc susemanager-docs_en.changes
+----
++
+Or:
++
+----
+osc vc uyuni-docs_en.changes
 ----
 +
 Copy the changes from the .changelog file under the timestamp, and save.
@@ -302,6 +339,12 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 +
 ----
 osc vc susemanager-doc-indexes.changes
+----
++
+Or:
++
+----
+osc vc uyuni-doc-indexes.changes
 ----
 +
 Make sure the changes are exactly the same:
@@ -342,7 +385,6 @@ osc pr
 osc sr -m 'update'
 ----
 
-This completes publishing on OBS.
 
 
 == Publishing Documentation
