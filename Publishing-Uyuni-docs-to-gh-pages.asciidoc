@@ -1,0 +1,58 @@
+= Publishing Uyuni Docs
+Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+:table-stripes: none
+
+You must have already built the Uyuni docs.
+Copy the build directory  to a different directory so you don't accidentally delete it.
+
+
+
+.Procedure: Publishing Uyuni docs to gh-pages
+. Delete your current working copy of ``uyuni-docs`` out of your workspace.
+. Clone a fresh copy of the repo:
++
+----
+git clone https://github.com/uyuni-project/uyuni-docs.git
+----
+. Change back into the ``uyuni-docs`` directory:
++
+----
+cd uyuni-docs/
+----
+. Check out the ``gh-pages`` branch:
++
+----
+git checkout gh-pages
+----
++
+If you check the contents of the directory now, you will see it doesn't have the full repo contents, it only has the contents of a ``/build`` directory.
+. Check out a new branch called ``yyyy.mm-updates-username`` (or similar):
++
+----
+git checkout -b 2020.06-updates-lbrindley
+----
+. Copy the contents of the ``/build`` directory you saved locally into the ``uyuni-docs`` directory.
+. Commit the updated build files:
++
+----
+git add .
+git commit -m "updated build files"
+git push --set-upstream origin 2020.06-updates-lbrindley
+----
+. Go to the Github WebUI and create the PR.
+Ensure you compare back to ``gh-pages``.
