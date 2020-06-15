@@ -56,3 +56,5 @@ git push --set-upstream origin 2020.06-updates-lbrindley
 ----
 . Go to the Github WebUI and create the PR.
 Ensure you compare back to ``gh-pages``.
+
+*DO NOT MERGE THE PR*. Julio will merge when he's ready.
