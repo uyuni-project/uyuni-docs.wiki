@@ -25,6 +25,5 @@ We produce documentation sources for two additional endpoints using **Github Pag
 {productname2} is our open source project located at link:https://github.com/uyuni-project/uyuni-docs[uyuni-docs].
 {productname1} is our enterprise project located at link:https://github.com/SUSE/doc-susemanager[doc-susemanager]
 
-link:wiki/Publishing-Uyuni-docs-to-gh-pages[How to Update Uyuni Documentation on Github Pages]
-
+https://github.com/uyuni-project/uyuni-docs/wiki/Publishing-Uyuni-docs-to-gh-pages
 link:wiki/github-pages-update-suma[How to Update SUSE Manager Development Documentation on Github Pages]
