@@ -16,7 +16,7 @@ unrpm -v spacewalk-java-apidoc-sources-4.0.21-1.1.noarch.rpm
 ```
 daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
      -m usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml \
-     pdf`
+     pdf
 ```
 * Copy the PDF to gitlab's `external-tree` directory and ping the docserv maintainers (Stefan, Frank).
 
