@@ -4,9 +4,10 @@
 1. [Setup rbenv and Ruby](setup-ruby-and-rbenv)    
 2. [Install nvm](install-nvm)
 3. [Install Antora](install-antora)
-4. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)           
-5. [Building the Docs](building-documentation)
-6. [Optional Tools](optional-tools)    
+4. [Install Asciidoctor Gems](install-asciidoctor-and-pdf)
+5. [Install po4a](install-po4a)           
+6. [Building the Docs](building-documentation)
+7. [Optional Tools](optional-tools)    
 
 **How to Publish**      
 [Publish to OBS](publishing-to-obs)    
