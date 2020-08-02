@@ -58,7 +58,7 @@ Upstream  tool for generating our static HTML documentation pages.
 +
 Upstream gems for our adoc and pdf outputs.
 
-. lilnk:wiki/install-po4a[Install po4a]
+. link:wiki/install-po4a[Install po4a]
 +
 We use po4a to convert docs to gettext and back for translation.
 
