@@ -94,7 +94,6 @@ This can also be problematic on printed documents, or in places where internet a
 Instead, use ``See the Example site link:http://example.com[].``
 
 
-
 === Headings
 
 Use title case for all headings:
@@ -123,7 +122,7 @@ For example: ``Install SUSE Manager``, or ``Configure the Client``.
 Procedure titles should always begin with a gerund.
 For example, ``Installing SUSE Manager``, or ``Configuring the Client``.
 
-Use present continuous tense for procedure titles (the action is happening now, and will continue into the future). 
+Use present continuous tense for procedure titles (the action is happening now, and will continue into the future).
 
 
 ==== Process or Procedure
@@ -218,6 +217,52 @@ However, if you have one full sentence in a list, put a period at the end of eve
 
 
 
+=== Time and Date
+
+How times and dates are expressed can vary greatly between regions.
+For example, 9/7 can mean either 9 July, or 7 September.
+To reduce ambiguity, we use a simplified version of the ISO time and date standard, and adhere to the punctuation rules defined in the Chicago Guide.
+
+Examples:
+
+[cols="1,1,1", options="header"]
+|===
+
+| Period
+| Syntax
+| Example
+
+| Year
+| YYYY
+| 2020
+
+| Year and month
+| YYYY-MM
+| 2020-08
+
+| Complete date
+| YYYY-MM-DD
+| 2020-08-13
+
+| Date and time (hours and minutes)
+| YYYY-MM-DD hhmm
+| 2020-08-13 1419
+
+| Time (hours and minutes) and a timezone
+| hhmm TZ
+| 1419 AEST
+
+| Time (hours and minutes) and a time offset
+| hhmm UTC+/-H
+| 1419 UTC+10
+
+|===
+
+
+If unsure, default to ISO{nbsp}8601: https://www.iso.org/iso-8601-date-and-time-format.html.
+
+
+
 == Word Usage
 
 // Keep this list in alphabetical order!
@@ -291,16 +336,16 @@ While a proxy is technically a proxy server, it is much clearer to have a ``SUSE
 
 === Upgrade/Update/Migrate
 
-Upgrade: Replace software with a newer (probably major) version of the same software. 
-This will probably involve some downtime, and could take minutes or hours. 
+Upgrade: Replace software with a newer (probably major) version of the same software.
+This will probably involve some downtime, and could take minutes or hours.
 For example: I upgrade SUMA 3.2 to SUMA 4.0.
 
-Update: Replace software with a newer (probably minor) version of the same software. 
-This will not require downtime, and could take seconds or minutes. 
+Update: Replace software with a newer (probably minor) version of the same software.
+This will not require downtime, and could take seconds or minutes.
 For example: I update my clients by using the package manager to check for new versions of installed software.
 
-Migrate: Move data, applications, or software to a new program, platform, or environment. 
-This will require downtime, requires planning, and could take many hours. 
+Migrate: Move data, applications, or software to a new program, platform, or environment.
+This will require downtime, requires planning, and could take many hours.
 For example: I migrate the data in my database from MariaDB to PostgreSQL.
 
 
