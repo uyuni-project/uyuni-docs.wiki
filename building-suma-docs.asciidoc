@@ -360,7 +360,7 @@ osc vc uyuni-doc-indexes.changes
 ----
 +
 Make sure the changes are exactly the same!
-The changes files must be located in the /home:lbrindley:branches:Devel:Galaxy:Manager:X.Y/susemanager-docs_en/ directory, along with the package files you created earlier.
+The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
 . For Uyuni, you also need to update the version number in the .spec files.
 Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
