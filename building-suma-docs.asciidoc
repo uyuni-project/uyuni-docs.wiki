@@ -259,8 +259,11 @@ OBS_USER=lbrindley
 ----
 
 . Add the target repo.
+For SUMA point releases, this will be `Devel:Galaxy:Manager:X.Y`.
+For SUMA alpha and beta releases, use `Devel:Galaxy:Manager:Head`.
+For Uyuni, use `systemsmanagement:Uyuni:Master`.
 +
-For SUSE Manager:
+For example:
 +
 ----
 OBS_REPO=Devel:Galaxy:Manager:Head
@@ -357,6 +360,7 @@ osc vc uyuni-doc-indexes.changes
 ----
 +
 Make sure the changes are exactly the same!
+The changes files must be located in the /home:lbrindley:branches:Devel:Galaxy:Manager:X.Y/susemanager-docs_en/ directory, along with the package files you created earlier.
 
 . For Uyuni, you also need to update the version number in the .spec files.
 Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
@@ -380,7 +384,9 @@ osc ci -m "update"
 ----
 osc pr
 ----
-
++
+Alternatively, you can go to the OBS or IBS site to watch progress.
+ 
 . Once you are certain doc packages are building properly on OBS submit an service request to Julio (If everything looks good he will accept and the docs will be included in the new RPM's.):
 +
 ----
