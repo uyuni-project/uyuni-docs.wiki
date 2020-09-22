@@ -77,6 +77,7 @@ Prioritize work in this column in this order:
 . Issues with an associated Bugzilla, especially with a higher service level number
 . Issues with a milestone recorded (sooner milestones first)
 . Issues with a release number label (sooner releases first)
+. Issues raised by external contributors
 . All other issues
 
 When you have chosen a backlog item to work on:
