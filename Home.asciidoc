@@ -67,7 +67,7 @@ We use po4a to convert docs to gettext and back for translation.
 How to build our docs, tips and some gotchas.
 
 . link:wiki/optional-tools[Optional Tools]
-+ 
++
 List of optional tools that work with our toolchain.
 
 
@@ -119,6 +119,10 @@ Publish documentation to our end points.
 * link:https://asciidoctor.org/docs/asciidoc-writers-guide/[Asciidoctor Writer's Guide]
 
 * link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
+
+.Team Processes and Procedures:
+
+* link:wiki/team-processes[Team Processes and Procedures]
 
 
 

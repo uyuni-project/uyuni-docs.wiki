@@ -1,0 +1,128 @@
+= Team Processes and Procedures
+
+Lana Brindley
+v1.0, 2020-09-22
+
+ifdef::env-github[]
+// Admonitions
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+// Table of contents
+:toc:
+// Section options
+:sectlinks:
+:sectanchor:
+:imagesdir: images
+endif::[]
+:imagesdir: images
+:sourcedir: .
+:uri-chrome-extension: https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia
+:uri-firefox-addon: https://addons.mozilla.org/en/firefox/addon/asciidoctorjs-live-preview
+:uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
+:experimental:
+
+
+This page collects team processes and procedures for handling various situations.
+If you are unsure, ask the squad coordinator, or another team member.
+
+
+
+== Issue Handling
+
+We handle incoming requests for changes from several different sources.
+Ultimately, all work requests end up in the Docs project board in the `spacewalk` repository.
+
+
+=== Spacewalk Repo
+
+Issues raised internally should be created in the `spacewalk` GitHub repository.
+In this repository, issues assigned to the ``Docs`` project board are automatically moved to the backlog.
+When they are closed, they automatically move to done.
+
+The squad coordinator grooms the backlog at least weekly, and assigns tags as appropriate:
+
+* All issues that require attention from our squad require the ``docs-squad`` tag.
+* Issues that pertain to changes in the docs suite require the ``documentation`` tag.
+* Issues that pertain to the docs toolchain require the ``doc-process`` tag.
+* Use the ``Needs SME`` and ``Needs QA`` tags as required.
+
+
+=== Uyuni-docs Repo
+
+External users of the docs will raise issues for us in the ``uyuni-docs`` GitHub repository.
+In this repository, you need to manually include issues on our squad board.
+Do this by creating a note in the backlog, and adding a link to the issue as the contents of the note.
+When you add an issue from the ``uyuni-docs`` repo to our board, add the ``docs backlog`` tag to the issue.
+It is also a good idea to thank the contributor for the issue, to make it clear that someone on the squad has seen the issue, and it is going to be handled.
+You will need to manually progress these issues through the columns on the board, they are not automated.
+
+
+=== Bugzilla
+
+When bugs are raised against the documentation, the RRBG creates a GH issue in the `spacewalk` repository and adds it to the ``docs`` project.
+From there, they are handled in the same way as other issues in the `spacewalk` repository.
+
+
+
+== Picking up Work
+
+When you are looking for a new job to work on, start in the Backlog column on the Docs project board.
+This column is only minimally sorted.
+Prioritize work in this column in this order:
+
+. Issues above the waterline
+. Issues with an associated Bugzilla, especially with a higher service level number
+. Issues with a milestone recorded (sooner milestones first)
+. Issues with a release number label (sooner releases first)
+. All other issues
+
+When you have chosen a backlog item to work on:
+
+. Move the issue (or the note, in the case of issues in the ``uyuni-docs`` repo) to the Doing column.
+. Open the issue and make yourself the assignee.
+. Create a PR to address the issue.
+  Ensure you include a link to the issue you are addressing in the PR description.
+  Use ``Fixes`` if the PR fixes the issue completely (this will close the issue), or use ``Partial`` if you need to do more PRs.
+. When the PR merges, move the issue or note to the Done column.
+. Check that the issue and any related bugs are closed.
+
+
+
+== Deprecating a File
+
+The documentation is contained in a series of files, which loosely correspond to chapters within the books.
+In some cases, you might need to delete an entire file, either because a feature no longer exists, or because the content has moved into another location in the docs suite.
+In this case, we avoid deleting the file immediately, just in case we find out that some of the information is still useful, or we discover that the deletion was a mistake.
+
+To remove a file from our docs suite, you first need to deprecate the file:
+
+. Leave the file in place in the directory structure.
+. Comment out the link to the file from the navigation page of the book, include the date of deprecation in your comment.
+. At the top of the file to be deprecated, add a comment explaining why the page is being deprecated, what page replaces it, and any other relevant info.
+  Include your name and the date of deprecation in the comment.
+
+This method ensures that the page is removed from the page structure on all publication endpoints, but does not remove it from search.
+This means that a suitable determined reader can still find the information.
+
+When a file has remained in a deprecated state for at least twelve months, it is eligible for deletion.
+
+
+
+== Using Snippets
+
+Snippets are short pieces of text that can be reused in various places in our documentation.
+These are useful in situations where we need to repeat the same content in multiple places, because we only need to maintain the content in a single location.
+These are used most frequently in the Client Configuration Guide, where the same procedures are used for various client OSs, with different parameters.
+In this case, the parameters are given in a table immediately above the snippet.
+
+Things to consider before you create a new snippet:
+
+* Will this snippet realistically be used in more than one place?
+* Is the snippet sufficiently generic that it can be used in more than place, but not so generic that it is not useful to readers?
+* Can I easily differentiate this snippet from others by name/title alone?
+
+In most cases, writing the content directly in the file is preferred.
+There are limited genuine use cases for snippets in our current information architecture.
