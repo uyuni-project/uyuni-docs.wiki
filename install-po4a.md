@@ -8,7 +8,7 @@ po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://gith
 
 # Installing po4a
 
-po4a > 0.54 is required for the AsciiDoc to gettext and back to work.
+po4a > 0.58 is required for the AsciiDoc to gettext and back to work.
 
 If you are using openSUSE Tumbleweed, you are fine. As of this writing, po4a 0.57 is available.
 
