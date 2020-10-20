@@ -122,7 +122,7 @@ Publish documentation to our end points.
 
 .Team Processes and Procedures:
 
-* link:wiki/team-processes[Team Processes and Procedures]
+* link:wiki/team-processes[Team Processes and Procedures]
 
 
 
