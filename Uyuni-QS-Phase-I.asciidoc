@@ -1,4 +1,4 @@
-= Phase I - Information Plan
+= Uyuni QS Phase I
 Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
