@@ -4,15 +4,15 @@
 [process-and-planning]
 == Process and Planning
 
-link:Uyuni-QS---Phase-I---Information-Plan[Phase I Information Plan ]
+link:wiki/Uyuni-QS---Phase-I---Information-Plan.asciidoc[Phase I Information Plan ]
 
-link:Uyuni-QS---Phase-II---Content-Specification[Phase II Content Specification]
+link:wiki/Uyuni-QS---Phase-II---Content-Specification[Phase II Content Specification]
 
-link:Uyuni-QS---Phase-III---Development[Phase III Development]
+link:wiki/Uyuni-QS---Phase-III---Development[Phase III Development]
 
-link:Uyuni-QS---Phase-IV---Implementation[Phase IV Implementation]
+link:wiki/Uyuni-QS---Phase-IV---Implementation[Phase IV Implementation]
 
-link:Uyuni-QS---Phase-V---Evaluation[Phase V Evaluation]
+link:wiki/Uyuni-QS---Phase-V---Evaluation[Phase V Evaluation]
 
 
 [interviews]
