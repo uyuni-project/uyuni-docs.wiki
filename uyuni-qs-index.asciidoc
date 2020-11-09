@@ -4,7 +4,7 @@
 [process-and-planning]
 == Process and Planning
 
-link:wiki/Uyuni-QS---Phase-I---Information-Plan.asciidoc[Phase I Information Plan ]
+link:wiki/Uyuni-QS---Phase-I---Information-Plan[Phase I Information Plan ]
 
 link:wiki/Uyuni-QS---Phase-II---Content-Specification[Phase II Content Specification]
 
