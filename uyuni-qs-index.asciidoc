@@ -6,13 +6,13 @@
 
 link:Uyuni-QS-Phase-I[Phase I Information Plan ]
 
-link:wiki/Uyuni-QS-Phase-II[Phase II Content Specification]
+link:Uyuni-QS-Phase-II[Phase II Content Specification]
 
-link:wiki/Uyuni-QS-Phase-III[Phase III Development]
+link:Uyuni-QS-Phase-III[Phase III Development]
 
-link:wiki/Uyuni-QS-Phase-IV[Phase IV Implementation]
+link:Uyuni-QS-Phase-IV[Phase IV Implementation]
 
-link:wiki/Uyuni-QS---Phase-V---Evaluation[Phase V Evaluation]
+link:Uyuni-QS---Phase-V---Evaluation[Phase V Evaluation]
 
 
 [interviews]
