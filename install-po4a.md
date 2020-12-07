@@ -4,7 +4,7 @@ AsciiDoc is not supported by any translation tool: WebLate, Transifex, OmegaT, W
 
 [po4a](https://po4a.org/) to the rescue!
 
-po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://github.com/uyuni-project/uyuni-docs/pull/325) added the [make_pot.sh](https://github.com/uyuni-project/uyuni-docs/blob/master/make_pot.sh) and [use_po.sh](https://github.com/uyuni-project/uyuni-docs/blob/master/use_po.sh) scripts and a few Antora tricks to generate translations.
+po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://github.com/uyuni-project/uyuni-docs/pull/325) added the [make_pot.sh](https://github.com/uyuni-project/uyuni-docs/blob/master/make_pot.sh) and [use_po.sh](https://github.com/uyuni-project/uyuni-docs/blob/master/use_po.sh) scripts and a few Antora tricks to generate translations, [PR#581](https://github.com/uyuni-project/uyuni-docs/pull/581) moved to the high-level po4a tool, which is what we use today.
 
 # Installing po4a
 
