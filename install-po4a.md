@@ -8,25 +8,22 @@ po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://gith
 
 # Installing po4a
 
-po4a > 0.58 is required for the AsciiDoc to gettext and back to work.
+po4a >= 0.62 is required for the AsciiDoc to gettext and back to work, otherwise the PDF will not be correctly rendered.
 
-If you are using openSUSE Tumbleweed, you are fine. As of this writing, po4a 0.57 is available.
+As of this writing, no released operating system, not even openSUSE Tumbleweed, provides the required version of po4a. You are advised to use these repositories:
+* openSUSE Leap, Tumbleweed or SLES: https://build.opensuse.org/project/show/home:pagarcia:po4a
+* Ubuntu: https://launchpad.net/~pgquiles/+archive/ubuntu/uyuni
 
-If you are using openSUSE Leap 15.2 or earlier, you will need to use a package from OBS. The devel:languages:perl repository contains a good one:
-https://software.opensuse.org/package/po4a
+In the case of openSUSE/SLES, if po4a from the operating system, or some other repository, is installed, make sure you allow vendor change for the right package to be picked up: `zypper up --allow-vendor-change po4a` 
 
 # Troubleshooting
 
-If you try to `make antora-uyuni` and it fails with an error like any of these (or all of these), then either po4a is not installed, or it's too old of a version. Make sure po4a >= 0.54 is installed.
+If your PDF is missing content, make sure po4a >= 0.62 is installed.
+
+If you try to `make antora-uyuni` and it fails with an error like any of these (or all of these), then either po4a is not installed, or it's too old of a version. Make sure po4a is installed:
 
 ```
-/home/user/uyuni-docs//use_po.sh: line 75: po4a-translate: command not found
-```
-
-or
-
-```
-/home/user/uyuni-docs//use_po.sh: line 68: po4a-gettextize: command not found
+/home/user/uyuni-docs//use_po.sh: line 75: po4a: command not found
 ```
 
 or
