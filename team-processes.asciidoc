@@ -60,6 +60,12 @@ It is also a good idea to thank the contributor for the issue, to make it clear 
 You will need to manually progress these issues through the columns on the board, they are not automated.
 
 
+[IMPORTANT]
+====
+The ``doc-susemanager`` repository is deprecated, and must not be used for either issues or pull requests.
+====
+
+
 === Bugzilla
 
 When bugs are raised against the documentation, the RRBG creates a GH issue in the `spacewalk` repository and adds it to the ``docs`` project.
@@ -89,6 +95,86 @@ When you have chosen a backlog item to work on:
   Use ``Fixes`` if the PR fixes the issue completely (this will close the issue), or use ``Partial`` if you need to do more PRs.
 . When the PR merges, move the issue or note to the Done column.
 . Check that the issue and any related bugs are closed.
+
+
+
+== Branch Handling
+
+The main branch for the documentation source code in the ``uyuni-docs`` GitHub repository is the `master` branch.
+By default, all changes to the documentation must be merged to ``master`` first, using a pull request.
+The content in ``master`` will form the basis of the next major product release, which usually happens annually.
+
+
+If the changes in your pull request need to be published to a different version of the documentation, including beta versions or MUs, you must backport the changes to the appropriate feature branch.
+The current maintained feature branches are:
+
+* 4.1: ``manager-4.1``
+* 4.0: ``manager-4.0``
+
+Older versions of the documentation (3.2 and earlier) are no longer maintained.
+
+To cherry-pick changes from a PR to ``master``:
+
+. Merge your PR to ``master`` by clicking btn:[Squash and Merge].
++
+image::squash_merge.jpeg[scaledwidth=80%]
+. When the merge is complete, click the commit to see the full details and obtain the full commit number.
++
+image::commit_number.jpeg[scaledwidth=80%]
+. At the command prompt, checkout ``master`` and ensure your local copy is up to date:
++
+----
+git checkout master
+git fetch --all
+git pull -ff
+----
+. Checkout the feature branch you want to cherry-pick to, and ensure your local copy is up to date:
++
+----
+git checkout manager-4.1
+git fetch --all
+git pull -ff
+----
+. Create a new branch for the backport:
++
+----
+git checkout -b backport41-edits-username
+----
+. Cherry-pick the commit:
++
+----
+git cherry-pick 6f59c822bf95296ed486c97a906b5ba7d0bb9e81
+----
++
+If there are conflicts, go through each file, resolve the conflicts, and let this be a lesson to you to keep your PRs simple and touch as few files as possible to achieve your goal.
+. Push the changes:
++
+----
+git add .
+git push
+----
+. In the github web interface, create the PR in the usual way.
+  In the ``compare`` bar at the top of the Create PR dialog, select the appropriate feature branch as the base.
+  This will populate the PR with the details of the original change, and you should see the ``Able to merge`` notification.
++
+image::compare.jpeg[scaledwidth=80%]
+. Leave the PR title as it is populated, but prepend ``BACKPORT 4.1:`` to it.
++
+image::pr_title.jpeg[scaledwidth=80%]
+. Create the PR, and request reviews from the same people as reviewed and approved the original PR.
+. Make a note of the backport PR in the original PR, to make it easier to track.
++
+image::note_backport.jpeg[scaledwidth=80%]
+
+Repeat this procedure for every feature branch that you need to put the original content into.
+
+
+[IMPORTANT]
+====
+Remember that ``master`` is considered the single source of truth for the documentation repository at any given point in time.
+If there are problems in a feature branch that are unrecoverable, they will be rebuilt from ``master``.
+Ensure you never merge anything to a feature branch that has not already been merged to ``master``.
+====
 
 
 
