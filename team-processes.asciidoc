@@ -104,17 +104,37 @@ The main branch for the documentation source code in the ``uyuni-docs`` GitHub r
 By default, all changes to the documentation must be merged to ``master`` first, using a pull request.
 The content in ``master`` will form the basis of the next major product release, which usually happens annually.
 
+To get content into an MU or a Beta release, you need to backport your changes to the appropriate feature branch.
+The next MU or Beta release will be created from the feature branch.
 
-If the changes in your pull request need to be published to a different version of the documentation, including beta versions or MUs, you must backport the changes to the appropriate feature branch.
-The current maintained feature branches are:
+The currently maintained feature branches are:
 
 * 4.1: ``manager-4.1``
 * 4.0: ``manager-4.0``
 
 Older versions of the documentation (3.2 and earlier) are no longer maintained.
 
-To cherry-pick changes from a PR to ``master``:
+For example, I want to get a fix into the 4.1.4 MU.
+I would create a PR to ``master`` with the fix and an appropriate changelog entry, and ensure I check the ``master`` and ``4.1`` checkboxes in my PR description.
 
+image::target_branches.jpeg[scaledwidth=80%]
+
+When the PR to ``master`` is merged, I create a second PR to backport the changes to the ``manager-4.1`` branch.
+This PR is merged before the 4.1.4 release process begins.
+
+When packaging for the 4.1.4 release begins, the entire docs repo is frozen, and the ``manager-4.1`` branch is used to create a new branch called ``manager-4.1-MU-4.1.4``.
+The content in the new ``manager-4.1-MU-4.1.4`` branch is built and published according to our usual build process.
+
+
+
+=== Backporting Changes
+
+If the changes in your pull request need to be published to a different version of the documentation, including beta versions or MUs, you must backport the changes to the appropriate feature branch.
+
+
+
+
+.Procedure: Backporting Changes to Feature Branches
 . Merge your PR to ``master`` by clicking btn:[Squash and Merge].
 +
 image::squash_merge.jpeg[scaledwidth=80%]
@@ -175,6 +195,9 @@ Remember that ``master`` is considered the single source of truth for the docume
 If there are problems in a feature branch that are unrecoverable, they will be rebuilt from ``master``.
 Ensure you never merge anything to a feature branch that has not already been merged to ``master``.
 ====
+
+
+
 
 
 
