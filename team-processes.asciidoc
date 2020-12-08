@@ -52,12 +52,12 @@ The squad coordinator grooms the backlog at least weekly, and assigns tags as ap
 
 === Uyuni-docs Repo
 
-External users of the docs will raise issues for us in the ``uyuni-docs`` GitHub repository.
+External users of the docs raise issues for us in the ``uyuni-docs`` GitHub repository.
 In this repository, you need to manually include issues on our squad board.
 Do this by creating a note in the backlog, and adding a link to the issue as the contents of the note.
 When you add an issue from the ``uyuni-docs`` repo to our board, add the ``docs backlog`` tag to the issue.
 It is also a good idea to thank the contributor for the issue, to make it clear that someone on the squad has seen the issue, and it is going to be handled.
-You will need to manually progress these issues through the columns on the board, they are not automated.
+You need to manually progress these issues through the columns on the board, they are not automated.
 
 
 [IMPORTANT]
@@ -92,7 +92,7 @@ When you have chosen a backlog item to work on:
 . Open the issue and make yourself the assignee.
 . Create a PR to address the issue.
   Ensure you include a link to the issue you are addressing in the PR description.
-  Use ``Fixes`` if the PR fixes the issue completely (this will close the issue), or use ``Partial`` if you need to do more PRs.
+  Use ``Fixes`` if the PR fixes the issue completely (this closes the issue), or use ``Partial`` if you need to do more PRs.
 . When the PR merges, move the issue or note to the Done column.
 . Check that the issue and any related bugs are closed.
 
@@ -102,10 +102,10 @@ When you have chosen a backlog item to work on:
 
 The main branch for the documentation source code in the ``uyuni-docs`` GitHub repository is the `master` branch.
 By default, all changes to the documentation must be merged to ``master`` first, using a pull request.
-The content in ``master`` will form the basis of the next major product release, which usually happens annually.
+The content in ``master`` forms the basis of the next major product release, which usually happens annually.
 
 To get content into an MU or a Beta release, you need to backport your changes to the appropriate feature branch.
-The next MU or Beta release will be created from the feature branch.
+The next MU or Beta release is created from the feature branch.
 
 The currently maintained feature branches are:
 
@@ -174,11 +174,11 @@ git add .
 git push
 ----
 . In the GitHub web interface, create the PR in the usual way.
-  In the ``compare`` bar at the top of the Create PR dialog, select the appropriate feature branch as the base.
-  This will populate the PR with the details of the original change, and you should see the ``Able to merge`` notification.
+  In the ``compare`` bar at the top of the ``Create PR`` dialog, select the appropriate feature branch as the base.
+  This populates the PR with the details of the original change, and you should see the ``Able to merge`` notification.
 +
 image::compare.jpeg[scaledwidth=80%]
-. Leave the PR title as it is populated, but prepend ``BACKPORT 4.1:`` to it.
+. Leave the PR title as it is populated, but prepend ``BACKPORT X.Y:`` to it.
 +
 image::pr_title.jpeg[scaledwidth=80%]
 . Create the PR, and request reviews from the same people as reviewed and approved the original PR.
@@ -192,7 +192,7 @@ Repeat this procedure for every feature branch that you need to put the original
 [IMPORTANT]
 ====
 Remember that ``master`` is considered the single source of truth for the documentation repository at any given point in time.
-If there are problems in a feature branch that are unrecoverable, they will be rebuilt from ``master``.
+If there are problems in a feature branch that are unrecoverable, they are rebuilt from ``master``.
 Ensure you never merge anything to a feature branch that has not already been merged to ``master``.
 ====
 
@@ -231,7 +231,7 @@ When you are reviewing PRs, remember to consider the changelog entry as well, fo
 * Could this entry be written more simply?
 
 Always ensure your changelog entry is committed in the same PR as the change it relates to.
-This ensures that your changelog entry will be backported to the correct feature branch along with the change, and will be included correctly at packaging time.
+This ensures that your changelog entry is backported to the correct feature branch along with the change, and is included correctly at packaging time.
 
 
 
