@@ -173,7 +173,7 @@ If there are conflicts, go through each file, resolve the conflicts, and let thi
 git add .
 git push
 ----
-. In the github web interface, create the PR in the usual way.
+. In the GitHub web interface, create the PR in the usual way.
   In the ``compare`` bar at the top of the Create PR dialog, select the appropriate feature branch as the base.
   This will populate the PR with the details of the original change, and you should see the ``Able to merge`` notification.
 +
@@ -198,6 +198,40 @@ Ensure you never merge anything to a feature branch that has not already been me
 
 
 
+== Changelogs
+
+Changelogs are required when we package the documentation.
+To make it easier to keep track of the changes we have made to various versions of the documentation during the development period, we have a plain text ``.changelog`` file at the top level of the docs repository.
+
+Not all changes you make require a changelog entry.
+Create a changelog entry if:
+
+* The change is a relatively large change (such as a restructure, or if you have moved or renamed content).
+* The change is related to a new feature in the product.
+* The change is resolving a bug, and you have an associated bsc number (regardless of how large or small the change is).
+
+Be concise in your changelog entries, but ensure they make sense to a reader.
+Additionally, strive for parallelism in the entries where possible, using the syntax ``<verbed> <noun> in <book name> (bsc#1234567)``.
+For example:
+
+----
+- Updated Foo chapter in Installation Guide for readability
+- Documented Bar feature in Administration Guide
+- Fixed error in Bat section of Upgrade Guide (bsc#1234567)
+----
+
+For official guidelines on writing changelogs, see https://en.opensuse.org/openSUSE:Creating_a_changes_file_(RPM)#Changelog_section_.28.25changelog.29
+
+When you are reviewing PRs, remember to consider the changelog entry as well, for example:
+
+* Does this change need a changelog?
+* Does this entry make sense to a reader?
+* Does this entry contain the correct bsc number?
+* Does this entry use correct spelling and grammar?
+* Could this entry be written more simply?
+
+Always ensure your changelog entry is committed in the same PR as the change it relates to.
+This ensures that your changelog entry will be backported to the correct feature branch along with the change, and will be included correctly at packaging time.
 
 
 
