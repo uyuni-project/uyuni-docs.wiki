@@ -61,30 +61,3 @@ Simplify maintenance of Uyuni content::
 The current system relies on a significant amount of conditionalisation, especially in Installation Guide and, to a lesser extent, the Upgrade Guide.
 This has led to increased complexity in the toolchain and created some difficulties with ongoing maintenance.
 There is no need to remove all conditionalisation, but having some specific Uyuni documentation for those places where there is a large amount of difference between the products will reduce the maintenance burden.
-
-
-
-
-=== Audience Profile
-
-
-
-
-=== User/Task Matrix
-
-This matrix examines each identified user task, and evaluates the probably that each user type will perform each task (High, Medium, Low).
-
-[cols="1,1,1,1", options="header"]
-.User/Task Matrix
-|===
-| Task | System Admins | Sales | Support
-|      |               |       |
-|===
-
-Scoring a 3 for High, 2 for Medium, and 1 for Low, the critical paths, therefore, are (in order):
-
-
-
-
-
-=== Annotated Outline of the Publication Subsections
