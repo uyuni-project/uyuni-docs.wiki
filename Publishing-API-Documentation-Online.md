@@ -14,10 +14,14 @@ Step 0: Click https://build.suse.de, and log in.  Save the cookie!
 ```
 unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
 ```
-* Build the PDF with `daps`: "You must have daps installed to build"
+
+* Enter the rpm directory:
 ```
 cd usr/share/doc/packages/spacewalk-java/xml/
+```
 
+* Build the PDF with `daps`: __You must have daps installed to build__
+```
 daps -vvv --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" -m susemanager_api_doc.xml pdf
 ```
 
