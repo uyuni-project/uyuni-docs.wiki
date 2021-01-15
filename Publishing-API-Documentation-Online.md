@@ -4,6 +4,9 @@ The XML source file of the API documentation is packaged as `spacewalk-java-apid
 
 Step 0: Click https://build.suse.de, and log in.  Save the cookie!
 
+
+**When downloading the following packages ensure you have the correct MU version. In noarch there are several versions. Each one is released during a specific MU window. It is important to use the correct MU version when packaging for said MU version of the API docs.**
+
 ### 4.1 ###
 * Click `https://build.suse.de/package/binaries/SUSE:SLE-15-SP2:Update:Products:Manager41/spacewalk-java/standard`. If it does not work, click `https://build.suse.de/project/show/SUSE:SLE-15-SP2:Update:Products:Manager41` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
 * Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
