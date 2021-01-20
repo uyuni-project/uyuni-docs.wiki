@@ -324,6 +324,8 @@ Do not use Latin abbreviations.
 
 While not an abbreviation, the Latin word ``via`` should be avoided where possible.
 There is usually a more accurate English word, like ``through``, ``with``, or ``using``.
+Similarly, avoid using the Latin word ``versus`` and its abbreviations (``vs`` or ``v``).
+Choose a phrase like ``compared to`` or reword the sentence to be clearer.
 
 
 === Proxy Server
