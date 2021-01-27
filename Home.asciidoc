@@ -41,6 +41,9 @@ link:https://antora.org/[Antora] The multi-repository documentation site generat
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
 
+.Preparing a Pull Request
+See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
+
 .**Procedure: Setup The Toolchain**
 . link:wiki/setup-ruby-and-rbenv[Setup rbenv and Ruby]
 +
