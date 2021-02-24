@@ -1,0 +1,63 @@
+= Cookbook Phase II
+Joseph Cayouette <jcayouette@suse.de>; Lana Brindley <lbrindley@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname: SUSE Manager
+:imagesdir: ./images/
+:toclevels: 5
+:sectnums:
+:sectanchors:
+:sectlinks:
+
+
+== Content Specification
+
+[quote]
+____
+In Phase 2, as you gain more information about the project, you evaluate your earlier Information Plan to decide if it is still accurate in predicting project scope ... in Phase 2 you move on to a more detailed and updated plan instead, updating the original Information Plan in the process.
+____
+
+
+
+=== Goals and Objectives for the Publication
+
+Previously, all Uyuni documentation was created from SUSE Manager source material, using conditional statements where required, and implementing Uyuni-specific branding.
+As Uyuni-specific content has grown and matured, the conditionals have become cumbersome, especially in the Installation Guide.
+Additionally, an unofficial Quick Start Guide has been written and made available on the Uyuni site (https://www.uyuni-project.org/pages/stable-version.html), which does not meet documentation standards in terms of content or branding.
+
+This project gathers Uyuni introductory material from various sources, including the official documentation, and creates a new Uyuni Getting Started Guide.
+This guide can then become the canonical source for all contributors learning Uyuni for the first time.
+
+
+
+=== Description of the Product or Process
+
+
+Uyuni is the upstream product for SUSE Manager.
+It is an open source infrastructure management tool, which can be used to manage a range of Linux systems (physical or virtual, from a range of distribution providers).
+It is primarily focused on simplifying infrastructure management, through a range of tools that provide automation, batch processing, and scripts.
+The primary target audience for the product is system administrators who, without Uyuni, would be handling large numbers of systems manually.
+
+
+
+=== Usability Goals of the Publication
+
+There are two main pain points that need to be addressed with this project:
+
+Ensure that Uyuni-branded documentation is suitable for the Uyuni product specifically::
+
+There are some subtle and not-so-subtle differences between SUSE Manager and Uyuni, and publishing SUSE Manager content with Uyuni branding does not always address the use case of Uyuni users.
+This has led to the creation of some other sources of Uyuni-specific documentation that are outside of the official docs suite.
+
+Simplify maintenance of Uyuni content::
+
+The current system relies on a significant amount of conditionalisation, especially in Installation Guide and, to a lesser extent, the Upgrade Guide.
+This has led to increased complexity in the toolchain and created some difficulties with ongoing maintenance.
+There is no need to remove all conditionalisation, but having some specific Uyuni documentation for those places where there is a large amount of difference between the products will reduce the maintenance burden.

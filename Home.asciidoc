@@ -131,7 +131,8 @@ Publish documentation to our end points.
 
 == Latest Projects
 
-* link:wiki/uyuni-qs-index[Uyuni Quick Start Guide] In progress, November 2020
+* link:wiki/cookbook-index[SUSE Manager Cookbook] In progress, February 2021
+* link:wiki/uyuni-qs-index[Uyuni Quick Start Guide] Completed, February 2021
 * link:wiki/Reference-Guide-Updates[Reference Guide] Completed, September 2020
 * link:wiki/branding-guide[Branding Guide] - Completed, July 2020
 * link:wiki/information-architecture-index[Information Architecture Rework] Completed, 2018 - 2019
