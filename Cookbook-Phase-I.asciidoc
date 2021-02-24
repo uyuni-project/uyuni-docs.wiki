@@ -81,7 +81,7 @@ Followed by:
 
 And so on through the remaining steps in the process.
 
-image::kermittea.jpg[scaledwidth=60%]
+image::kermittea.jpg[scaledwidth=40%]
 
 
 
