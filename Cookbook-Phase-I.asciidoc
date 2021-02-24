@@ -65,9 +65,7 @@ As a simple example, the process to make a cup of tea might be:
 . Pour boiling water into a cup with a teabag and sit for three minutes
 . Remove teabag and add milk or sugar as required
 
-image::kermittea.jpg[scaledwidth=80%]
-
-Each of the steps in this process can be its own procedure, for example:
+iEach of the steps in this process can be its own procedure, for example:
 
 .Procedure: Boiling Water
 . Fill an electric kettle with water
@@ -82,6 +80,8 @@ Followed by:
 . Allow to rest for three minutes
 
 And so on through the remaining steps in the process.
+
+image::kermittea.jpg[scaledwidth=60%]
 
 
 
