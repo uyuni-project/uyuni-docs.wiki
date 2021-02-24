@@ -81,7 +81,7 @@ Followed by:
 
 And so on through the remaining steps in the process.
 
-image::kermittea.jpg[scaledwidth=40%]
+image::kermittea.jpg[scaledwidth=80%]
 
 
 
@@ -93,21 +93,12 @@ The majority of the audience falls into the former category, and this category a
 For those seeking general information about the product, it could be that they will later turn into users of the product, or are in a position of influence to grow the number of users of the product.
 For this reason, it is important that the documentation begins with clear descriptions about the product, the underlying technologies, and how the product works, in order to assist these readers with their decision making.
 
-For users of the product, the documentation must be accurate, and well organised.
+For users of the product, the documentation must be accurate, and well organized.
 This will assure these users that the documentation is a canonical source of truth, aid them will navigating the documentation, and ensure they continue to refer to it as they use the product.
 
 There is also a certain halo effect here: documentation quality reflects product quality.
 Therefore, good documentation can help users perceive the product in a better light.
 Conversely, poor documentation is likely to cast the product in a poor light also.
-
-It is also important to take into account the open source aspect of Uyuni users.
-Readers of this documentation could be:
-
-* Trying Uyuni as a proof of concept before making a purchase decision for SUSE Manager
-* Using SUSE Manager in a professional context, and want to easily contribute code and documentation back to the project, with the intention of it coming to SUSE Manager to improve their own use case.
-* Using SUSE Manager in a professional context, and want to use a similar product in a personal context.
-
-Therefore, we cannot assume that Uyuni readers have the same profile or motivation as SUSE Manager users, even though there may be a large overlap between the two audiences.
 
 
 
@@ -126,13 +117,13 @@ Therefore, we cannot assume that Uyuni readers have the same profile or motivati
 
 === Design Implications and Publications Strategy
 
-We will use the existing Uyuni documentation publication strategy.
+We will use the existing SUSE Manager documentation publication strategy.
 
 
 
 === Preliminary Media Selection
 
-We will use the existing Uyuni documentation media selection.
+We will use the existing SUSE Manager documentation media selection.
 
 
 
@@ -146,23 +137,24 @@ The Project Plan takes the creative ideas of the Information Plan and sets a cou
 
 === Estimate of Scope and Complexity
 
-Most, if not all, of the content for the Uyuni Quick Start Guide already exists in some fashion.
-The bulk of the material can be sourced from the conditionalised content in the SUSE Manager Installation Guide, with additional content provided by the unofficial Quick Start Guide on the Uyuni site (https://www.uyuni-project.org/pages/stable-version.html).
-Additionally, there is a substantial amount of content produced by various community members, including blog posts and talk material.
+This book could be more complex to write than it might seem.
+Although most, if not all, of the procedures already exist in the documentation suite, the processes are not well documented, and will require a certain amount of research and testing.
 
-There has been little research into the Uyuni user base to date, and none specific to documentation.
-Therefore, this project will need to perform that analysis before work can begin.
-While this is potentially a large amount of work for a relatively small project, it will make future Uyuni-specific documentation projects much simpler.
+There is a list of proposed workflows available here: https://confluence.suse.com/pages/viewpage.action?spaceKey=SUSEMANAGER&title=Workflows+within+SUSE+Manager[].
+For each of these workflows, an SME will need to be engaged.
 
-The scope of this project is relatively simple, a single guide with multiple primary sources of content, but the scope of the user research will increase the complexity.
+It is important to note, however, that we do not need to document all workflows in the first iteration of this document.
+Due to the modular nature of this type of book, we can begin with a small number of workflows (or 'recipes'), and add to them over time.
+If we can identify the most important workflows (those that most readers will use at least once), then we can begin with those, and add others as time permits over future releases.
+This has the extra added benefit of allowing our readers and contributors to propose workflows that they would like to have added.
 
 
 
 === Estimate of Time and Budget
 
 Ideally, this work will be completed around about the time of the next major SUSE Manager release.
-We do not currently have an expected release schedule for this, but can make the assumption that it will be around the middle of 2021.
-Therefore, we have scheduled 6 months for this project, beginning in November 2020 and completing in May/June 2021.
+We can make the assumption that it will be around the middle of 2021.
+Therefore, we have scheduled 3 months for this project, beginning in February 2021 and completing in May 2021.
 
 Budget is not being tracked in dollar terms for this project.
 
@@ -180,11 +172,11 @@ Very little in additional technical resources are required at this stage, as exi
 .Overview of Project Schedule and Major Milestones
 |===
 | Milestone  | Start       | End
-| Phase 1    | 9 Nov 20    | 27 Nov 20
-| Phase 2    | 30 Nov 20   | 15 Jan 21
-| Phase 3    | 18 Jan 21   | 23 April 21
-| Phase 4    | 26 April 21 | 28 May 21
-| Phase 5*   | 31 May 21   | 4 June 21
+| Phase 1    | 22 Feb 21   | 26 Feb 21
+| Phase 2    | 1 March 21  | 12 March 21
+| Phase 3    | 15 March 21 | 7 May 21
+| Phase 4    | 10 May 21   | 21 May 21
+| Phase 5*   | 24 May 21   | 28 May 21
 |===
 
 Note that Phase 5 is an evaluation phase, and can be completed after publication.
@@ -197,29 +189,28 @@ Joseph Cayouette: Tool-chain and production
 Lana Brindley: Writing and project management
 Karl Eichwalder: (80%) Writing and testing
 
-Note that feature documentation and bug fixes are of greater importance than this project, and will always be prioritised.
+Note that feature documentation and bug fixes are of greater importance than this project, and will always be prioritized.
 
 
 
 === Production Plan
 
-We will use the existing Uyuni documentation publication strategy.
+We will use the existing SUSE Manager documentation publication strategy.
 
 
 
 === Localisation & Translation Plan
 
-There are no localisation or translation planned for this project.
+There are no localization or translation planned for this project.
 
 
 
 === Testing Plan
 
-Document to be distributed internally to both the SUSE Manager and Uyuni development teams for review prior to release
+Document to be distributed internally to the SUSE Manager development and QA teams for review prior to release
 
 
 
 === Maintenance Plan
 
-After completion, this documentation suite will form the main body of documentation for the Uyuni development project.
-It is important that the internal documentation team have a plan for maintenance, but also that Uyuni community members are empowered to update this document as and when they notice any problems.
+After completion, this document will be considered part of the SUSE Manager documentation suite for the purposes of maintenance.
