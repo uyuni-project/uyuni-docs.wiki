@@ -11,7 +11,7 @@ Step 0: Click https://build.suse.de, and log in.  Save the cookie!
 * On IBS search for `https://build.suse.de/repositories/Devel:Galaxy:Manager:4.1` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
 * Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
 * Extract the XML file:
-* Open and either the apilist.adoc from the adoc sources or the xml file from docbook sources and verify the version number before building.
+* Open either the apilist.adoc or the xml file from asciidoctor/docbook sources and verify the version number before building.
 ```
 unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
 ```
