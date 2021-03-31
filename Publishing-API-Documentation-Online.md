@@ -8,7 +8,7 @@ Step 0: Click https://build.suse.de, and log in.  Save the cookie!
 **When downloading the following packages ensure you have the correct MU version. In noarch there are several versions. Each one is released during a specific MU window. It is important to use the correct MU version when packaging for said MU version of the API docs. For example 4.1.4 docs were released in December so you would select this dated version of the package.**
 
 ### 4.1 ###
-* Click `https://build.suse.de/package/binaries/SUSE:SLE-15-SP2:Update:Products:Manager41/spacewalk-java/standard`. If it does not work, click `https://build.suse.de/project/show/SUSE:SLE-15-SP2:Update:Products:Manager41` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
+* On IBS search for `https://build.suse.de/repositories/Devel:Galaxy:Manager:4.1` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
 * Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
 * Extract the XML file:
 ```
