@@ -367,9 +367,9 @@ Subject: [WORK REPORT] Docs Squad - Week $x
 -Highlights-
 
 * Use dot points here to call out the main achievements of the previous week.
-* These should be things that have been complete.
+* These should be things that have been completed.
 * Avoid 'in progress' updates, unless they took up a lot of time, or are particularly important.
-* Taking notes during standup will help with populating this
+* Taking notes during standup will help with populating this.
 
 -Note-
 Optional: use this for noting upcoming vacation or events (such as Hack Week or conference attendance).
