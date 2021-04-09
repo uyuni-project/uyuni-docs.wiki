@@ -312,11 +312,13 @@ This also helps to break down the barriers of timezones, etc.
 In addition to the standup, the squad coordinator is expected to attend:
 
 Week 1:
+
 * Review meeting (either live or on recording)
 * Core team meeting
 * Retrospective
 
 Week 2:
+
 * Docs Team meeting (note this meeting is held weekly, but could conflict with the core team meeting in Week 1)
 * Priorities, Help & Planning (PHP)
 
