@@ -285,8 +285,6 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 * Does the issue have an assignee?
 * Is the assignee actively working on it (there should be a related PR)?
 * Are there any outstanding actions on the issue?
-
-  Follow up these things as required.
 . Open the related PR (or PRs) for each issue and check:
 +
 * Is the assignee actively working on this PR (there should be recent commits)?
@@ -295,8 +293,6 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 * Does the PR have backports required?
 * Can you review the PR?
 * Can you merge the PR?
-+
-  Follow up these things as required.
 . As a final check, go to https://github.com/uyuni-project/uyuni-docs/pulls and review every open PR in the same way as the previous step.
   You should have already seen most of these, but this way you'll catch anything that isn't associated with an issue on the board.
 . Check the Blocked column.
