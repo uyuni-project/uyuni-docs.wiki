@@ -285,7 +285,7 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 * Does the issue have an assignee?
 * Is the assignee actively working on it (there should be a related PR)?
 * Are there any outstanding actions on the issue?
-+
+
   Follow up these things as required.
 . Open the related PR (or PRs) for each issue and check:
 +
