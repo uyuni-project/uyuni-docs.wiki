@@ -255,6 +255,82 @@ When a file has remained in a deprecated state for at least twelve months, it is
 
 
 
+== Grooming the Backlog
+
+The squad coordinator grooms the backlog at least weekly.
+It should happen immediately before issuing the weekly report, and whenever otherwise required (for example, after returning from leave, or when there has been a lot of activity or new issues created).
+
+To begin, ensure you have GitHub configured to watch the `uyuni-docs`, and `doc-susemanager` repositories.
+There is no need to watch the `spacewalk` repository, because you will just get overwhelmed with notifications.
+Relevant issues in that repository will come to your attention through the project board at https://github.com/SUSE/spacewalk/projects/31, or in meetings.
+Additionally, you might find it useful to watch the `uyuni-project.github.io`, `doc-styleguide`, and `uyuni-docs-toolchain-vm` repos, which are low traffic.
+
+. Check and clear your GitHub notifications.
+  If you do this every morning, grooming will be much easier, and you will have much better situational awareness at any moment.
+  I like to use the Chrome plugin `Notifier for GitHub` to help manage notifications.
+. Open the project board at https://github.com/SUSE/spacewalk/projects/31 and run your eyes down the Backlog column.
+  Open anything that looks new to you and make sure you understand the context, refile or update labels as required.
+  Anything in this column should have at least the `docs-squad` label, and to *not* be assigned to anyone in the docs squad.
+  You can also re-sort this column by issue number, which can make it easier to keep track of things, especially if the backlog has more than 8-10 items in it.
+. Repeat for the Toolchain Backlog, ensure everything in this column has at least the `docs-squad` and `doc-process` labels.
+. Move things above the backlog waterlines if they:
++
+* Are related to an urgent, customer-facing bug
+* Have been reported by an external member of the Uyuni community
+* Is a release tracking issue
+* Is urgent for some other reason (for example, a last minute change before a release)
+. In the Doing column, re-sort the issues here by issue number, this will make writing the report simpler.
+  Open every issue in the column, and check:
++
+* Does the issue have an assignee?
+* Is the assignee actively working on it (there should be a related PR)?
+* Are there any outstanding actions on the issue?
++
+  Follow up these things as required.
+. Open the related PR (or PRs) for each issue and check:
++
+* Is the assignee actively working on this PR (there should be recent commits)?
+* Is the PR properly formed (does it have a proper description, backports ticked, are the commits clean, is the changelog OK)?
+* Are there any outstanding comments or reviews on the PR?
+* Does the PR have backports required?
+* Can you review the PR?
+* Can you merge the PR?
++
+  Follow up these things as required.
+. As a final check, go to https://github.com/uyuni-project/uyuni-docs/pulls and review every open PR in the same way as the previous step.
+  You should have already seen most of these, but this way you'll catch anything that isn't associated with an issue on the board.
+. Check the Blocked column.
+  This column doesn't change much, so it can be easy to ignore, but try to keep on top of the issues in here, and move things along when you can.
+
+Remember that you can always view backlog stats here: http://grafana.mgr.suse.de/d/6YWZltSZz/overview?orgId=1
+
+
+
+== Meeting Attendance
+
+All squad members are expected to participate in the daily squad standup (held on Mumble) on any day they are at work.
+This meeting is run by the squad coordinator, who will usually ping missing squad members five minutes before start.
+It is also usual practice for the squad coordinator to be in the meeting at least 5-10 minutes early for informal chat, and discussion of other topics as required.
+This also helps to break down the barriers of timezones, etc.
+
+In addition to the standup, the squad coordinator is expected to attend:
+
+Week 1:
+* Review meeting (either live or on recording)
+* Core team meeting
+* Retrospective
+
+Week 2:
+* Docs Team meeting (note this meeting is held weekly, but could conflict with the core team meeting in Week 1)
+* Priorities, Help & Planning (PHP)
+
+Other team members are encouraged to attend meetings they find interesting, particularly the review meeting, retrospective, and the docs team meeting.
+However, it is the responsibility of the squad coordinator to attend meetings and ensure that any relevant information is passed on to team members.
+
+Check https://github.com/SUSE/spacewalk/wiki/Meeting-timetable for the schedule.
+
+
+
 == Using Snippets
 
 Snippets are short pieces of text that can be reused in various places in our documentation.
