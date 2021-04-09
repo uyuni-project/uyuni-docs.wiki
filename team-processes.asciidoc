@@ -292,8 +292,8 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 * Are there any outstanding comments or reviews on the PR?
 * Does the PR have backports required?
 * Can you review the PR?
-* Can you merge the PR?
-. As a final check, go to https://github.com/uyuni-project/uyuni-docs/pulls and review every open PR in the same way as the previous step.
+* Can you merge the PR (and do any backports)?
+. As a double check, go to https://github.com/uyuni-project/uyuni-docs/pulls and review every open PR in the same way as the previous step.
   You should have already seen most of these, but this way you'll catch anything that isn't associated with an issue on the board.
 . Check the Blocked column.
   This column doesn't change much, so it can be easy to ignore, but try to keep on top of the issues in here, and move things along when you can.
@@ -342,3 +342,54 @@ Things to consider before you create a new snippet:
 
 In most cases, writing the content directly in the file is preferred.
 There are limited genuine use cases for snippets in our current information architecture.
+
+
+
+== Weekly Report
+
+The squad coordinator is responsible for writing the weekly report.
+This should be done either every Friday afternoon, or every Monday morning, and is sent to galaxy-devel@suse.de.
+
+Remember that the report covers the calendar week that immediately precedes it, so ensure you use the correct week number in your subject line.
+
+[IMPORTANT]
+====
+Ensure you have cleared your GitHub notifications and groomed the backlog before you begin writing!
+====
+
+Use this format:
+
+----
+To: galaxy-devel@suse.de
+From: Docs Squad coordinator
+Subject: [WORK REPORT] Docs Squad - Week $x
+
+-Highlights-
+
+* Use dot points here to call out the main achievements of the previous week.
+* These should be things that have been completed (avoid 'in prgress' updates, unless they took up a lot of time, or are particularly important)
+* Taking notes during standup will help with populating this
+
+-Note-
+Optional: use this for noting upcoming vacation or events (such as Hack Week or conference attendance).
+
+
+-In Progress-
+
+[GREEN]
+#xxx (uyuni-docs) - Description (Assignee)
+#xxx - Description (Assignee)
+
+This comes directly from the Doing column in https://github.com/SUSE/spacewalk/projects/31 and should be in issue number order.
+Anything that is going to be delivered late, ensure you mark it as [AMBER] or [RED] as appropriate.
+
+
+[BLOCKED]
+#xxx - Topic - Blocked by
+#xxx - Topic - Blocked by
+
+
+-Next-
+* Use dot points here for the next most important things the squad is working on.
+* Populate this with what's above the waterline in the backlog (don't include the whole backlog though), plus things like finalising existing work, or important team-related astuff coming up (like release retros, or similar).
+----
