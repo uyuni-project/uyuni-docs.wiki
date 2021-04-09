@@ -367,7 +367,8 @@ Subject: [WORK REPORT] Docs Squad - Week $x
 -Highlights-
 
 * Use dot points here to call out the main achievements of the previous week.
-* These should be things that have been completed (avoid 'in prgress' updates, unless they took up a lot of time, or are particularly important)
+* These should be things that have been complete.
+* Avoid 'in progress' updates, unless they took up a lot of time, or are particularly important.
 * Taking notes during standup will help with populating this
 
 -Note-
@@ -380,8 +381,9 @@ Optional: use this for noting upcoming vacation or events (such as Hack Week or
 #xxx (uyuni-docs) - Description (Assignee)
 #xxx - Description (Assignee)
 
-This comes directly from the Doing column in https://github.com/SUSE/spacewalk/projects/31 and should be in issue number order.
-Anything that is going to be delivered late, ensure you mark it as [AMBER] or [RED] as appropriate.
+This comes directly from the Doing column in https://github.com/SUSE/spacewalk/projects/31
+Present it in issue number order.
+Anything that is going to be delivered late, mark as [AMBER] or [RED] as appropriate.
 
 
 [BLOCKED]
@@ -391,5 +393,6 @@ Anything that is going to be delivered late, ensure you mark it as [AMBER] or [R
 
 -Next-
 * Use dot points here for the next most important things the squad is working on.
-* Populate this with what's above the waterline in the backlog (don't include the whole backlog though), plus things like finalising existing work, or important team-related astuff coming up (like release retros, or similar).
+* Populate this with what's above the waterline in the backlog (don't include the whole backlog though).
+* Include things like finalising existing work, release retros, end-to-end reviews, etc.
 ----
