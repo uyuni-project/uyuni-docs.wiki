@@ -349,6 +349,8 @@ You should be able to determine this based on PHP and core team meetings, but as
 ----
 # ***DO NOT MERGE. DOCS REPO IS FROZEN***
 ----
++
+image::docsfreeze.png[scaledwidth=80%]
 . For PRs that _do_ need to be merged, keep them open for now, you will need to come back to them.
 . Create the release checklist:
 +
@@ -361,6 +363,8 @@ You should be able to determine this based on PHP and core team meetings, but as
 . Make sure you have the correct labels applied to the checklist, and that they are reflected on the Project board.
 Keep them at the top of the ``Doing`` list so you can easily find them.
 . As a courtesy to the rest of the team, add an announcement to the Rocket Chat channel stating that the docs repo is currently frozen.
++
+image::RC_docsfreeze.png[scaledwidth=80%]
 
 During the docs freeze, you need to keep a close eye on the release checklist, and ensure that things are being checked off as they are complete.
 This is especially important if you are not performing the packaging yourself, so that everyone knows what is happening.
