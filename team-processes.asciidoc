@@ -352,6 +352,7 @@ You should be able to determine this based on PHP and core team meetings, but as
 +
 image::docsfreeze.png[scaledwidth=60%]
 . For PRs that _do_ need to be merged, keep them open for now, you will need to come back to them.
+. During the docs freeze, as new PRs are created, ensure you add the 'Do not merge' message during grooming.
 . Create the release checklist:
 +
 * For a SUMA release, go to https://github.com/SUSE/spacewalk/issues, click btn:[New issue], and select the ``Documentation Release Checklist - SUMA``.
@@ -370,7 +371,7 @@ image::RC_docsfreeze.png[scaledwidth=80%]
   This is especially important if you are not performing the packaging yourself, so that everyone knows what is happening.
 . When packaging is complete, and all items on the checklist have been completed, you can unfreeze the repo.
   You don't always have to wait until the endpoints are live to unfreeze, but everything else should be complete.
-. Unfreeze the repo by removing the 'Do not merge` message from the open PRs, and merging anything that is ready.
+. Unfreeze the repo by removing the 'Do not merge' message from the open PRs, and merging anything that is ready.
   Also remember to remove the Rocket Chat announcement.
 . When the endpoints are live and have been checked, close the release checklist issue and move to the ``Done`` column.
 
