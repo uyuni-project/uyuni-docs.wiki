@@ -350,7 +350,7 @@ You should be able to determine this based on PHP and core team meetings, but as
 # ***DO NOT MERGE. DOCS REPO IS FROZEN***
 ----
 +
-image::docsfreeze.png[scaledwidth=80%]
+image::docsfreeze.png[scaledwidth=60%]
 . For PRs that _do_ need to be merged, keep them open for now, you will need to come back to them.
 . Create the release checklist:
 +
@@ -361,13 +361,17 @@ image::docsfreeze.png[scaledwidth=80%]
   You can also begin work on the other items in this section.
 . In the ``Packaging Day`` section, ensure you update the release branch names to reflect the current release.
 . Make sure you have the correct labels applied to the checklist, and that they are reflected on the Project board.
-Keep them at the top of the ``Doing`` list so you can easily find them.
+Keep them at the top of the ``Doing`` column so you can easily find them.
 . As a courtesy to the rest of the team, add an announcement to the Rocket Chat channel stating that the docs repo is currently frozen.
 +
 image::RC_docsfreeze.png[scaledwidth=80%]
-
-During the docs freeze, you need to keep a close eye on the release checklist, and ensure that things are being checked off as they are complete.
+. During the docs freeze, you need to keep a close eye on the release checklist, and ensure that things are being checked off as they are complete.
 This is especially important if you are not performing the packaging yourself, so that everyone knows what is happening.
+. When packaging is complete, and all items on the checklist have been completed, you can unfreeze the repo.
+  You don't always have to wait until the endpoints are live to unfreeze, but everything else should be complete.
+. Unfreeze the repo by removing the 'Do not merge` message from the open PRs, and merging anything that is ready.
+  Also remember to remove the Rocket Chat announcement.
+. When the endpoints are live and have been checked, close the release checklist issue and move to the ``Done`` column.
 
 
 
@@ -420,6 +424,7 @@ Subject: [WORK REPORT] Docs Squad - Week $x
 
 -Note-
 Optional: use this for noting upcoming vacation or events (such as Hack Week or conference attendance).
+If the docs repo is frozen, mention that here.
 
 
 -In Progress-
