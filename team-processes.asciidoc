@@ -133,7 +133,6 @@ If the changes in your pull request need to be published to a different version 
 
 
 
-
 .Procedure: Backporting Changes to Feature Branches
 . Merge your PR to ``master`` by clicking btn:[Squash and Merge].
 +
@@ -297,6 +296,7 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
   You should have already seen most of these, but this way you'll catch anything that isn't associated with an issue on the board.
 . Check the Blocked column.
   This column doesn't change much, so it can be easy to ignore, but try to keep on top of the issues in here, and move things along when you can.
+. Now is also a good time to check the release calendar, to check what's coming up.
 
 Remember that you can always view backlog stats here: http://grafana.mgr.suse.de/d/6YWZltSZz/overview?orgId=1
 
@@ -329,6 +329,41 @@ Check https://github.com/SUSE/spacewalk/wiki/Meeting-timetable for the schedule.
 
 
 
+== Release Management
+
+The squad coordinator is responsible for managing the various release preparation tasks, and ensuring that team members are aware of tasks related to upcoming releases.
+
+For dates, use the release calendar (requires VPN): https://projects.nue.suse.com/calendar/month.php?cpath=&cal=SUSE-Manager
+
+On the calendar, the 'branch freeze' dates are when we also need to have docs packages prepared.
+The release manager will ping you as the dates get closer to confirm the exact date that they want packages, but it's important that you are ready before that happens.
+Note that Uyuni is released roughly once a month, but that Uyuni releases are not shown on the calendar.
+
+Three days before packages are required, you need to freeze the docs repo:
+
+. Go to https://github.com/uyuni-project/uyuni-docs/pulls and open every pull request in a tab.
+. Look at each PR and determine if it needs to be merged before packaging.
+You should be able to determine this based on PHP and core team meetings, but ask the PO if you're unsure about anything.
+. For PRs that do not need to be merged (or that will not be ready to be merged), edit the PR description, and add this as the top line:
++
+----
+# ***DO NOT MERGE. DOCS REPO IS FROZEN***
+----
+. For PRs that do need to be merged, keep them open for now, you will need to come back to them.
+. Create the release checklist:
++
+* For a SUMA release, go to https://github.com/SUSE/spacewalk/issues, click btn:[New issue], and select the ``Documentation Release Checklist - SUMA``.
+* For an Uyuni release, go to https://github.com/uyuni-project/uyuni-docs/issues, click btn:[New issue], and select the ``Documentation Release Checklist - Uyuni``.
+. In the release checklist, in the ``Before Packaging Day`` section, list the PRs that you identified as being required for the release.
+  If there are no PRs required, check the item, and add a note that you have confirmed there are no PRs to be merged.
+  You can also begin work on the other items in this section.
+. In the ``Packaging Day`` section, ensure you update the release branch names to reflect the current release.
+. Make sure you have the correct labels applied to the checklist, and that they are reflected on the Project board.
+Keep them at the top of the ``Doing`` list so you can easily find them.
+. As a courtesy to the rest of the team, add an announcement to the Rocket Chat channel stating that the docs repo is currently frozen.
+
+
+
 == Using Snippets
 
 Snippets are short pieces of text that can be reused in various places in our documentation.
@@ -353,6 +388,9 @@ The squad coordinator is responsible for writing the weekly report.
 This should be done either every Friday afternoon, or every Monday morning, and is sent to galaxy-devel@suse.de.
 
 Remember that the report covers the calendar week that immediately precedes it, so ensure you use the correct week number in your subject line.
+
+Now is also a good time to check the release calendar, to check what's coming up.
+
 
 [IMPORTANT]
 ====
