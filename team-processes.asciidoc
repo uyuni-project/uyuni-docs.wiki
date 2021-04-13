@@ -339,17 +339,17 @@ On the calendar, the 'branch freeze' dates are when we also need to have docs pa
 The release manager will ping you as the dates get closer to confirm the exact date that they want packages, but it's important that you are ready before that happens.
 Note that Uyuni is released roughly once a month, but that Uyuni releases are not shown on the calendar.
 
-Three days before packages are required, you need to freeze the docs repo:
+About three days before packages are required, you need to freeze the docs repo:
 
 . Go to https://github.com/uyuni-project/uyuni-docs/pulls and open every pull request in a tab.
 . Look at each PR and determine if it needs to be merged before packaging.
 You should be able to determine this based on PHP and core team meetings, but ask the PO if you're unsure about anything.
-. For PRs that do not need to be merged (or that will not be ready to be merged), edit the PR description, and add this as the top line:
+. For PRs that _do not_ need to be merged (or that will not be ready to be merged), edit the PR description, and add this as the top line:
 +
 ----
 # ***DO NOT MERGE. DOCS REPO IS FROZEN***
 ----
-. For PRs that do need to be merged, keep them open for now, you will need to come back to them.
+. For PRs that _do_ need to be merged, keep them open for now, you will need to come back to them.
 . Create the release checklist:
 +
 * For a SUMA release, go to https://github.com/SUSE/spacewalk/issues, click btn:[New issue], and select the ``Documentation Release Checklist - SUMA``.
@@ -362,9 +362,12 @@ You should be able to determine this based on PHP and core team meetings, but as
 Keep them at the top of the ``Doing`` list so you can easily find them.
 . As a courtesy to the rest of the team, add an announcement to the Rocket Chat channel stating that the docs repo is currently frozen.
 
+During the docs freeze, you need to keep a close eye on the release checklist, and ensure that things are being checked off as they are complete.
+This is especially important if you are not performing the packaging yourself, so that everyone knows what is happening.
 
 
-== Using Snippets
+
+== Snippets
 
 Snippets are short pieces of text that can be reused in various places in our documentation.
 These are useful in situations where we need to repeat the same content in multiple places, because we only need to maintain the content in a single location.
