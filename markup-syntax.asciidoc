@@ -243,7 +243,7 @@ At the appropriate location in the text, include this line:
 image::image_filename.png[scaledwidth=80%]
 ----
 
-image::books2.jpg[scaledwidth=80%]
+image::images/documentation.png[scaledwidth=80%]
 
 
 === Links
