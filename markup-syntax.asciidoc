@@ -390,15 +390,15 @@ When you have completed installation, you can set up the {productname} Server.
 For Uyuni, this renders at build time as:
 
 ----
-To install the {productname} Server:
-Download the ISO for the {productname} Server.
-When you have completed installation, you can set up the {productname} Server.
+To install the Uyuni Server:
+Download the ISO for the Uyuni Server.
+When you have completed installation, you can set up the Uyuni Server.
 ----
 
 For SUMA, this renders at build time as:
 
 ----
-To install the {productname} Server:
-Ensure you have the correct credentials for the {productname} Server.
-When you have completed installation, you can set up the {productname} Server.
+To install the SUSE Manager Server:
+Ensure you have the correct credentials for the SUSE Manager Server.
+When you have completed installation, you can set up the SUSE Manager Server.
 ----
