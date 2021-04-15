@@ -13,13 +13,13 @@ ifdef::env-github[]
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :fire:
 :warning-caption: :warning:
+// Table of contents
+:toc:
 // Section options
 :sectlinks:
 :sectanchor:
 :imagesdir: images
 endif::[]
-// Table of contents
-:toc:
 :imagesdir: images
 :sourcedir: .
 :uri-chrome-extension: https://chrome.google.com/webstore/detail/asciidoctorjs-live-previe/iaalpfgpbocpdfblpnhhgllgbdbchmia
