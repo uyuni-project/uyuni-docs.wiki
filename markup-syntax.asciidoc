@@ -317,7 +317,7 @@ Ignoring this information could lead to data loss.
 
 
 
-== Drafts
+=== Drafts
 You can specify content that should not be rendered in production documentation, for example for feature docs in development.
 To use draft syntax, add the ``:drafts:`` attribute to the header of the page.
 For example:
@@ -361,7 +361,7 @@ This will not be rendered in production docs.
 
 
 
-== Product name handling
+=== Product name handling
 
 We generate both SUMA and Uyuni documentation from the same source.
 Avoid specifying either SUMA or Uyuni in the documentation.
