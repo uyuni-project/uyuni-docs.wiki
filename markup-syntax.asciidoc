@@ -373,15 +373,15 @@ Always check that your ifevals are working correctly when you create a PR by bui
 // This is content that applies to both products.
 To install the {productname} Server:
 
-ifeval::[{uyuni-content} == true]
+/ifeval::[{uyuni-content} == true]
 // This content only applies to Uyuni.
 Download the ISO for the {productname} Server.
-endif::[]
+/endif::[]
 
-ifeval::[{suma-content} == true]
+/ifeval::[{suma-content} == true]
 // This content only applies to SUMA.
 Ensure you have the correct credentials for the {productname} Server.
-endif::[]
+/endif::[]
 
 // This is content that applies to both products.
 When you have completed installation, you can set up the {productname} Server.
