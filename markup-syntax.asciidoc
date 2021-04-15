@@ -389,12 +389,18 @@ When you have completed installation, you can set up the {productname} Server.
 
 For Uyuni, this renders at build time as:
 
+
 To install the {productname} Server:
+
 Download the ISO for the {productname} Server.
+
 When you have completed installation, you can set up the {productname} Server.
 
 For SUMA, this renders at build time as:
 
+
 To install the {productname} Server:
+
 Ensure you have the correct credentials for the {productname} Server.
+
 When you have completed installation, you can set up the {productname} Server.
