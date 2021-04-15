@@ -403,3 +403,16 @@ To install the SUSE Manager Server:
 Ensure you have the correct credentials for the SUSE Manager Server.
 When you have completed installation, you can set up the SUSE Manager Server.
 ----
+
+
+
+=== Cross-References
+
+To create a cross-reference, use this syntax:
+
+----
+For more information, see xref:installation:server-install.adoc[]
+----
+
+Ensure you always use the full path in the cross-reference, including the book name.
+This will prevent xrefs from breaking if the content is moved, and also renders better in PDF (where readers need to be able to parse the link themselves, without being able to click).
