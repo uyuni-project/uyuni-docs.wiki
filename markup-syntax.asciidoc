@@ -243,7 +243,8 @@ At the appropriate location in the text, include this line:
 image::image_filename.png[scaledwidth=80%]
 ----
 
-image::images/documentation.png[scaledwidth=80%]
+image::documentation.png[scaledwidth=80%]
+
 
 
 === Links
@@ -315,9 +316,9 @@ Ignoring this information could lead to data loss.
 
 
 
-== Working with Drafts
-You can specify content that should not be rendered in production documentation. (Feature docs in development)
-To use draft syntax, add the :drafts: attribute to the header of
+== Drafts
+You can specify content that should not be rendered in production documentation, for example for feature docs in development.
+To use draft syntax, add the ``:drafts:`` attribute to the header of the page.
 For example:
 
 [source, adoc]
@@ -328,6 +329,7 @@ For example:
 This will not be rendered in production docs.
 \endif::[]
 --
+
 
 
 === Tables
@@ -355,3 +357,32 @@ This will not be rendered in production docs.
   Longer Column A content | Cell content
 | Cell content          | Cell content
 |===
+
+
+
+== Product name handling
+
+We generate both SUMA and Uyuni documentation from the same source.
+Avoid specifying either SUMA or Uyuni in the documentation.
+Always use the ``{productname}`` entity instead, so that it is properly replaced at build time.
+
+If the content you are writing only applies to one product and not both, use the ``{productname}`` entity as usual, but wrap the content in an ifeval statement.
+Always check that your ifevals are working correctly when you create a PR by building the docs locally.
+
+----
+// This is content that applies to both products.
+To install the {productname} Server:
+
+ifeval::[{uyuni-content} == true]
+// This content only applies to Uyuni.
+Download the ISO for the {productname} Server.
+endif::[]
+
+ifeval::[{suma-content} == true]
+// This content only applies to SUMA.
+Ensure you have the correct credentials for the {productname} Server.
+endif::[]
+
+// This is content that applies to both products.
+When you have completed installation, you can set up the {productname} Server.
+----
