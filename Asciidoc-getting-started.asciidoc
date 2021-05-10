@@ -480,7 +480,7 @@ Ensure that...
 
 You can use objects as the uppermost item for any adoc element. 
 These can be used as cross references or as links.
-Use ids for objects in your documents similar to the following:
+Use IDs for objects in your documents similar to the following:
 
 ----
 [[gs-introduction]]
@@ -489,7 +489,7 @@ Use ids for objects in your documents similar to the following:
 [[at-command-line-tools]]
 ----
 
-For example if you would like to give a section an id:
+For example if you would like to give a section an ID:
 
 ----
 [[gs-getting-started-with-salt]]
