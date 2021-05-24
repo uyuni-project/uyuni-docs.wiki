@@ -47,6 +47,7 @@ If you check the contents of the directory now, you will see it doesn't have the
 git checkout -b 2020.06-updates-lbrindley
 ----
 . Copy the contents of the ``/build`` directory you saved locally into the ``uyuni-docs`` directory.
+. Make sure there is a `.nojekyll` file in the root of the branch. If there is not, create it: `touch .nojekyll`.
 . Commit the updated build files:
 +
 ----
