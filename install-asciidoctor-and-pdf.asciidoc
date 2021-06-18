@@ -47,7 +47,7 @@ gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 
 Install the image support package:
 
-You may need GraphicsMagick on your system as well:
+To use the prawn-gmagick gem you need GraphicsMagick on your system:
 
 ----
 sudo zypper install GraphicsMagick
