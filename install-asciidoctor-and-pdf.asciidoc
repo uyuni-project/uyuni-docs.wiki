@@ -45,6 +45,20 @@ Install support packages:
 gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 ----
 
+Install the image support package:
+
+You may need GraphicsMagick on your system as well:
+
+----
+sudo zypper install GraphicsMagick
+sudo zypper install GraphicsMagick-devel
+----
+
+----
+gem install prawn-gmagick -v 0.0.9
+----
+
+
 
 Now that the primary build tools are installed and setup lets build the docs. link:building-documentation[Building the Docs!]
 
