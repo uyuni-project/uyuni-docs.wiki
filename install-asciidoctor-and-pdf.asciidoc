@@ -47,6 +47,8 @@ gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 
 Install the image support package:
 
+__If you need support for additional image formats, such as GIF, TIFF, or interlaced PNG—​and you don’t want to convert those images to a supported format—​you must install the prawn-gmagick (>= 0.0.9)__
+
 To use the prawn-gmagick gem you need GraphicsMagick on your system:
 
 ----
