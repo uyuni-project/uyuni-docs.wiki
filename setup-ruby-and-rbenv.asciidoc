@@ -165,7 +165,7 @@ ruby -v
 ----
 +
 
-If you installed version *2.6.3* of Ruby, your output to the above command should look something like this:
+If you installed version *2.6.7* of Ruby, your output to the above command should look something like this:
 +
 
 ----
