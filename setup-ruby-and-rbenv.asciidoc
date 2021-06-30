@@ -21,7 +21,7 @@ __This guide has been adapted from link:https://www.digitalocean.com/community/t
 
 == Installing *rbenv* requirements
 
-This setup guide has been tested on __OpenSUSE Leap versions *15.1* and *15.0*.__
+This setup guide has been tested on __OpenSUSE Leap versions *15.2*, *15.1* and *15.0*.__
 
 [NOTE]
 ====
@@ -143,18 +143,18 @@ rbenv install -l
 
 . The output of that command should be a long list of versions that you can choose to install. Scroll to the top or pipe the command through less to see a page at a time `rbenv install -l | less`.
 
-. For our purposes we need to install **Ruby 2.6.3** __the latest stable version__:
+. For our purposes we need to install **Ruby 2.6.7** __the latest stable version__:
 +
 
 ----
-rbenv install 2.6.3
+rbenv install 2.6.7
 ----
 
 . To set this specific version of ruby as your *global* version run the following command:
 +
 
 ----
-rbenv global 2.6.3
+rbenv global 2.6.7
 ----
 
 . Verify that Ruby was properly installed by checking its version number:
