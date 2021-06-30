@@ -175,6 +175,8 @@ ruby 2.6.7p197 (2021-04-05 revision 67941) [x86_64-linux]
 
 To install and use a different version of Ruby, run the rbenv commands with a different version number, as in `rbenv install 2.5.0` and `rbenv global 2.5.0`.
 
+Once you install a new version of Ruby you will need to reinstall your gems, asciidoctor, asciidoctor-pdf etc as these are version specific and stored in an rbenv versioned directory.
+
 You now have at least one version of Ruby installed and have set your default Ruby version. Next, we will set up **asciidoctor** and **asciidoctor-pdf**.
 
 Continue to link:install-nvm[Install nvm]
