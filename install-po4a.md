@@ -14,6 +14,14 @@ As of this writing, no released operating system, not even openSUSE Tumbleweed, 
 * openSUSE Leap, Tumbleweed or SLES: https://build.opensuse.org/project/show/home:pagarcia:po4a
 * Ubuntu: https://launchpad.net/~pgquiles/+archive/ubuntu/uyuni
 
+Before installing ensure you have the required perl dependencies:
+
+```
+cpan install Locale::gettext
+cpan install Text::WrapI18N
+cpan install Term::ReadKey
+```
+
 In the case of openSUSE/SLES, if po4a from the operating system, or some other repository, is installed, make sure you allow vendor change for the right package to be picked up: `zypper up --allow-vendor-change po4a` 
 
 # Troubleshooting
