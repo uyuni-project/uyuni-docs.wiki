@@ -169,8 +169,8 @@ If you installed version *2.6.3* of Ruby, your output to the above command shoul
 +
 
 ----
-guides@linux-059r:~> ruby -v
-ruby 2.6.3p62 (2019-04-16 revision 67580) [x86_64-linux]
+guides@linux-059r:~> ruby --version
+ruby 2.6.7p197 (2021-04-05 revision 67941) [x86_64-linux]
 ----
 
 To install and use a different version of Ruby, run the rbenv commands with a different version number, as in `rbenv install 2.5.0` and `rbenv global 2.5.0`.
