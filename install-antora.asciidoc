@@ -36,7 +36,7 @@ antora version
 When you run **make antora-suma** or **make antora-uyuni** this module builds a lunrjs index for use with search along side the static site that is generated.
 
 ----
-npm i -g antora-site-generator-lunr
+npm i -g antora-site-generator-lunr@0.3.0
 ----
 
 
