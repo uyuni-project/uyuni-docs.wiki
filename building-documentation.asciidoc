@@ -33,6 +33,8 @@ Starting Assumptions::
 
 == Overview and Guides
 
+* link:testing-docs[Testing Local Documentation]
+
 * link:building-suma-docs[Building  and Publishing SUMA Documentation] - (HTML, PDF, OBS, API, DSC)
 
 * link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (HTML, PDF, OBS, API, Github Pages)
