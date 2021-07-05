@@ -33,13 +33,9 @@ Starting Assumptions::
 
 == Overview and Guides
 
-* link:antora-playbook[Our Antora Playbooks] - (suma-site.yml, uyuni-site.yml)
+* link:building-suma-docs[Building  and Publishing SUMA Documentation] - (HTML, PDF, OBS, API, DSC)
 
-* link:component-descriptor[Our Component Descriptor] - (antora.yml)
-
-* link:building-suma-docs[Building  and Publishing SUMA Documentation] - (Antora, PDF, OBS, API, Publishing)
-
-* link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (Antora, PDF, OBS, API, Publishing)
+* link:building-uyuni-docs[Building and Publishing UYUNI Documentation] - (HTML, PDF, OBS, API, Github Pages)
 
 
 
