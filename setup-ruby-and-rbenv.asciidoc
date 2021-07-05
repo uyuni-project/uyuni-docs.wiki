@@ -23,7 +23,7 @@ This setup guide has been tested on __OpenSUSE Leap versions *15.2*, *15.1* and 
 
 [NOTE]
 ====
-These requirements should be the same for most versions of OpenSUSE. If you come across any bugs please report them as a github issue at: link:https://github.com/SUSE/doc-susemanager/issues[doc-susemanager Issues]
+These requirements should be the same for most versions of OpenSUSE. If you come across any bugs please report them as a github issue at: link:https://github.com/uyuni-project/uyuni-docs/issues[Uyuni Docs Issues]
 ====
 
 .**Procedure: Installing rbenv**
