@@ -20,7 +20,7 @@ endif::[]
 
 == Building SUMA Docs
 
-. Checkout a local clone of our git repo and ensure you have followed our toolchain installation guide. 
+. Checkout a local clone of our git repository and ensure you have followed our toolchain installation guide. 
 
 . The following command will build our html pages, and PDF documents for supported translations:
 +
@@ -28,7 +28,7 @@ endif::[]
 make antora-suma
 ----
 
-. If you wish to save time, you can also build invidivual languages (This will build both HTML and PDF documents in Korean:
+. If you wish to save time, you can also build individual languages. For example the following command will build the Korean HTML and PDF documents:
 + 
 ----
 make antora-suma-ko
