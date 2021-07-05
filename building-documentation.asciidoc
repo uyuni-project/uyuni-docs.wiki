@@ -23,7 +23,7 @@ From this page you will find an overview of our build process and resources for 
 Requirements::
 * **You have setup our toolchain**
 
-* **You have cloned the uyuni-project repository (master branch)**
+* **You have cloned the uyuni-project repository**
 
 
 
