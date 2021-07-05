@@ -6,7 +6,8 @@ When writing docs for new features our policy is for you to test your build befo
 
 This step assumes you have been working on a local checkout, and on your own feature branch. 
 
-. `make antora-uyuni-en` or `antora-suma-en`
+. `make antora-uyuni-en` or `antora-suma-en` 
+(Unless you are working with translations you should only ever need to run a build against the English locale.)
 
 . Review the following list while reviewing your work in the build directory `index.html` and `pdf/`
 
