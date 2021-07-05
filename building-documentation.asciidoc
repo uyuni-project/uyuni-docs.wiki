@@ -27,13 +27,13 @@ Requirements::
 
 
 
-== Overview and Guides
+== Overview and guides
 
-* link:testing-docs[Testing Local Documentation]
+* link:testing-docs[Testing local documentation]
 
-* link:building-uyuni-docs[Building and Publishing UYUNI Documentation] 
+* link:building-uyuni-docs[Building and publishing UYUNI documentation] 
 
-* link:building-suma-docs[Building  and Publishing SUMA Documentation] 
+* link:building-suma-docs[Building  and publishing SUMA documentation] 
 
 
 
