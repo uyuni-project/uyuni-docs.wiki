@@ -29,3 +29,5 @@ Ensure you are getting the results you expect, again check that you have closed 
 . Have you made branding changes? Has it affected the UI in any way? 
 
 . PDF entities are currently stored in `branding/pdf/entities.adoc`. Entities must be adjusted here, and in `suma-site.yml` and `uyuni-site.yml`. _We are working on a new process to reduce this to one configuration file_
+
+. After pushing a commit to your remote PR branch check GitHub actions to see if there are any failures, if so fix them or report the failure as an issue. 
