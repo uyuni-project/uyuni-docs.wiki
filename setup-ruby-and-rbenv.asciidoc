@@ -17,8 +17,6 @@ endif::[]
 If you would like to use the full capabilities of our toolchain you need to install and configure Ruby. The easiest way to get Ruby up and running is to follow our *rbenv* guide.
 Using _rbenv_ will allow you to easily manage multiple ruby versions and gems(Ruby software packages) without __affecting your system libraries__.
 
-__This guide has been adapted from link:https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-18-04[How To Install Ruby on Rails with rbenv on Ubuntu 18.04] for Ubuntu 18.04 and from link:https://en.opensuse.org/User:Tsu2/Install_Ruby[Tsu2's Ruby Guide for OpenSUSE]__.
-
 == Installing *rbenv* requirements
 
 This setup guide has been tested on __OpenSUSE Leap versions *15.2*, *15.1* and *15.0*.__
