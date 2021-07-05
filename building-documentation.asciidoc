@@ -26,8 +26,8 @@ These pages are in progress. Keep an eye on them!
 From this page you will find an overview of our build process and resources for building and publishing our outputs.
 
 Starting Assumptions::
-* **You have setup our toolchain**
-* **You have cloned the doc-susemanager repository (master branch)**
+* **!You have setup our toolchain**
+* **!You have cloned the uyuni-project repository (master branch)**
 
 
 
