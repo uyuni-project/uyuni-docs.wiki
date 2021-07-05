@@ -4,7 +4,7 @@ When writing docs for new features our policy is for you to test your build befo
 
 == Running a test build
 
-This step assumes you have been working on a local checkout, on your own feature branch. 
+This step assumes you have been working on a local checkout, and on your own feature branch. 
 
 . `make antora-uyuni-en` or `antora-suma-en`
 
