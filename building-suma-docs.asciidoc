@@ -28,7 +28,7 @@ endif::[]
 make antora-suma
 ----
 
-. If you wish to save time, you can also build invidivual languages:
+. If you wish to save time, you can also build invidivual languages (This will build both HTML and PDF documents in Korean:
 + 
 ----
 make antora-suma-ko
