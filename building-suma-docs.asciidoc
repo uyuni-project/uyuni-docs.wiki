@@ -18,111 +18,22 @@ endif::[]
 
 
 
-== Building antora-suma
+== Building SUMA Docs
 
-.**Procedure: Building SUMA Docs**
-. From your local git checkout run the following command to see all available build options:
-+
+. Checkout a local clone of our git repo and ensure you have followed our toolchain installation guide. 
 
-----
-make help
-----
-+
-
-image::make-help.png[]
-
-. To build the suma static HTML pages and PDF documents run:
+. The following command will build our html pages, and PDF documents for supported translations:
 +
 ----
 make antora-suma
 ----
 
-
-== Building PDF Documents
-
-
-
-=== Build Single SUMA PDF Documents
-
-The following guides are currently available.
-
-[TIP]
-====
-If you are having troubles building a guide, check the *antora.yml* file to ensure a book is not commented out. For example architecture. (This book is not actively published.)
-====
-
-Run *make* with one of the following build targets to build a single book.
-
-[stripes=none]
-|===
-| Command | Output
-
-a|
+. If you wish to save time, you can also build invidivual languages:
++ 
 ----
-make pdf-install-suma
+make antora-suma-ko
 ----
 
-| SUMA Installation Guide
-
-a|
-----
-make pdf-client-config-suma
-----
-
-| SUMA Client Configuration Guide
-
-a|
-----
-make pdf-upgrade-suma
-----
-
-| SUMA Upgrade Guide
-
-a|
-----
-make pdf-reference-suma
-----
-
-| SUMA Reference Manual
-
-a|
-----
-make pdf-administration-suma
-----
-
-| SUMA Administration Guide
-
-a|
-----
-make pdf-salt-suma
-----
-
-| SUMA Salt Guide
-
-a|
-----
-make pdf-retail-suma
-----
-
-| SUMA Retail Guide
-
-a|
-----
-make pdf-architecture-suma
-----
-
-| SUMA Architecture Guide
-
-|===
-
-
-=== Build the SUMA PDF Collection
-
-Run *make* with the following build target to build the SUMA PDF collection. Keep in mind that by default when building with `make antora-suma` the entire PDF collection is built automatically.
-
-* `make pdf-all-suma`
-+
-Build the **SUMA PDF Collection**
 
 == Building SUMA OBS Packages
 
