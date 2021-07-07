@@ -17,12 +17,10 @@ endif::[]
 :sectlinks:
 
 
-
-
 == Building SUMA obs packages
 
 Starting Assumptions::
-You have the SUSE OBS tools setup on your local machine and you have an internal account
+You have the SUSE OBS tools setup on your local machine, and you have an internal account at `build.suse.de`
 
 For more information on setting up OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
@@ -292,8 +290,8 @@ osc sr -m 'update'
 
 
 
-=== Publishing for documentation.suse.com (docserv)
+== Publishing for documentation.suse.com (docserv)
 
-=== Publishing SUMA API Docs
+== Publishing SUMA API Docs
 
 

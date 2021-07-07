@@ -19,23 +19,11 @@ endif::[]
 
 == Building antora-uyuni
 
-.**Procedure: Building UYUNI Docs**
-. From your local git checkout run the following command to see all available build options:
-+
-
-----
-make help
-----
-+
-
-image::make-help.png[]
-
 . To build the Uyuni static HTML pages and PDF documents run:
 +
 ----
 make antora-uyuni
 ----
-
 
 
 == Building PDF Documents
@@ -47,88 +35,6 @@ make help
 ----
 
 
-=== Build Single Uyuni PDF Documents
-
-The following guides are currently available.
-
-[TIP]
-====
-If you are having troubles building a guide, check the *antora.yml* file to ensure a book is not commented out. For example architecture. (This book is not actively published.)
-====
-
-Run *make* with one of the following build targets to build a single book.
-
-[stripes=none]
-|===
-| Command | Output
-
-a|
-----
-make pdf-install-uyuni
-----
-
-| Uyuni Installation Guide
-
-a|
-----
-make pdf-client-config-uyuni
-----
-
-| Uyuni Client Configuration Guide
-
-a|
-----
-make pdf-upgrade-uyuni
-----
-
-| Uyuni Upgrade Guide
-
-a|
-----
-make pdf-reference-uyuni
-----
-
-| Uyuni Reference Manual
-
-a|
-----
-make pdf-administration-uyuni
-----
-
-| Uyuni Administration Guide
-
-a|
-----
-make pdf-salt-uyuni
-----
-
-| Uyuni Salt Guide
-
-a|
-----
-make pdf-retail-uyuni
-----
-
-| Uyuni Retail Guide
-
-a|
-----
-make pdf-architecture-uyuni
-----
-
-| Uyuni Architecture Guide
-
-|===
-
-
-
-=== Build the Uyuni PDF Collection
-
-Run *make* with the following build target to build the Uyuni PDF collection. Keep in mind that by default when building with `make antora-uyuni` the entire PDF collection is built automatically.
-
-* `make pdf-all-uyuni`
-+
-Build the **Uyuni PDF Collection**
 
 == Building Uyuni OBS Packages
 
