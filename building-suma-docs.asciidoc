@@ -17,26 +17,252 @@ endif::[]
 :sectlinks:
 
 
-== Building SUMA IBS packages
+== Branch conventions
 
-=== Requirements
+.**Procedure: Configuring SUMA docs for publishing**
+We use the following version conventions for publishing for all targets.
 
-* You have the SUSE OBS tools setup on your local machine, and you have an internal account at `build.suse.de`
-
-For more information on setting up OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
-
-* Our documentation tool chain should be installed. link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
-
-=== Preparing configuration files
-
-
-.**Procedure: Packaging SUMA Docs**
-. Create a new branch from master for this release, and push it:
+. Create a new branch from *master* for this release, and push it:
 +
 ----
-git checkout -b manager-x.y-betax
+git checkout -b manager-x.y-betax        // for development
+
+git checkout -b manager-x.y              // for major release
+
+git checkout -b manager-x.y-MU-x.y.z     // for a maintenance update
+
 git push
 ----
+
+
+== Building SUMA IBS packages
+
+
+=== Requirements for building
+
+* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
+
+
+=== WEBUI playbook files
+
+. From your local git checkout of uyuni-docs *modify* the *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI.
++
+[source, yaml]
+----
+site:
+  title: SUSE Manager Documentation
+  start_page: suse-manager::index
+  #url: https://documentation.suse.com/external-tree/en-us/suma/4.0/
+  #url: https://documentation.suse.com/external-tree/en-us/suma/4.1/
+  #url: https://documentation.suse.com/suma/4.2/
+----
++
+
+. Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
++
+[source, yaml]
+----
+asciidoc:
+  attributes:
+    # If you add a new entity here, remember you need to add it to uyuni-site.yml and
+    # branding/pdf/entities.adoc as well!
+    #
+    # Adjust <productnumber>, <docversion>, and <minorversion> numbers at release
+    productname: 'SUSE Manager'
+    productnumber: '4.2'
+    docversion: '4.2'
+    minorversion: '4.2.1'
+    saltversion: 3002
+    sles-version: 15
+    sp-version: SP3   # use for normal text
+    sp-vert: sp3      # use for terminal block
+    sp-version-l: sp3
+    smrproductnumber: 4.2
+    opensuse-version: 15.3
+----
++
+
+. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
++
+[source, asciidoc]
+----
+:smrproductnumber: 4.2
+:productnumber: 4.2
+:docversion: 4.2
+:saltversion: 3002
+:sles-version: 15
+:sp-version: SP3
+:sp-version-l: sp3
+----
++
+
+. Select the following *ui.bundle* and *supplemental_files* values using comments:
++
+[source, yaml]
+----
+ui:
+  bundle:
+    #url: ./branding/default-ui/suma/susecom-ui-branding-2021.zip
+    url: ./branding/default-ui/suma/webui-branding-2020-default_ui.zip
+    snapshot: true
+
+  #supplemental_files: ./branding/supplemental-ui/suma/susecom-branding-2021
+  supplemental_files: ./branding/supplemental-ui/suma/webui-branding-2020
+----
+
+=== Build the packages
+
+Build the OBS packages. From the local checkout directory on the command line run:
+
+.For SUMA
+----
+make obs-packages-suma
+----
+
+. Now that you have the packages built configure your environment variables for OBS on the CLI:
++
+----
+OBS_USER=keichwa
+OBS_USER=jcayouette
+OBS_USER=ornela // Ornela please add your user here
+----
+
+. Add the target repo.
+For SUMA point releases, this will be `Devel:Galaxy:Manager:X.Y`.
+For SUMA alpha and beta releases, use `Devel:Galaxy:Manager:Head`.
+
++
+For example:
++
+----
+OBS_REPO=Devel:Galaxy:Manager:4.2      // Current major release
+
+OBS_REPO=Devel:Galaxy:Manager:Head     // Master branch
+----
+
+
+. Checkout the docs package from OBS:
++
+For SUSE Manager:
++
+----
+osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
+----
++
+For Uyuni:
++
+----
+osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
+----
++
+If this fails with a 404, go to the IBS (for SUMA) or the OBS (for Uyuni) site and log in, then try again.
++ 
+. Copy the two new packages located in *build/packages* into"
++
+----
+build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
+----
+
+. Change into the OBS checkout dir:
++
+----
+cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
+----
+
+. Create the changes files. You need to have the exact same changes in two files.
+For SUSE Manager, these are called:
+* ``susemanager-docs_en.changes``
+* ``susemanager-doc-indexes.changes``.
+
++
+----
+osc vc susemanager-docs_en.changes
+----
+
++
+Copy the changes from the .changelog file under the timestamp, and save.
+It should look something like this:
++
+.*susemanager-docs_en.changes*
+----
+
+-------------------------------------------------------------------
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
+
+- Updated wording for prometheus section
+- Jeos VM update
+- Port 8050 for graphical console display
+- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+
+-------------------------------------------------------------------
+----
++
+For Uyuni, you also need to add the release number as the top entry in both files, like this:
++
+----
+Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
+
+- Version 2020.06
+- Updated wording for prometheus section
+----
+
+. Repeat for the other file:
++
+----
+osc vc susemanager-doc-indexes.changes
+----
++
+Or:
++
+----
+osc vc uyuni-doc-indexes.changes
+----
++
+Make sure the changes are exactly the same!
+The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
+
+. For Uyuni, you also need to update the version number in the .spec files.
+Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
++
+----
+Name:           uyuni-doc-indexes
+Version:        2020.06
+Release:        0
+----
++
+Save the files.
+
+. Check in the changes. This will also start the build:
++
+----
+osc ci -m "update"
+----
+
+. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
++
+----
+osc pr
+----
++
+Alternatively, you can go to the OBS or IBS site to watch progress.
+ 
+. Once you are certain doc packages are building properly on OBS submit an service request to Julio (If everything looks good he will accept and the docs will be included in the new RPM's.):
++
+----
+osc sr -m 'update'
+----
+
+
+
+
+
+== Publishing for documentation.suse.com
+
 . From your local git checkout of uyuni-docs *modify* your *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI since the files are stored locally.
 +
 [source, yaml]
@@ -131,169 +357,6 @@ ui:
   # - susecom (suse.com/documentation publishing and docserv)
   supplemental_files: ./branding/supplemental-ui/suma/suma-webui
 ----
-
-. Build the OBS packages.
-+
-For SUSE Manager:
-+
-----
-make obs-packages-suma
-----
-+
-For Uyuni:
-+
-----
-make obs-packages-uyuni
-----
-
-. Now that you have the packages built configure your environment variables for OBS on the CLI:
-+
-----
-OBS_USER=keichwa
-OBS_USER=jcayouette
-OBS_USER=lbrindley
-----
-
-. Add the target repo.
-For SUMA point releases, this will be `Devel:Galaxy:Manager:X.Y`.
-For SUMA alpha and beta releases, use `Devel:Galaxy:Manager:Head`.
-For Uyuni, use `systemsmanagement:Uyuni:Master`.
-+
-For example:
-+
-----
-OBS_REPO=Devel:Galaxy:Manager:Head
-----
-+
-For Uyuni:
-+
-----
-OBS_REPO=systemsmanagement:Uyuni:Master
-----
-
-. Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build).
-+
-For SUSE Manager:
-+
-----
-osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
-----
-+
-For Uyuni:
-+
-----
-osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
-----
-+
-If this fails with a 404, go to the IBS (for SUMA) or the OBS (for Uyuni) site and log in, then try again.
-+ 
-. Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* or *home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en*
-
-. Change into the OBS checkout dir:
-+
-----
-cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
-----
-+
-Or:
-+
-----
-cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
-----
-
-. Create the changes files. You need to have the exact same changes in two files.
-For SUSE Manager, they are called ``susemanager-docs_en.changes`` and ``susemanager-doc-indexes.changes``.
-For Uyuni, they are called ``uyuni-docs_en.changes`` and ``uyuni-doc-indexes.changes``
-+
-----
-osc vc susemanager-docs_en.changes
-----
-+
-Or:
-+
-----
-osc vc uyuni-docs_en.changes
-----
-+
-Copy the changes from the .changelog file under the timestamp, and save.
-It should look something like this:
-+
-.*susemanager-docs_en.changes*
-----
-
--------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
-
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
-
--------------------------------------------------------------------
-----
-+
-For Uyuni, you also need to add the release number as the top entry in both files, like this:
-+
-----
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
-
-- Version 2020.06
-- Updated wording for prometheus section
-----
-
-. Repeat for the other file:
-+
-----
-osc vc susemanager-doc-indexes.changes
-----
-+
-Or:
-+
-----
-osc vc uyuni-doc-indexes.changes
-----
-+
-Make sure the changes are exactly the same!
-The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
-
-. For Uyuni, you also need to update the version number in the .spec files.
-Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
-+
-----
-Name:           uyuni-doc-indexes
-Version:        2020.06
-Release:        0
-----
-+
-Save the files.
-
-. Check in the changes. This will also start the build:
-+
-----
-osc ci -m "update"
-----
-
-. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
-+
-----
-osc pr
-----
-+
-Alternatively, you can go to the OBS or IBS site to watch progress.
- 
-. Once you are certain doc packages are building properly on OBS submit an service request to Julio (If everything looks good he will accept and the docs will be included in the new RPM's.):
-+
-----
-osc sr -m 'update'
-----
-
-
-
-
-
-== Publishing for documentation.suse.com (docserv)
 
 == Publishing SUMA API Docs
 

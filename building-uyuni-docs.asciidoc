@@ -17,114 +17,129 @@ endif::[]
 :sectlinks:
 :table-stripes: none
 
-== Building antora-uyuni
+== Branch conventions
 
-. To build the Uyuni static HTML pages and PDF documents run:
+
+.**Procedure: Configuring UYUNI docs for publishing**
+We use the following version conventions for publishing for all targets.
+
+. Create a new branch from *master* for this release, and push it:
 +
 ----
-make antora-uyuni
+git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month
+
+git push
 ----
 
 
-== Building PDF Documents
-
-To see which Uyuni build targets are available for PDF run the following command from your doc-susemanager checkout:
-
-----
-make help
-----
+== Building UYUNI OBS packages
 
 
+=== Requirements for building
 
-== Building Uyuni OBS Packages
+* You have the SUSE Open build service tools setup on your local machine, and you have an account at `build.suse.org`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
-Starting Assumptions::
-You have the SUSE OBS tools setup on your local machine and you have an account at link:https://build.opensuse.org/[build.opensuse.org]
-
-For more information on setting up OBS see link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
 
-=== Preparing to Package
+=== WEBUI playbook files
 
-.**Procedure: Packaging Uyuni Docs**
-
-. From your local git checkout of doc-susemanager *check* your *uyuni-site.yml* file. Ensure the following values are set.
+. From your local git checkout of uyuni-docs in *uyuni-site.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
 +
 [source, yaml]
 ----
-# Doc site [title, and start page]
 site:
   title: Uyuni Documentation
-  start_page: uyuni::index-uyuni
-  url: https://www.uyuni-project.org/uyuni-docs
+  start_page: uyuni::index
+  url: https://www.uyuni-project.org/uyuni-docs/
 ----
 +
 
-. Under the *content.sources* key comment out the local key, you want to build from the remote:
-+
-
-[source, yaml]
-----
-content:
-  sources:
-
-  # Uncomment to build from your local git clone
-  #- url: .
-
-  # Uncomment to build from the remote github repository.
-  - url: https://github.com/SUSE/doc-susemanager.git
-
-    # To build locally ensure you have your current local branch listed.
-    branches:
-    - 'master'
-----
-+
-
-. Select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *OBS* you would set the following :
+. Check the following attributes in the **uyuni-site.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
 +
 [source, yaml]
 ----
-    # Choose a default-ui to use
-    # - uyuni-default.zip (product branding theme OBS)
-    # - uyuni-primary.zip (do not use, will release with uyuni landing page)
+asciidoc:
+  attributes:
+    productname: 'Uyuni'
+    productnumber: '2021.07'
+    docversion: '2021.07'
+    minorversion: '2021.07'
+    saltversion: 3002
+    sles-version: 15
+    sp-version: sp3
+    sp-vert: sp3 # use for terminal block
+    sp-version-l: sp3
+    smrproductnumber: 4.2
+    opensuse-version: 15.3
+----
++
+
+. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
++
+[source, asciidoc]
+----
+:productnumber: 2021.07
+:docversion: 2021.07
+:saltversion: 3002
+:sles-version: 15
+:sp-version: SP3
+:sp-version-l: sp3
+:opensuse-version: 15.3
+----
++
+
+. Select the following *ui.bundle* key using comments `webui-branding-2020-default_ui.zip` and *ui.supplemental_files* `webui-branding-2020`.
++
+[source, yaml]
+----
 ui:
   bundle:
-    url: ./branding/default-ui/uyuni/uyuni-primary.zip
+    url: ./branding/default-ui/suma/latest-bundle.zip
     snapshot: true
 
-    # - uyuni-depreciated (use for now)
-    # - uyuni-webui (for gh-pages and WebUI will release with uyuni landing page)
   supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-webui
 ----
 
-. Build the OBS packages:
+=== Build the packages
+
+. Build the OBS packages. From the local checkout directory on the command line run:
 +
+.example
 ----
 make obs-packages-uyuni
 ----
 
-. Now that you have the packages built configure your environment variables for OBS on the CLI:
+. Once packages are built configure the correct environment variables for OBS:
 +
+.example
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
-OBS_USER=lbrindley
+OBS_USER=ornela // Ornela please add your user here
 ----
 
-. Add the target repo, in almost all cases this will be Master:
+. Add the target OBS repo.
+For Uyuni, use:
 +
+.example
 ----
-Add for Master:
 OBS_REPO=systemsmanagement:Uyuni:Master
 ----
 
-. Checkout the docs package from OBS (usually I check it out into my doc-susemanager/build folder as it is cleaned up anyway on a new build):
+. Checkout the docs package from OBS:
+
 +
 ----
 osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 ----
-
-. Copy the two new packages located in *build/packages* into *build/home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en*
++
+*If this fails with a 404, login to your account at build.suse.org and try again.*
++
+. Copy the two new packages located in *build/packages* into:
++
+`build/home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en`
 
 . Change into the OBS checkout dir:
 +
@@ -132,26 +147,30 @@ osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
 ----
 
-. Make a new version change before checkin. You need to have the exact same changes in two files:
+. Create the changes files. You need to have the exact same changes in two files.
 +
-----
-uyuni-docs_en.changes
-uyuni-doc-indexes.changes
-----
-+
+For Uyuni, they are named:
 
-I usually make the changes to one then copy them to the other file. They must have the same timestamps see the examples below:
+* ``uyuni-docs_en.changes``
+* ``uyuni-doc-indexes.changes``
+
 +
 ----
 osc vc uyuni-docs_en.changes
 ----
+
+. Copy the changes from the .changelog file under the timestamp, and save. release number as the top entry in both files.
+It should look something like this:
 +
 .*uyuni-docs_en.changes*
+
+.example
 ----
 
 -------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
+Wed July 7 15:16:07 UTC 2021 - Joseph Cayouette <USER-EMAIL@suse.com>
 
+- Version 2021.07   <---- BUMP VERSION
 - Updated wording for prometheus section
 - Jeos VM update
 - Port 8050 for graphical console display
@@ -160,61 +179,51 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 - Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
-
 ----
-+
-Make an exact copy of your changes above including white space and add them to the doc indexes.
+
+. Repeat for the other file:
 +
 ----
 osc vc uyuni-doc-indexes.changes
 ----
 +
+*Make sure the changes are exactly the same!*
+The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
-.*uyuni-doc-indexes.changes*
+. For Uyuni, you need to update the version release number in the .spec files.
+Open the following files in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
+
+* ``uyuni-docs_en.spec``
+* ``uyuni-doc-indexes.spec``
++
+.example
 ----
-
--------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
-
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
-
--------------------------------------------------------------------
-
+Name:           uyuni-doc-indexes
+Version:        2020.06
+Release:        0
 ----
 +
+Save the files.
 
-. Update the spec version in both **uyuni-docs_en.spec** and **uyuni-doc-indexes.spec**:
-+
-----
-Version:        2020.04
-----
-+
-
-. Checkin the changes:
+. Check in the changes. This will also start the build:
 +
 ----
 osc ci -m "update"
 ----
 
-. You can check the build results in your home project; e.g. with:
+. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
 +
 ----
 osc pr
 ----
++
+Alternatively, you can go to the OBS or IBS site to watch progress.
 
-. Once you are certain doc packages are building properly on OBS submit an service request to Julio (If everything looks good he will accept and the docs will be included in the new RPM's.):
+. Once you are certain doc packages are building properly on OBS submit an service request to Julio (After a successful review he will accept the *service request*, and the docs will be included in the new RPM's.):
 +
 ----
 osc sr -m 'update'
 ----
-
-This completes publishing on OBS.
-
 
 == Publishing Uyuni Documentation
 
