@@ -33,21 +33,23 @@ If you are unsure, ask the squad coordinator, or another team member.
 == Issue Handling
 
 We handle incoming requests for changes from several different sources.
-Ultimately, all work requests end up in the Docs project board in the `spacewalk` repository.
+Ultimately, all work requests end up in the Docs project board in the `spacewalk` repository: https://github.com/SUSE/spacewalk/projects/31
 
 
 === Spacewalk Repo
 
 Issues raised internally should be created in the `spacewalk` GitHub repository.
-In this repository, issues assigned to the ``Docs`` project board are automatically moved to the backlog.
-When they are closed, they automatically move to done.
+In this repository, issues assigned to the ``Docs`` project board are automatically moved to the Backlog.
+When they are closed, they automatically move to column Done.
 
 The squad coordinator grooms the backlog at least weekly, and assigns tags as appropriate:
 
-* All issues that require attention from our squad require the ``docs-squad`` tag.
-* Issues that pertain to changes in the docs suite require the ``documentation`` tag.
-* Issues that pertain to the docs toolchain require the ``doc-process`` tag.
-* Use the ``Needs SME`` and ``Needs QA`` tags as required.
+* ``docs-squad`` - all issues that require attention from our squad
+* ``documentation`` - issues that pertain to changes in the docs suite 
+*  ``doc-process`` - issues that pertain to the docs toolchain
+* ``Needs SME`` and ``Needs QA`` - use as required.
+
+
 
 
 === Uyuni-docs Repo
@@ -55,8 +57,10 @@ The squad coordinator grooms the backlog at least weekly, and assigns tags as ap
 External users of the docs raise issues for us in the ``uyuni-docs`` GitHub repository.
 In this repository, you need to manually include issues on our squad board.
 Do this by creating a note in the backlog, and adding a link to the issue as the contents of the note.
+
 When you add an issue from the ``uyuni-docs`` repo to our board, add the ``docs backlog`` tag to the issue.
 It is also a good idea to thank the contributor for the issue, to make it clear that someone on the squad has seen the issue, and it is going to be handled.
+
 You need to manually progress these issues through the columns on the board, they are not automated.
 
 
@@ -68,7 +72,7 @@ The ``doc-susemanager`` repository is deprecated, and must not be used for eithe
 
 === Bugzilla
 
-When bugs are raised against the documentation, the RRBG creates a GH issue in the `spacewalk` repository and adds it to the ``docs`` project.
+When bugs are raised against the documentation, the RRBG creates a GitHub issue in the `spacewalk` repository and adds it to the ``docs`` project.
 From there, they are handled in the same way as other issues in the `spacewalk` repository.
 
 
@@ -109,13 +113,14 @@ The next MU or Beta release is created from the feature branch.
 
 The currently maintained feature branches are:
 
+* 4.2: ``manager-4.2``
 * 4.1: ``manager-4.1``
 * 4.0: ``manager-4.0``
 
 Older versions of the documentation (3.2 and earlier) are no longer maintained.
 
 For example, I want to get a fix into the 4.1.4 MU.
-I would create a PR to ``master`` with the fix and an appropriate changelog entry, and ensure I check the ``master`` and ``4.1`` checkboxes in my PR description.
+I would create a PR to ``master`` with the fix and an appropriate changelog entry, and ensure I check the ``master`` and ``4.1`` checkboxes in my PR description..
 
 image::target_branches.jpeg[scaledwidth=80%]
 
