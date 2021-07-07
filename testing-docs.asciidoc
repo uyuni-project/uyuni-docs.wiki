@@ -1,33 +1,45 @@
 = Testing local documentation builds
 
-When writing docs for new features our policy is for you to test your build before submitting a PR. Make sure you have not introduced a critical bug. In general Asciidoctor is an excellent format for writers with minimal number of gotchas. However there are a few caveats that can bite.  
+When writing docs for new features our policy is for you to test your build before submitting a PR. Make sure you have not introduced a critical bug. In general Asciidoctor is an excellent format for writers with minimal number of gotchas. However, there are a few caveats.
 
 == Running a test build
 
-This step assumes you have been working on a local checkout, and on your own feature branch. 
+. Checkout a local clone of our git repository and ensure you have followed our toolchain installation guide.
 
-. `make antora-uyuni-en` or `antora-suma-en` 
-(Unless you are working with translations you should only ever need to run a build against the English locale.)
+. To save time, build an individual language. (This will skip building static html and pdf documents for each language.) Unless you are working with translations you should only ever need to run a build against the English locale. For example the following command will build the English outputs only:
++
+----
+make antora-suma-en
+----
 
-. Review the following list while reviewing your work in the build directory `index.html` and `pdf/`
+. The following command will build all of our translated html pages and PDF documents(Required for publishing to documentation.suse.com:
++
+----
+make antora-suma
+----
+
+All documents are placed into the `build/LANG/` directory.
+
+Review the following list while reviewing your work in the build directory `index.html` and `pdf/BOOKNAME`
 
 
+== Visual Inspection
 
-== List of items to check
+Visually inspect your work after a successful build:
 
-Look for the following after a successful build:
-
-. Check the left navigation, does it appear as you expect? 
+* Check the left navigation, does it appear as you expect?
 This ensures you have closed your Asciidoctor blocks (tables, examples, callouts, admonitions etc). 
 
-. Check the html and PDF output for the part of the document you worked on.
+* Check the html and PDF output for the part of the document you worked on.
 Ensure you are getting the results you expect, again check that you have closed your adoc blocks properly.
 
-. Are your entities correct? `{productname}`, `{productnumber}` etc? 
+* Are your entities correct? `{productname}`, `{productnumber}` etc?
 PDF entities are currently stored in `branding/pdf/entities.adoc`. Entities must be adjusted here, and in `suma-site.yml` and `uyuni-site.yml`. _We are working on a new process to reduce this to one configuration file_
 
-. In the html output enter a search term then hover over the result. Verify that the url leads to the correct destination (D.S.C, ghpages. The webui currently should provide no search functionality)
+* In the html output enter a search term then hover over the result. Verify that the url leads to the correct destination (D.S.C, ghpages. The products webui currently should provide no search functionality)
 
-. Have you made branding changes? Has it affected the UI in any way? 
+* Have you made branding changes? Has it affected the UI in any way?
 
-. After pushing a commit to your remote PR branch check GitHub actions to see if there are any failures, if so fix them or report the failure as an issue. 
+* After pushing a commit to your remote PR branch check GitHub actions to see if there are any failures, if so fix them or report the failure as an issue.
+
+* Does the build throw any noticeable errors? (Asciidoctor PDF or Antora)

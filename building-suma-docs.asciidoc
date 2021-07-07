@@ -18,24 +18,6 @@ endif::[]
 
 
 
-== Building SUMA docs
-
-. Checkout a local clone of our git repository and ensure you have followed our toolchain installation guide. 
-
-. The following command will build our html pages, and PDF documents for supported translations:
-+
-----
-make antora-suma
-----
-
-. If you wish to save time, you can also build individual languages. For example the following command will build the Korean HTML and PDF documents:
-+ 
-----
-make antora-suma-ko
-----
-
-All documents are placed into the `build` directory. 
-
 
 == Building SUMA obs packages
 
