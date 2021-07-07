@@ -318,8 +318,8 @@ make antora-suma
 
 === Publishing on docserv
 
-=== Configuring docserv (Yearly)
 
-== Publishing SUMA API Docs to documentation.suse.com
+== Publishing SUMA API Docs
 
+== Configuring docserv (Yearly)
 
