@@ -38,7 +38,7 @@ git push
 == Building SUMA IBS packages
 
 
-=== Requirements for building
+=== Requirements
 
 * You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
 For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
@@ -46,7 +46,7 @@ For more information on configuring OBS see the link:https://en.opensuse.org/ope
 * Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
 
-=== WEBUI playbook files
+=== Configuring the WEBUI playbook files
 
 . From your local git checkout of uyuni-docs *modify* the *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI.
 +
@@ -258,10 +258,11 @@ osc sr -m 'update'
 ----
 
 
-
-
-
 == Publishing for documentation.suse.com
+
+=== Requirements for building
+
+=== Configuring SUSECOM playbook files
 
 . From your local git checkout of uyuni-docs *modify* your *suma-site.yml* file. Enable the *site.url* key by removing a comment on your target release:
 +
@@ -332,6 +333,11 @@ ui:
 ----
 make antora-suma
 ----
+
+
+=== Publishing on docserv
+
+=== Configuring docserv (Yearly)
 
 == Publishing SUMA API Docs to documentation.suse.com
 
