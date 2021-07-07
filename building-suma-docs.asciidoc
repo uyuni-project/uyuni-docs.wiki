@@ -17,15 +17,18 @@ endif::[]
 :sectlinks:
 
 
-== Building SUMA obs packages
+== Building SUMA IBS packages
 
-Starting Assumptions::
-You have the SUSE OBS tools setup on your local machine, and you have an internal account at `build.suse.de`
+=== Requirements
+
+* You have the SUSE OBS tools setup on your local machine, and you have an internal account at `build.suse.de`
 
 For more information on setting up OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
+* Our documentation tool chain should be installed. link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
-=== Preparing to package
+=== Preparing configuration files
+
 
 .**Procedure: Packaging SUMA Docs**
 . Create a new branch from master for this release, and push it:
