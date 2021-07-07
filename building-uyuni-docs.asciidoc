@@ -217,18 +217,16 @@ osc ci -m "update"
 osc pr
 ----
 +
-Alternatively, you can go to the OBS or IBS site to watch progress.
+Alternatively, you can go to the OBS site to monitor progress.
 
-. Once you are certain doc packages are building properly on OBS submit an service request to Julio (After a successful review he will accept the *service request*, and the docs will be included in the new RPM's.):
+. Once you are certain that doc packages are building properly on OBS submit an service request to Julio (After a successful review he will accept the *service request*, and the docs will be included in the new RPM's.):
 +
 ----
 osc sr -m 'update'
 ----
 
-== Publishing Uyuni Documentation
 
-
-=== Publishing Uyuni to gh-pages
+== Publishing Uyuni Documentation to ghpages
 
 
 === Publishing Uyuni API Docs
