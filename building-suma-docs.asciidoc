@@ -115,15 +115,16 @@ ui:
 
 === Build the packages
 
-Build the OBS packages. From the local checkout directory on the command line run:
-
-.For SUMA
+. Build the OBS packages. From the local checkout directory on the command line run:
++
+.example
 ----
 make obs-packages-suma
 ----
 
 . Now that you have the packages built configure your environment variables for OBS on the CLI:
 +
+.example
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
@@ -133,10 +134,8 @@ OBS_USER=ornela // Ornela please add your user here
 . Add the target repo.
 For SUMA point releases, this will be `Devel:Galaxy:Manager:X.Y`.
 For SUMA alpha and beta releases, use `Devel:Galaxy:Manager:Head`.
-
 +
-For example:
-+
+.example
 ----
 OBS_REPO=Devel:Galaxy:Manager:4.2      // Current major release
 
@@ -152,13 +151,8 @@ For SUSE Manager:
 osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
 ----
 +
-For Uyuni:
-+
-----
-osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
-----
-+
-If this fails with a 404, go to the IBS (for SUMA) or the OBS (for Uyuni) site and log in, then try again.
+
+If this fails with a 404, go to the build.suse.de site and log in, then try again.
 + 
 . Copy the two new packages located in *build/packages* into"
 +
@@ -201,39 +195,17 @@ Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
 
 -------------------------------------------------------------------
 ----
-+
-For Uyuni, you also need to add the release number as the top entry in both files, like this:
-+
-----
-Wed Jun 19 15:16:07 UTC 2019 - Joseph Cayouette <USER-EMAIL@suse.com>
-
-- Version 2020.06
-- Updated wording for prometheus section
-----
 
 . Repeat for the other file:
 +
 ----
 osc vc susemanager-doc-indexes.changes
 ----
-+
-Or:
-+
-----
-osc vc uyuni-doc-indexes.changes
-----
+
 +
 Make sure the changes are exactly the same!
 The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
-. For Uyuni, you also need to update the version number in the .spec files.
-Open ``uyuni-docs_en.spec`` and ``uyuni-doc-indexes.spec`` in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
-+
-----
-Name:           uyuni-doc-indexes
-Version:        2020.06
-Release:        0
-----
 +
 Save the files.
 
@@ -260,12 +232,17 @@ osc sr -m 'update'
 
 == Publishing for documentation.suse.com
 
-=== Requirements for building
+=== Requirements for publishing
+
+* You have access to our internal gitlab repository.
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
 === Configuring SUSECOM playbook files
 
 . From your local git checkout of uyuni-docs *modify* your *suma-site.yml* file. Enable the *site.url* key by removing a comment on your target release:
 +
+.example
 [source, yaml]
 ----
 site:
@@ -280,6 +257,7 @@ site:
 . Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
 +
 
+.example
 ----
     productname: 'SUSE Manager'
     productnumber: '4.2'
@@ -297,6 +275,7 @@ site:
 . Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
 +
 
+.example
 ----
 asciidoc:
   attributes:
@@ -316,6 +295,8 @@ asciidoc:
 
 . Select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *OBS* you would set the following :
 +
+
+.example
 [source, yaml]
 ----
 ui:
