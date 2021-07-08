@@ -166,10 +166,12 @@ build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
 
-. Create the changes files. You need to have the exact same changes in two files.
+. Update the changes files using our changelog. You need to duplicate the changes in the two following files.
+
 For SUSE Manager, these are called:
+
 * ``susemanager-docs_en.changes``
-* ``susemanager-doc-indexes.changes``.
+* ``susemanager-doc-indexes.changes``
 
 +
 ----
@@ -209,7 +211,7 @@ The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REP
 +
 Save the files.
 
-. Check in the changes. This will also start the build:
+. Check in the changes. This will also initiate the build:
 +
 ----
 osc ci -m "update"
@@ -309,17 +311,209 @@ ui:
 
 === Build the docs
 
+. Checkout our internal gitlab repository: `https://gitlab.suse.de/susedoc/docserv-external-tree-suma`
+
+. Create a new branch from *master* for this release, and push it:
++
+----
+git checkout -b manager-x.y-betax        // for development
+
+git checkout -b manager-x.y              // for major release
+
+git checkout -b manager-x.y-MU-x.y.z     // for a maintenance update
+
+git push
+----
+
 . Run the following command to build the docs including translations (requires po4a):
 +
 ----
 make antora-suma
 ----
 
+. The contents of the `build/` dir should be dropped into the target version directory.
++
 
-=== Publishing on docserv
+.4.2 Directory Example
+image::translations-guide.png[]
+
+=== Build the SUSE Manager API PDF Documentation
+
+The XML source file of the API documentation is packaged as:
+
+* *spacewalk-java-apidoc-sources-VERSION.noarch.rpm*
+
+This RPM is stored in the internal Build Service.
+You must log in the Build Service to download this package.
+From the XML source file we build the PDF to be published on `suse.com`.  Here are instructions for SUSE Manager:
+
+* 4.2 (SLE 15 SP3)
+
+* 4.1 (SLE 15 SP2)
+
+* 4.0 (SLE 15 SP1)
 
 
-== Publishing SUMA API Docs
+.Building from the RPM
+. Click https://build.suse.de, and log in. Save the cookie!
+
+[IMPORTANT]
+====
+When downloading the following packages ensure you have the correct MU version.
+In noarch there are several versions.
+Each one is released during a specific MU window.
+It is important to use the correct MU version when packaging for said MU version of the API docs.
+For example 4.1.4 docs were released in December so you would select this dated version of the package.
+====
+
+==== 4.2 PDF
+
+. On IBS search for `https://build.suse.de/repositories/Devel:Galaxy:Manager:4.2` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
+. Extract the XML file:
+. Open either the apilist.adoc or the xml file from asciidoctor/docbook sources and verify the version number before building.
+
+----
+unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
+----
+
+. Enter the rpm directory:
+----
+cd usr/share/doc/packages/spacewalk-java/xml/
+----
+
+. Build the PDF with `daps`: __You must have daps installed to build__
+----
+daps -vvv --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" -m susemanager_api_doc.xml pdf
+----
+
+. Drop the pdf document into link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma/VERSION/PDF
+
+. Submit a merge request for Julio, Stefan or Frank.
+
+
+==== 4.1 PDF
+. On IBS search for `https://build.suse.de/repositories/Devel:Galaxy:Manager:4.1` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
+
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
+
+. Extract the XML file:
+
+. Open either the apilist.adoc or the xml file from asciidoctor/docbook sources and verify the version number before building.
+----
+unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
+----
+
+. Enter the rpm directory:
+----
+cd usr/share/doc/packages/spacewalk-java/xml/
+----
+
+. Build the PDF with `daps`: __You must have daps installed to build__
+----
+daps -vvv --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" -m susemanager_api_doc.xml pdf
+----
+
+. Drop the pdf document into link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma/VERSION/PDF
+
+. Submit a merge request for Julio, Stefan or Frank.
+
+==== 4.0 PDF
+
+. Click `https://build.suse.de/package/binaries/SUSE:SLE-15-SP1:Update:Products:Manager40/spacewalk-java/standard`. If it does not work, click `https://build.suse.de/project/show/SUSE:SLE-15-SP1:Update:Products:Manager40` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
+
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-4.0.21-1.1.noarch.rpm`.
+
+. Extract the XML file:
+----
+unrpm -v spacewalk-java-apidoc-sources-4.0.21-1.1.noarch.rpm
+----
+
+. Build the PDF with `daps`:
+----
+daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
+     -m usr/share/doc/packages/spacewalk-java/xml/susemanager_api_doc.xml \
+     pdf
+----
+
+. Drop the pdf document into link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma/VERSION/PDF
+
+. Submit a merge request for Julio, Stefan or Frank.
+
+
+=== Build SUMA HTML API docs
+
+==== Requirements
+
+* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
+
+==== Build the API docs (4.2 only)
+
+. Clone our API docs repository at: link:https://github.com/uyuni-project/uyuni-docs-api[]
+
+. Create a new branch from *master* for this release:
++
+----
+git checkout -b manager-api-x.y-betax        // for development
+
+git checkout -b manager-api-x.y              // for major release
+
+git checkout -b manager-api-x.y-MU-x.y.z     // for a maintenance update
+
+git push
+----
+
+. On IBS search for `https://build.suse.de/repositories/Devel:Galaxy:Manager:4.2` and search for `spacewalk-java`. Click Repositories, then one of the `standard` links.
+
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
+
+. Extract the asciidoc files:
++
+----
+unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
+----
+
+. Enter the rpm directory:
++
+----
+cd usr/share/doc/packages/spacewalk-java/asciidoc/
+----
+
+. Open either the *apilist.adoc* or the xml file from asciidoctor/docbook sources and verify the version number before building
+
+. Drop the adoc files into your local clone located:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/api/pages[]
++
+
+[IMPORTANT]
+====
+For each release the API is updated with new functionality. Ensure that the list of calls contained in the RPM within *apilist.adoc* matches the list located in our api nav and index.adoc at the following locations:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/root/pages/index.adoc[Root Index]
+
+* link:https://raw.githubusercontent.com/uyuni-project/uyuni-docs-api/master/modules/api/nav-api-guide.adoc[API Nav]
+====
++
+
+. After verifying the index and api nav lists match the current calls build the api docs with:
++
+
+----
+make antora-suma
+----
+
+. Copy the `build/` contents into our gitlab repo at:
+
+* link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma/-/tree/master/4.2/api[]
+
+. Create a merge request and ping Julio, Stefan or Frank.
+
+
 
 == Configuring docserv (Yearly)
 
+Coming soon...
