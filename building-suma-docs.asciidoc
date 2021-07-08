@@ -339,6 +339,11 @@ image::translations-guide.png[]
 
 === Build the SUSE Manager API PDF Documentation
 
+[IMPORTANT]
+====
+This section will be depreciated next month (August/September) as we will be building API PDF documentation with asciidoctor-pdf. A new section will be added at this time.
+====
+
 The XML source file of the API documentation is packaged as:
 
 * *spacewalk-java-apidoc-sources-VERSION.noarch.rpm*
