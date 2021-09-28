@@ -299,4 +299,4 @@ make antora-suma
 
 . Create a new PR branch for gh-pages: `git checkout -b uyuni-api-yyyy.mm`
 
-. Create a merge request and ping Julio, Stefan or Frank.
+. Create a merge request and ping Julio or Jordi.
