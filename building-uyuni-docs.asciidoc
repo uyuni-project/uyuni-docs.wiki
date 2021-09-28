@@ -230,3 +230,73 @@ osc sr -m 'update'
 
 
 === Publishing Uyuni API Docs
+
+==== Requirements
+
+* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
+
+==== Build the Uyuni API docs (HTML)
+
+The following guide will walk you through updating API content at: http://www.uyuni-project.org/uyuni-docs-api/uyuni/index.html
+. Clone our API docs repository at: link:https://github.com/uyuni-project/uyuni-docs-api[]
+
+. Create a new branch from *master* for this release:
++
+----
+git checkout -b uyuni-api-yyyy.mm-beta       // for development
+
+git checkout -b uyuni-api-yyy.mm              // for major release
+
+git push
+----
+
+. On OBS search for `https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/`. Click Repositories, then one of the `standard` links.
+
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
+
+. Extract the asciidoc files:
++
+----
+unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
+----
+
+. Enter the rpm directory:
++
+----
+cd usr/share/doc/packages/spacewalk-java/asciidoc/
+----
+
+. Open either the *apilist.adoc* or the xml file from asciidoctor/docbook sources and verify the version number before building
+
+. Drop the adoc files into your local clone located:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/api/pages[]
++
+
+[IMPORTANT]
+====
+For each release the API is updated with new functionality. Ensure that the list of calls contained in the RPM within *apilist.adoc* matches the list located in our *api nav* and *index.adoc* at the following locations:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/root/pages/index.adoc[Root Index]
+
+* link:https://raw.githubusercontent.com/uyuni-project/uyuni-docs-api/master/modules/api/nav-api-guide.adoc[API Nav]
+====
++
+
+. After verifying the index and api nav lists match the current calls build the api docs with:
++
+
+----
+make antora-suma
+----
+
+. Copy the `build/` contents to a temporary location.
+
+. Checkout the ghpages branch: `git checkout gh-pages`
+
+. Create a new PR branch for gh-pages: `git checkout -b uyuni-api-yyyy.mm`
+
+. Create a merge request and ping Julio, Stefan or Frank.
