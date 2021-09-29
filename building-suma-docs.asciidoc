@@ -22,13 +22,19 @@ endif::[]
 .**Procedure: Configuring SUMA docs for publishing**
 We use the following version conventions for publishing for all targets.
 
-. Create a new branch from *master* for this release, and push it:
+. Create a new branch from *master* for a major or minor release, and push it:
 +
 ----
 git checkout -b manager-x.y-betax        // for development
 
 git checkout -b manager-x.y              // for major release
 
+git push
+----
+
+. Create a new branch from *manager-x.y* for a maintenace update (MU), and push it:
++
+----
 git checkout -b manager-x.y-MU-x.y.z     // for a maintenance update
 
 git push
