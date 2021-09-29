@@ -46,74 +46,73 @@ For more information on configuring OBS see the link:https://en.opensuse.org/ope
 * Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
 
-=== Configuring the WEBUI playbook files
+=== Configuring parameters.yml for the product WEBUI
 
-. From your local git checkout of uyuni-docs *modify* the *suma-site.yml* file. Disable the *site.url* key with a comment when building for the product UI.
+. From your local git checkout of uyuni-docs *modify* the *parameters.yml* file. Comment out the *site.url value* when building for the product UI.
 +
 [source, yaml]
 ----
-site:
-  title: SUSE Manager Documentation
-  start_page: suse-manager::index
-  #url: https://documentation.suse.com/external-tree/en-us/suma/4.0/
-  #url: https://documentation.suse.com/external-tree/en-us/suma/4.1/
-  #url: https://documentation.suse.com/suma/4.2/
+    site:
+      - attribute: title
+        value: "SUSE Manager Documentation"
+      - attribute: start_page
+        value: "suse-manager::index"
+      - attribute: url
+        value: #https://documentation.suse.com/suma/4.2/
 ----
 +
 
-. Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct:
 +
 [source, yaml]
 ----
-asciidoc:
-  attributes:
-    # If you add a new entity here, remember you need to add it to uyuni-site.yml and
-    # branding/pdf/entities.adoc as well!
-    #
-    # Adjust <productnumber>, <docversion>, and <minorversion> numbers at release
-    productname: 'SUSE Manager'
-    productnumber: '4.2'
-    docversion: '4.2'
-    minorversion: '4.2.1'
-    saltversion: 3002
-    sles-version: 15
-    sp-version: SP3   # use for normal text
-    sp-vert: sp3      # use for terminal block
-    sp-version-l: sp3
-    smrproductnumber: 4.2
-    opensuse-version: 15.3
+  suma:
+    asciidoc:
+      - attribute: productname
+        value: "SUSE Manager"
+      - attribute: productnumber
+        value: "4.2"
+      - attribute: docversion
+        value: "4.2"
+      - attribute: minorversion
+        value: "4.2.3"
+      - attribute: suma-content
+        value: true
+      - attribute: uyuni-content
+        value: false
+      - attribute: saltversion
+        value: 3002
+      - attribute: sles-version
+        value: 15
+      - attribute:  sp-version
+        value: SP3 #use for normal text
+      - attribute: sp-vert
+        value: sp3 #use for terminal block
+      - attribute: sp-version-l
+        value: sp3
+      - attribute: smrproductnumber
+        value: 4.2
+      - attribute: opensuse-version
+        value: 15.3
 ----
 +
 
-. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
-+
-[source, asciidoc]
-----
-:smrproductnumber: 4.2
-:productnumber: 4.2
-:docversion: 4.2
-:saltversion: 3002
-:sles-version: 15
-:sp-version: SP3
-:sp-version-l: sp3
-----
-+
-
-. Select the following *ui.bundle* and *supplemental_files* values using comments:
+. Select the following *ui.bundle* and *supplemental_files* values for the SUMA webui: **Ensure that you adjust the suma block not the uyuni section.**
 +
 [source, yaml]
 ----
-ui:
-  bundle:
-    #url: ./branding/default-ui/suma/susecom-ui-branding-2021.zip
-    url: ./branding/default-ui/suma/webui-branding-2020-default_ui.zip
-    snapshot: true
-
-  #supplemental_files: ./branding/supplemental-ui/suma/susecom-branding-2021
-  supplemental_files: ./branding/supplemental-ui/suma/webui-branding-2020
+    ui:
+      bundle:
+        - attribute: url
+          value: ./branding/default-ui/suma/webui-branding-2020-default_ui.zip
+        - attribute: snapshot
+          value: true
+      supplemental_files: ./branding/supplemental-ui/suma/webui-branding-2020
 ----
 
 === Build the packages
+
+. Now run `make configure-suma` to update the configuration files or `./configure suma` Each time you add a new parameter you need to run this configuration script. It is highly recommended running `make clean before a fresh configuration run.
 
 . Build the OBS packages. From the local checkout directory on the command line run:
 +
@@ -242,74 +241,76 @@ osc sr -m 'update'
 
 === Configuring SUSECOM playbook files
 
-. From your local git checkout of uyuni-docs *modify* your *suma-site.yml* file. Enable the *site.url* key by removing a comment on your target release:
+. From your local git checkout of uyuni-docs *modify* your *parameters.yml* file. Enable the *site.url value* key by removing the comment for your target:
 +
 .example
 [source, yaml]
 ----
-site:
-  title: SUSE Manager Documentation
-  start_page: suse-manager::index
-  #url: https://documentation.suse.com/external-tree/en-us/suma/4.0/
-  #url: https://documentation.suse.com/external-tree/en-us/suma/4.1/
-  url: https://documentation.suse.com/suma/4.2/
+    site:
+      - attribute: title
+        value: "SUSE Manager Documentation"
+      - attribute: start_page
+        value: "suse-manager::index"
+      - attribute: url
+        value: https://documentation.suse.com/suma/4.2/
 ----
 +
 
-. Check the following attributes in the **suma-site.yml** ensuring the file version numbers are correct:
-+
-
-.example
-----
-    productname: 'SUSE Manager'
-    productnumber: '4.2'
-    docversion: '4.2'
-    minorversion402: '4.2.1'
-    saltversion: 3002
-    sles-version: 15
-    sp-version: SP3 #use for normal text
-    sp-vert: sp3 #use for terminal block
-    sp-version-l: sp3
-    smrproductnumber: 4.2
-----
-+
-
-. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
-+
-
-.example
-----
-asciidoc:
-  attributes:
-    productname: 'SUSE Manager'
-    productnumber: '4.2'
-    docversion: '4.2'
-    minorversion: '4.2.1'
-    saltversion: 3002
-    sles-version: 15
-    sp-version: SP3 #use for normal text
-    sp-vert: sp3 #use for terminal block
-    sp-version-l: sp3
-    smrproductnumber: 4.2
-    opensuse-version: 15.3
-----
-+
-
-. Select the correct *ui.bundle* key and *ui.supplemental_files* key. For example when building for *OBS* you would set the following :
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct:
 +
 
 .example
 [source, yaml]
 ----
-ui:
-  bundle:
-    url: ./branding/default-ui/suma/susecom-ui-branding-2021.zip
-    snapshot: true
+  suma:
+    asciidoc:
+      - attribute: productname
+        value: "SUSE Manager"
+      - attribute: productnumber
+        value: "4.2"
+      - attribute: docversion
+        value: "4.2"
+      - attribute: minorversion
+        value: "4.2.3"
+      - attribute: suma-content
+        value: true
+      - attribute: uyuni-content
+        value: false
+      - attribute: saltversion
+        value: 3002
+      - attribute: sles-version
+        value: 15
+      - attribute:  sp-version
+        value: SP3 #use for normal text
+      - attribute: sp-vert
+        value: sp3 #use for terminal block
+      - attribute: sp-version-l
+        value: sp3
+      - attribute: smrproductnumber
+        value: 4.2
+      - attribute: opensuse-version
+        value: 15.3
+----
++
 
-  supplemental_files: ./branding/supplemental-ui/suma/susecom-branding-2021
+. Select the correct *ui.bundle* key and *ui.supplemental_files* key. When building for *D.S.C* set the following :
++
+
+.example
+[source, yaml]
+----
+    ui:
+      bundle:
+        - attribute: url
+          value: ./branding/default-ui/suma/susecom-ui-branding-2021.zip
+        - attribute: snapshot
+          value: true
+      supplemental_files: ./branding/supplemental-ui/suma/susecom-branding-2021
 ----
 
-=== Build the docs
+
+
+=== Build the docs for D.S.C
 
 . Checkout our internal gitlab repository: `https://gitlab.suse.de/susedoc/docserv-external-tree-suma`
 
@@ -325,6 +326,12 @@ git checkout -b manager-x.y-MU-x.y.z     // for a maintenance update
 git push
 ----
 
+. Run the following command to setup the correct parameters:
++
+----
+make configure-suma
+----
+
 . Run the following command to build the docs including translations (requires po4a):
 +
 ----
@@ -337,39 +344,7 @@ make antora-suma
 .4.2 Directory Example
 image::translations-guide.png[]
 
-=== Build the SUSE Manager API PDF Documentation
 
-[IMPORTANT]
-====
-This section will be depreciated next month (August/September) as we will be building API PDF documentation with asciidoctor-pdf. A new section will be added at this time.
-====
-
-The XML source file of the API documentation is packaged as:
-
-* *spacewalk-java-apidoc-sources-VERSION.noarch.rpm*
-
-This RPM is stored in the internal Build Service.
-You must log in the Build Service to download this package.
-From the XML source file we build the PDF to be published on `suse.com`.  Here are instructions for SUSE Manager:
-
-* 4.2 (SLE 15 SP3)
-
-* 4.1 (SLE 15 SP2)
-
-* 4.0 (SLE 15 SP1)
-
-
-.Building from the RPM
-. Click https://build.suse.de, and log in. Save the cookie!
-
-[IMPORTANT]
-====
-When downloading the following packages ensure you have the correct MU version.
-In noarch there are several versions.
-Each one is released during a specific MU window.
-It is important to use the correct MU version when packaging for said MU version of the API docs.
-For example 4.1.4 docs were released in December so you would select this dated version of the package.
-====
 
 ==== 4.2 PDF
 

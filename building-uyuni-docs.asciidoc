@@ -228,7 +228,6 @@ osc sr -m 'update'
 
 == Publishing Uyuni Documentation to ghpages
 
-
 === Publishing Uyuni API Docs
 
 ==== Requirements
