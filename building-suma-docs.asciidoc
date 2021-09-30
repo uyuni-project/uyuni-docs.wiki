@@ -47,12 +47,12 @@ git push
 === Requirements
 
 * You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
-For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+For more information on configuring OBS, see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
 * Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
 
 
-=== Configuring parameters.yml for the product WEBUI
+=== Configuring `parameters.yml` for the product WEBUI
 
 . From your local git checkout of uyuni-docs *modify* the *parameters.yml* file. Comment out the *site.url value* when building for the product UI.
 +
@@ -118,7 +118,7 @@ For more information on configuring OBS see the link:https://en.opensuse.org/ope
 
 === Build the packages
 
-. Now run `make configure-suma` to update the configuration files or `./configure suma` Each time you add a new parameter you need to run this configuration script. It is highly recommended running `make clean before a fresh configuration run.
+. Now run `make configure-suma` to update the configuration files or `./configure suma` Each time you add a new parameter you need to run this configuration script. It is highly recommended running `make clean` before a fresh configuration run.
 
 . Build the OBS packages. From the local checkout directory on the command line run:
 +
