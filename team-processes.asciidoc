@@ -1,7 +1,6 @@
 = Team Processes and Procedures
 
-Lana Brindley
-v1.0, 2020-09-22
+
 
 ifdef::env-github[]
 // Admonitions
@@ -26,9 +25,44 @@ endif::[]
 
 
 This page collects team processes and procedures for handling various situations.
-If you are unsure, ask the squad coordinator, or another team member.
+
+For more information about any of them, ask the squad coordinator, or another team member.
 
 
+. Document History
+. Issue Handling
+. Picking up Work
+. Branch Handling
+. Changelogs
+. Deprecating a File
+. Grooming the Backlog (Backlog Maintenance)
+. Meeting Attendance
+. Release Management
+. Snippets
+. Weekly Report
+
+
+[[document.history]]
+== Document History
+[cols="1,1,1, 1", options="header"]
+|===
+
+| Author
+| Version
+| Date
+| Description
+
+| Ornela Maric
+| v1.1
+| 2021-11-29
+| Reorganisation of the file
+
+| Lana Brindley
+| v1.0
+| 2020-09-22
+| Initial version
+
+|===
 
 == Issue Handling
 
@@ -259,7 +293,7 @@ When a file has remained in a deprecated state for at least twelve months, it is
 
 
 
-== Grooming the Backlog
+== Grooming the Backlog (Backlog Maintenantce)
 
 The squad coordinator grooms the backlog at least weekly.
 It should happen immediately before issuing the weekly report, and whenever otherwise required (for example, after returning from leave, or when there has been a lot of activity or new issues created).
