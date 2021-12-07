@@ -24,8 +24,37 @@ endif::[]
 :uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
 :experimental:
 
+This page describes writing style and word usage guide.
+
+. <<style>>
+ * <<sources>>
+ * <<language>>
+ * <<grammar>>
+ * <<accessibility>>
+ * <<headings>>
+. <<procedures>>
+  * <<procedure_titles>>
+  * <<process_or_procedure>>
+  * <<steps>>
+  * <<results>>
+  * <<lists>>
+  * <<time_and_date>>
+. <<word_usage>>
+  * <<adverbs>>
+  * <<and_or>>
+  * <<clients_and_minions>>
+  * <<contractions>>
+  * <<file_system>>
+  * <<for_see>>
+  * <<latin_abbreviations>>
+  * <<proxy_server>>
+  * <<upgrade_update_migrate>>
+  * <<utilize>>
+  * <<verbs>>
+  * <<will>>
 
 
+[[style]]
 == Style
 
 This section contains information about the style and voice conventions we have adopted in SUSE Manager.
@@ -33,7 +62,7 @@ Having a consistent style help us to create a familiar voice across our document
 This, in turn, helps readers to navigate and understand our documentation.
 
 
-
+[[sources]]
 === Sources
 
 As a general rule, follow the SUSE Documentation team Style Guide: https://doc.opensuse.org/products/opensuse/Styleguide/opensuse_documentation_styleguide_sd/
@@ -43,7 +72,7 @@ We also rely heavily on the IBM Style Guide: https://www.bookdepository.com/IBM-
 For some conventions, we rely on the Chicago Manual of Style: https://www.bookdepository.com/Chicago-Manual-Style-University-Chicago-Press/9780226104201
 
 
-
+[[language]]
 === Language
 
 We use standard US English, with an emphasis on plain (or classical) language.
@@ -73,6 +102,7 @@ You can use cross-references to help guide readers to further information if the
 And remember: words mean things.
 
 
+[[grammar]]
 === Grammar
 
 Grammar rules are tacit evolving conventions.
@@ -83,6 +113,7 @@ Obeying these rules can often make language clearer but, in some cases, they mak
 In that case, ignore them.
 
 
+[[accessibility]]
 === Accessibility
 
 * Do not use directional language, like ``The command below``, or ``The earlier example``.
@@ -94,6 +125,7 @@ This can also be problematic on printed documents, or in places where internet a
 Instead, use ``See the Example site link:http://example.com[].``
 
 
+[[headings]]
 === Headings
 
 Use title case for all headings:
@@ -115,8 +147,11 @@ For sections that contain a procedure, use the bare infinitive (base) form of th
 For example: ``Install SUSE Manager``, or ``Configure the Client``.
 
 
+
+[[procedures]]
 === Procedures
 
+[[procedure_titles]]
 ==== Procedure Titles
 
 Procedure titles should always begin with a gerund.
@@ -124,7 +159,7 @@ For example, ``Installing SUSE Manager``, or ``Configuring the Client``.
 
 Use present continuous tense for procedure titles (the action is happening now, and will continue into the future).
 
-
+[[process_or_procedure]]
 ==== Process or Procedure
 
 A process contains a number of procedures.
@@ -159,6 +194,8 @@ To install ``foo``, you will need to:
 . Step 2
 ----
 
+
+[[steps]]
 ==== Steps
 
 Every step in a procedure must start with either a verb, or a location.
@@ -179,6 +216,8 @@ For example:
 
 . Click btn:[Save] and wait for confirmation.
 
+
+[[results]]
 ==== Results
 
 Result statements are often included as a stand-alone sentence after the procedure, like this:
@@ -204,6 +243,7 @@ When you have saved your new ``foo``, you can use it to deploy a ``bar``.
 ----
 
 
+[[lists]]
 === Lists
 
 If a list only has two items, put it in prose.
@@ -216,7 +256,7 @@ For bulleted lists, do not use punctuation at the end of the list items unless e
 However, if you have one full sentence in a list, put a period at the end of every list item.
 
 
-
+[[time_and_date]]
 === Time and Date
 
 How times and dates are expressed can vary greatly between regions.
@@ -263,15 +303,20 @@ If unsure, default to ISO{nbsp}8601: https://www.iso.org/iso-8601-date-and-time-
 
 
 
+[[word_usage]]
 == Word Usage
 
 // Keep this list in alphabetical order!
 
+
+[[adverbs]]
 === Adverbs
 
 Don't use.
 Ever.
 
+
+[[and_or]]
 === And/Or
 
 Do not use.
@@ -279,6 +324,7 @@ You can usually pick one.
 If you are not sure, pick ``and``.
 
 
+[[clients_and_minions]]
 === Clients and Minions
 
 Use ``client`` to mean any client machine.
@@ -287,16 +333,18 @@ Use ``Salt client`` to mean a client based on SaltStack.
 Do not use ``minion`` unless you are referring to an internal code element called that, like a minion ID.
 
 
+[[contractions]]
 === Contractions
 
 Do not use.
 
 
+[[file_system]]
 === File system
 
 Two words.
 
-
+[[for_see]]
 === For ... See
 
 When linking or cross-referencing, use this sentence construction:
@@ -306,6 +354,7 @@ When linking or cross-referencing, use this sentence construction:
 Do not use a mask in the cross-reference syntax.
 
 
+[[latin_abbreviations]]
 === Latin abbreviations
 
 Do not use Latin abbreviations.
@@ -328,6 +377,7 @@ Similarly, avoid using the Latin word ``versus`` and its abbreviations (``vs`` o
 Choose a phrase like ``compared to`` or reword the sentence to be clearer.
 
 
+[[proxy_server]]
 === Proxy Server
 
 Do not use.
@@ -336,6 +386,7 @@ Use ``proxy`` or ``SUSE Manager Proxy`` instead.
 While a proxy is technically a proxy server, it is much clearer to have a ``SUSE Manager Proxy`` and a ``SUSE Manager Server`` as two distinct things.
 
 
+[[upgrade_update_migrate]]
 === Upgrade/Update/Migrate
 
 Upgrade: Replace software with a newer (probably major) version of the same software.
@@ -351,12 +402,14 @@ This will require downtime, requires planning, and could take many hours.
 For example: I migrate the data in my database from MariaDB to PostgreSQL.
 
 
+[[utilize]]
 === Utilize
 
 Do not use.
 Use ``use`` instead.
 
 
+[[verbs]]
 === Verbs
 
 * ``Click`` a button in a graphical user interface using a mouse.
@@ -370,6 +423,7 @@ Do not ``Click on``.
 * ``Navigate`` to a page or location in a graphical user interface
 
 
+[[will]]
 === Will
 
 Avoid where possible.
