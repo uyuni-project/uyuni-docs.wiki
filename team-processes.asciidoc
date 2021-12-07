@@ -1,7 +1,5 @@
 = Team Processes and Procedures
 
-
-
 ifdef::env-github[]
 // Admonitions
 :tip-caption: :bulb:
@@ -31,7 +29,11 @@ For more information about any of them, ask the squad coordinator, or another te
 
 . <<document_history>>
 . <<issue_handling>>
+ * <<spacewalk_repo>>
+ * <<uyuni_docs_repo>>
+ * <<bugzilla>>
 . <<picking_up_work>>
+ * <<backporting_changes>>
 . <<branch_handling>>
 . <<changelogs>>
 . <<deprecating_a_file>>
@@ -55,7 +57,7 @@ For more information about any of them, ask the squad coordinator, or another te
 | Ornela Maric
 | v1.1
 | 2021-11-29
-| Reorganisation of the file
+| Reorganisation and tidying up of the file
 
 | Lana Brindley
 | v1.0
@@ -64,12 +66,17 @@ For more information about any of them, ask the squad coordinator, or another te
 
 |===
 
-== Issue Handling [[issue_handling]]
+
+
+[[issue_handling]]
+== Issue Handling 
 
 We handle incoming requests for changes from several different sources.
 Ultimately, all work requests end up in the Docs project board in the `spacewalk` repository: https://github.com/SUSE/spacewalk/projects/31
 
 
+
+[[spacewalk_repo]]
 === Spacewalk Repo
 
 Issues raised internally should be created in the `spacewalk` GitHub repository.
@@ -84,8 +91,7 @@ The squad coordinator grooms the backlog at least weekly, and assigns tags as ap
 * ``Needs SME`` and ``Needs QA`` - use as required.
 
 
-
-
+[[uyuni_docs_repo]]
 === Uyuni-docs Repo
 
 External users of the docs raise issues for us in the ``uyuni-docs`` GitHub repository.
@@ -97,17 +103,18 @@ It is also a good idea to thank the contributor for the issue, to make it clear 
 
 You need to manually progress these issues through the columns on the board, they are not automated.
 
-
 [IMPORTANT]
 ====
 The ``doc-susemanager`` repository is deprecated, and must not be used for either issues or pull requests.
 ====
 
 
+[[bugzilla]]
 === Bugzilla
 
 When bugs are raised against the documentation, the RRBG creates a GitHub issue in the `spacewalk` repository and adds it to the ``docs`` project.
 From there, they are handled in the same way as other issues in the `spacewalk` repository.
+
 
 
 [[picking_up_work]]
@@ -165,11 +172,10 @@ When packaging for the 4.1.4 release begins, the entire docs repo is frozen, and
 The content in the new ``manager-4.1-MU-4.1.4`` branch is built and published according to our usual build process.
 
 
-
+[[backporting_changes]]
 === Backporting Changes
 
 If the changes in your pull request need to be published to a different version of the documentation, including beta versions or MUs, you must backport the changes to the appropriate feature branch.
-
 
 
 .Procedure: Backporting Changes to Feature Branches
@@ -226,13 +232,13 @@ image::note_backport.jpeg[scaledwidth=80%]
 
 Repeat this procedure for every feature branch that you need to put the original content into.
 
-
 [IMPORTANT]
 ====
 Remember that ``master`` is considered the single source of truth for the documentation repository at any given point in time.
 If there are problems in a feature branch that are unrecoverable, they are rebuilt from ``master``.
 Ensure you never merge anything to a feature branch that has not already been merged to ``master``.
 ====
+
 
 
 [[changelogs]]
@@ -272,6 +278,7 @@ Always ensure your changelog entry is committed in the same PR as the change it 
 This ensures that your changelog entry is backported to the correct feature branch along with the change, and is included correctly at packaging time.
 
 
+
 [[deprecating_a_file]]
 == Deprecating a File
 
@@ -290,6 +297,7 @@ This method ensures that the page is removed from the page structure on all publ
 This means that a suitable determined reader can still find the information.
 
 When a file has remained in a deprecated state for at least twelve months, it is eligible for deletion.
+
 
 
 [[backlog_maintenantce]]
@@ -340,6 +348,7 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 Remember that you can always view backlog stats here: http://grafana.mgr.suse.de/d/6YWZltSZz/overview?orgId=1
 
 
+
 [[meeting_attendance]]
 == Meeting Attendance
 
@@ -365,6 +374,7 @@ Other team members are encouraged to attend meetings they find interesting, part
 However, it is the responsibility of the squad coordinator to attend meetings and ensure that any relevant information is passed on to team members.
 
 Check https://github.com/SUSE/spacewalk/wiki/Meeting-timetable for the schedule.
+
 
 
 [[release_management]]
@@ -415,6 +425,7 @@ image::RC_docsfreeze.png[scaledwidth=80%]
 . When the endpoints are live and have been checked, close the release checklist issue and move to the ``Done`` column.
 
 
+
 [[snippets]]
 == Snippets
 
@@ -433,6 +444,7 @@ In most cases, writing the content directly in the file is preferred.
 There are limited genuine use cases for snippets in our current information architecture.
 
 
+
 [[weekly_report]]
 == Weekly Report
 
@@ -442,7 +454,6 @@ This should be done either every Friday afternoon, or every Monday morning, and
 Remember that the report covers the calendar week that immediately precedes it, so ensure you use the correct week number in your subject line.
 
 Now is also a good time to check the release calendar, to check what's coming up.
-
 
 [IMPORTANT]
 ====
