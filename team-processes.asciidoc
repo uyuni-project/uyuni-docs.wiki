@@ -29,20 +29,20 @@ This page collects team processes and procedures for handling various situations
 For more information about any of them, ask the squad coordinator, or another team member.
 
 
-. Document History
-. Issue Handling
-. Picking up Work
-. Branch Handling
-. Changelogs
-. Deprecating a File
-. Grooming the Backlog (Backlog Maintenance)
-. Meeting Attendance
-. Release Management
-. Snippets
-. Weekly Report
+. <<document_history>>
+. <<issue_handling>>
+. <<picking_up_work>>
+. <<branch_handling>>
+. <<changelogs>>
+. <<deprecating_a_file>>
+. <<backlog_maintenantce>>
+. <<meeting_attendance>>
+. <<release_management>>
+. <<snippets>>
+. <<weekly_report>>
 
 
-[[document.history]]
+[[document_history]]
 == Document History
 [cols="1,1,1, 1", options="header"]
 |===
@@ -64,7 +64,7 @@ For more information about any of them, ask the squad coordinator, or another te
 
 |===
 
-== Issue Handling
+== Issue Handling [[issue_handling]]
 
 We handle incoming requests for changes from several different sources.
 Ultimately, all work requests end up in the Docs project board in the `spacewalk` repository: https://github.com/SUSE/spacewalk/projects/31
@@ -110,7 +110,7 @@ When bugs are raised against the documentation, the RRBG creates a GitHub issue 
 From there, they are handled in the same way as other issues in the `spacewalk` repository.
 
 
-
+[[picking_up_work]]
 == Picking up Work
 
 When you are looking for a new job to work on, start in the Backlog column on the Docs project board.
@@ -135,7 +135,7 @@ When you have chosen a backlog item to work on:
 . Check that the issue and any related bugs are closed.
 
 
-
+[[branch_handling]]
 == Branch Handling
 
 The main branch for the documentation source code in the ``uyuni-docs`` GitHub repository is the `master` branch.
@@ -235,7 +235,7 @@ Ensure you never merge anything to a feature branch that has not already been me
 ====
 
 
-
+[[changelogs]]
 == Changelogs
 
 Changelogs are required when we package the documentation.
@@ -272,7 +272,7 @@ Always ensure your changelog entry is committed in the same PR as the change it 
 This ensures that your changelog entry is backported to the correct feature branch along with the change, and is included correctly at packaging time.
 
 
-
+[[deprecating_a_file]]
 == Deprecating a File
 
 The documentation is contained in a series of files, which loosely correspond to chapters within the books.
@@ -292,8 +292,8 @@ This means that a suitable determined reader can still find the information.
 When a file has remained in a deprecated state for at least twelve months, it is eligible for deletion.
 
 
-
-== Grooming the Backlog (Backlog Maintenantce)
+[[backlog_maintenantce]]
+== Backlog Maintenantce (ex. Grooming the Backlog)
 
 The squad coordinator grooms the backlog at least weekly.
 It should happen immediately before issuing the weekly report, and whenever otherwise required (for example, after returning from leave, or when there has been a lot of activity or new issues created).
@@ -340,7 +340,7 @@ Additionally, you might find it useful to watch the `uyuni-project.github.io`, `
 Remember that you can always view backlog stats here: http://grafana.mgr.suse.de/d/6YWZltSZz/overview?orgId=1
 
 
-
+[[meeting_attendance]]
 == Meeting Attendance
 
 All squad members are expected to participate in the daily squad standup (held on Mumble) on any day they are at work.
@@ -367,7 +367,7 @@ However, it is the responsibility of the squad coordinator to attend meetings an
 Check https://github.com/SUSE/spacewalk/wiki/Meeting-timetable for the schedule.
 
 
-
+[[release_management]]
 == Release Management
 
 The squad coordinator is responsible for managing the various release preparation tasks, and ensuring that team members are aware of tasks related to upcoming releases.
@@ -415,7 +415,7 @@ image::RC_docsfreeze.png[scaledwidth=80%]
 . When the endpoints are live and have been checked, close the release checklist issue and move to the ``Done`` column.
 
 
-
+[[snippets]]
 == Snippets
 
 Snippets are short pieces of text that can be reused in various places in our documentation.
@@ -433,7 +433,7 @@ In most cases, writing the content directly in the file is preferred.
 There are limited genuine use cases for snippets in our current information architecture.
 
 
-
+[[weekly_report]]
 == Weekly Report
 
 The squad coordinator is responsible for writing the weekly report.
