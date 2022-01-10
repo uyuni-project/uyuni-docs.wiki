@@ -20,6 +20,7 @@ Before installing ensure you have the required perl dependencies:
 cpan install Locale::gettext
 cpan install Text::WrapI18N
 cpan install Term::ReadKey
+cpan install Unicode::GCString
 ```
 
 In the case of openSUSE/SLES, if po4a from the operating system, or some other repository, is installed, make sure you allow vendor change for the right package to be picked up: `zypper up --allow-vendor-change po4a` 
