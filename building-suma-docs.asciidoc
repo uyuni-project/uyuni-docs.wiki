@@ -25,9 +25,9 @@ We use the following version conventions for publishing for all targets.
 . Create a new branch from *master* for a major or minor release, and push it:
 +
 ----
-git checkout -b manager-x.y-betax        // for development
+git checkout -b manager-x.y-betax        # for development
 
-git checkout -b manager-x.y              // for major release
+git checkout -b manager-x.y              # for major release
 
 git push
 ----
