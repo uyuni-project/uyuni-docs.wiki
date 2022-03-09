@@ -133,7 +133,7 @@ make obs-packages-suma
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
-OBS_USER=ornela // Ornela please add your user here
+OBS_USER=ornela       # Ornela please add your user here
 ----
 
 . Add the target repo.
@@ -142,9 +142,9 @@ For SUMA alpha and beta releases, use `Devel:Galaxy:Manager:Head`.
 +
 .example
 ----
-OBS_REPO=Devel:Galaxy:Manager:4.2      // Current major release
+OBS_REPO=Devel:Galaxy:Manager:4.2      # Current major release
 
-OBS_REPO=Devel:Galaxy:Manager:Head     // Master branch
+OBS_REPO=Devel:Galaxy:Manager:Head     # Master branch
 ----
 
 
