@@ -1,4 +1,4 @@
-[[/images/uyuni.png]] Uyuni Docs 
+[[/images/uyuni.png]]
 --
 [Home](home) 
 
