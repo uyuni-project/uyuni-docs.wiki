@@ -3,9 +3,7 @@
 **Team processes**    
 [Our team process](team-processes)
 
-**Writing style expectations**    
-[Style and word usage guide](wug)    
-[Get started with Asciidoc](asciidoc-getting-started)
+
 
 **How to contribute**  
 [Clone the repository](clone-repo)    
@@ -23,7 +21,11 @@
 *SUMA*    
 [Internal build service](publishing-to-ibs)            
 [Suma and suse.com](publishing-to-enterprise-endpoints)            
-[API Suma](publish-api-suma)    
+[API Suma](publish-api-suma)  
+
+**Our writing style**    
+[Style and word usage guide](wug)    
+[Get started with Asciidoc](asciidoc-getting-started)    
 
 **Additional resources**    
 - [Quick syntax reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
