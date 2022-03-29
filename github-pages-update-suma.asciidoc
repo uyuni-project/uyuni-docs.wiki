@@ -1,1 +1,0 @@
-= How to Update SUSE Manager Development Documentation on Github Pages

@@ -18,11 +18,10 @@ endif::[]
 :develop: false
 
 
-
 == Welcome!
 
 This is the official wiki for Uyuni and SUSE Manager documentation.
-
+Use the sidebar for common tasks.
 
 
 == Our Toolchain
@@ -36,10 +35,10 @@ link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] Asciidoctor 
 link:https://antora.org/[Antora] The multi-repository documentation site generator.
 
 
-
 === Setup and Build (Manual Method)
 
 Want to help improve our documentation? The following guides will get your development environment up and running:
+
 
 .Preparing a Pull Request
 See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
@@ -70,82 +69,11 @@ We use po4a to convert docs to gettext and back for translation.
 How to build our docs, tips and some gotchas.
 
 . link:wiki/optional-tools[Optional Tools]
-+
-List of optional tools that work with our toolchain.
-
-
-// Commented out this block until lunrjs is included in upstream.
-ifeval::[{develop} == true]
-=== Setup and Build Alternative Method (Coming soon)
-
-You can skip the above installation path and use docker.
-This simplifies setup but this option will remain unavailable until lunrjs is integrated into the upstream docker containers. Coming soon! (I do not want to maintain containers.)
-For the docker installation you only need docker and the upstream **antora** and **asciidoctor** images pulled from docker hub.
-
-.**Procedure: Configuring Docker with Antora and Asciidoctor**
-. link:wiki/setup-docker-for-antora[Setup Docker for Antora]
-
-endif::[]
-
-=== Having Trouble?
-
-* link:wiki/troubleshooting-common-errors[Troubleshooting Common Errors]
-
-
-
-=== Publishing Content
-
-Publish documentation to our end points.
-
-* link:wiki/publishing-to-obs[Publishing to OBS]
-
-* link:wiki/publishing-to-enterprise-endpoints[Publishing Enterprise Documentation]
-
-* link:wiki/publishing-to-master-branches-on-github-pages[Publishing on Github Pages]
-
-
-
-== Contributing
-
-.Word Usage Guide:
-
-* link:wiki/wug[Word Usage Guide]
-
-.Markup and Syntax Guide:
-
-* link:wiki/markup-syntax[Asciidoc Markup & Syntax Guide]
-
-.AsciiDoctor Guides:
-
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[Asciidoc Syntax Quick Reference]
-
-* link:https://asciidoctor.org/docs/asciidoc-writers-guide/[Asciidoctor Writer's Guide]
-
-* link:https://asciidoctor.org/docs/user-manual/[Asciidoctor User's Manual]
-
-.Team Processes and Procedures:
-
-* link:wiki/team-processes[Team Processes and Procedures]
-
-
-
-== Latest Projects
-
-* link:wiki/cookbook-index[SUSE Manager Cookbook] In progress, February 2021
-* link:wiki/uyuni-qs-index[Uyuni Quick Start Guide] Completed, February 2021
-* link:wiki/Reference-Guide-Updates[Reference Guide] Completed, September 2020
-* link:wiki/branding-guide[Branding Guide] - Completed, July 2020
-* link:wiki/information-architecture-index[Information Architecture Rework] Completed, 2018 - 2019
-* link:https://github.com/SUSE/doc-susemanager/wiki/Setup-Algolia-Search-with-Antora[Setup Algolia Search with Antora] __TODO: needs an update for uyuni/suma/susecom__
-* link:wiki/large-deployments-guide[Large Deployments Guide] Completed, July 2020
 
 
 
 
-== Resources
 
-* link:http://yaml.org/[YAML Documentation]
 
-* link:https://docs.travis-ci.com/user/getting-started/[TravisCI Documentation]
 
-* link:https://www.algolia.com/doc/[Algolia Documenation]
+
