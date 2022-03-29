@@ -1,9 +1,9 @@
 <p align="center">
   <img src="https://github.com/uyuni-project/uyuni-docs/wiki/images/uyuni-logo.png" /> 
 </p>
-<div align="center"><h2>Docs</h2></p>
+<div align="center"><h2>Docs</h2></div>
 
-----    
+--- 
 [**Home**](home) 
 
 **Team processes**    
