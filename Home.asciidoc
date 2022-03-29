@@ -23,7 +23,7 @@ endif::[]
 This is the official wiki for Uyuni and SUSE Manager documentation.
 Use the sidebar for common tasks.
 
-== Community contribution
+== For Community contribution
 
 1. Clone the repository: 
 +
@@ -31,30 +31,24 @@ Use the sidebar for common tasks.
 2. Create your own branch:
 +
 `git checkout -b my-custom-branch`
-3. link:wiki/setup-toolchain[Setup our toolchain]
-4. link:wiki/build-the-docs[Building and testing docs]
-5. link:wiki/create-a-pr[Create a pull request for review]
 
-== For SUSE writers
+== For contributors
     
-=== Writing style expectations     
-    
-link:wiki/wug[Writing and word usage guide] +
-link:wiki/asciidoc-getting-started[Getting started with Asciidoc]       
+.Writing process and tools
 
-=== Setup the toolchain
+1. link:wiki/preparation[First steps]
+2. link:wiki/install-toolchain[Setup our toolchain]
+3. link:wiki/building-documentation[Build the docs!]  
+4. link:wiki/asciidoc-getting-started[Writing with Asciidoc] 
+5. link:wiki/wug[Writing and word usage guide]
+6. link:wiki/create-a-pr[Create a pull request]
+7. link:wiki/packaging-and-publishing[Packaging and publishing]    
 
-* link:wiki/install-toolchain[Setup our toolchain]
 
-=== Building documentation
+== For developers
+.Toolchain architecture
 
-uyuni +
-suma
-
-=== Packaging
-
-uyuni +
-suma
+* link:wiki/toolchain-architecture[Toolchain architecture]
 
 
 
