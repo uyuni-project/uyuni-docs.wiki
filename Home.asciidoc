@@ -23,7 +23,7 @@ endif::[]
 This is the official wiki for Uyuni and SUSE Manager documentation.
 Use the sidebar for common tasks.
 
-== In our community and wish to contribute?
+== Community contribution
 
 1. Clone the repository: 
 +
