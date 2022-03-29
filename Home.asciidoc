@@ -15,7 +15,7 @@ endif::[]
 :toclevels: 5
 :sectanchors:
 :sectlinks:
-:develop: false
+:develop: true
 
 
 == Welcome!
@@ -46,6 +46,7 @@ Use the sidebar for common tasks.
 
 
 
+ifeval::[{develop} == true]
 
 .Preparing a Pull Request
 See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
@@ -77,6 +78,7 @@ How to build our docs, tips and some gotchas.
 
 . link:wiki/optional-tools[Optional Tools]
 
+endif::[]
 
 
 
