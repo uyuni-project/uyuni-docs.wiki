@@ -25,6 +25,10 @@ Use the sidebar for common tasks.
 
 === For community writers
 
+==== Writing style expectations        
+    
+link:wiki/[Style and word usage guide](wug)    
+link:wiki/[Get started with Asciidoc](asciidoc-getting-started)       
 
 === Want to contribute?
 
