@@ -1,4 +1,4 @@
-[[/images/uyuni.png]]
+[[/images/uyuni-logo.png]]
 --
 [Home](home) 
 
