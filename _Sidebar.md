@@ -3,7 +3,7 @@
 </p>
 
 ----    
-[Home](home) 
+[**Home**](home) 
 
 **Team processes**    
 [Our team process](team-processes)
