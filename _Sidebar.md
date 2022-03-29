@@ -1,4 +1,4 @@
-[[/images/m51-logo-thumb.png]] Galaxy Docs 
+[[/images/uyuni.png]] Uyuni Docs 
 --
 [Home](home) 
 
