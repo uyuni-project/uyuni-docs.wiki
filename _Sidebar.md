@@ -1,7 +1,7 @@
-<p align="center">
+<p align="left">
   <img src="https://github.com/uyuni-project/uyuni-docs/wiki/images/uyuni-logo.png" /> 
 </p>
-<div align="center" margin-right="-28px"><h2>Docs</h2></div>
+<div align="left" ><h2>Uyuni Docs Wiki</h2></div>
 
 [**Home**](home) 
 
