@@ -23,21 +23,18 @@ endif::[]
 This is the official wiki for Uyuni and SUSE Manager documentation.
 Use the sidebar for common tasks.
 
-
-== Our Toolchain
-
-We use a combination of the following tools to publish and build our documentation:
-
-link:https://asciidoctor.org/[Asciidoctor] A fast text processor and publishing toolchain for converting AsciiDoc to HTML5, DocBook and more.
-
-link:https://asciidoctor.org/docs/asciidoctor-pdf/[Asciidoctor PDF] Asciidoctor PDF is a native PDF converter for AsciiDoc.
-
-link:https://antora.org/[Antora] The multi-repository documentation site generator.
+=== For community writers
 
 
-=== Setup and Build (Manual Method)
+=== Want to contribute?
 
-Want to help improve our documentation? The following guides will get your development environment up and running:
+1. Clone the repository. 
++
+`git clone https://github.com/uyuni-project/uyuni-docs.git`
+
+2. link:wiki/[Setup our toolchain](setup-toolchain).
+3. link:wiki/[Building and testing docs](build-the-docs)
+4. link:wiki/[Create a pull request for review](create-a-pr)
 
 
 .Preparing a Pull Request
