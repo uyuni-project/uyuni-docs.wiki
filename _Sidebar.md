@@ -3,7 +3,6 @@
 </p>
 <div align="center"><h2>Docs</h2></div>
 
---- 
 [**Home**](home) 
 
 **Team processes**    
