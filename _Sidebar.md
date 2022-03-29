@@ -26,12 +26,9 @@
 [API Suma](publish-api-suma)    
 
 **Additional resources**    
-        
-[Quick syntax reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
-[Asciidoctor writer's guide](https://asciidoctor.org/docs/asciidoc-writers-guide)        
-[Asciidoctor user's manual](https://asciidoctor.org/docs/user-manual)             
-
-**SUSE tools**    
-[Daps GitHub](https://github.com/openSUSE/daps)  
-[Daps official site](https://opensuse.github.io/daps/)  
-[openSUSE XSLT stylesheets](https://github.com/openSUSE/suse-xsl)  
+- [Quick syntax reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)        
+- [Asciidoctor writer's guide](https://asciidoctor.org/docs/asciidoc-writers-guide)        
+- [Asciidoctor user's manual](https://asciidoctor.org/docs/user-manual)             
+- [Daps GitHub](https://github.com/openSUSE/daps)  
+- [Daps official site](https://opensuse.github.io/daps/)  
+- [openSUSE XSLT stylesheets](https://github.com/openSUSE/suse-xsl)  
