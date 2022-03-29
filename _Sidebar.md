@@ -1,4 +1,8 @@
 [[/images/uyuni-logo.png]]
+<p align="center">
+  <img src="/image/uyuni-logo.png" />
+</p>
+
 --
 [Home](home) 
 
