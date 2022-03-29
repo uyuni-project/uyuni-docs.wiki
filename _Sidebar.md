@@ -3,7 +3,7 @@
 </p>
 <div align="left" ><h2>Uyuni Docs</h2></div>
 
-<img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/32/home.png"/> [**Home**](home) 
+<img src="https://github.com/Rush/Font-Awesome-SVG-PNG/blob/master/black/png/24/home.png"/> [**Home**](home) 
 
 **Team processes**    
 [Our team process](team-processes)
