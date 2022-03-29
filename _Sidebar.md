@@ -1,3 +1,5 @@
+[[/images/m51-logo-thumb.png]]
+--
 [Home](home) 
 
 **Team processes**    
