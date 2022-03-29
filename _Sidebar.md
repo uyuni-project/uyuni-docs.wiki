@@ -1,11 +1,13 @@
 [Home](home) 
 
-**Team process**    
+**Team processes**    
 [Our team process](team-processes)
 
-**Setup our toolchain**    **How to publish**     
+**How to publish**     
 [Publish to OBS](publishing-to-obs)    
 [Publish Enterprise Docs](publishing-to-enterprise-endpoints)    
+
+**Setup our toolchain**  
 1. [Setup rbenv and Ruby](setup-ruby-and-rbenv)    
 2. [Install nvm](install-nvm)
 3. [Install Antora](install-antora)
@@ -15,9 +17,9 @@
 7. [Optional Tools](optional-tools)
 
 **How to publish**     
-[Publish to OBS](publishing-to-obs)    
-[Publish Enterprise Docs](publishing-to-enterprise-endpoints)    
-[Publishing to Github Pages](publishing-to-master-branches-on-github-pages)  
+- [Publish to OBS](publishing-to-obs)    
+- [Publish Enterprise Docs](publishing-to-enterprise-endpoints)    
+- [Publishing to Github Pages] (publishing-to-master-branches-on-github-pages)  
 
 **How to build**
 
