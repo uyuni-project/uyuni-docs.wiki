@@ -23,14 +23,6 @@ endif::[]
 This is the official wiki for Uyuni and SUSE Manager documentation.
 Use the sidebar for common tasks.
 
-== For Community contribution
-
-1. Clone the repository: 
-+
-`git clone https://github.com/uyuni-project/uyuni-docs.git`
-2. Create your own branch:
-+
-`git checkout -b my-custom-branch`
 
 == For contributors
     
