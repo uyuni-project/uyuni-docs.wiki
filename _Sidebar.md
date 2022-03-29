@@ -1,4 +1,5 @@
-[[/images/m51-logo-thumb.png]] Galaxy
+Galaxy Doc Squad
+[[/images/m51-logo-thumb.png]] 
 --
 [Home](home) 
 
