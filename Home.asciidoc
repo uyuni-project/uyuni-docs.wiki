@@ -31,11 +31,12 @@ Use the sidebar for common tasks.
 1. link:wiki/preparation[First steps]
 2. link:wiki/install-toolchain[Setup our toolchain]
 3. link:wiki/building-documentation[Build the docs!]  
-4. link:wiki/asciidoc-getting-started[Writing with Asciidoc] 
-5. link:wiki/wug[Writing and word usage guide]
-6. link:wiki/create-a-pr[Create a pull request]
-7. link:wiki/packaging-and-publishing[Packaging and publishing]    
+4. link:wiki/create-a-pr[Create a pull request and have your work reviewed]
+5. link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
 
+.Additional Resources
+* link:wiki/asciidoc-getting-started[Getting started with Asciidoc] 
+* link:wiki/wug[Our writing and word usage guide]
 
 == For developers
 .Toolchain architecture
