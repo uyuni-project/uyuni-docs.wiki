@@ -3,7 +3,7 @@
 </p>
 <div align="left" ><h2>Uyuni Docs</h2></div>
 
-## [Home](home)
+### [Home](home)
 
 **Team processes**    
 [Our team process](team-processes)
