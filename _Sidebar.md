@@ -1,4 +1,4 @@
-<p align="center">
+<p align="middle">
   <img src="https://github.com/uyuni-project/uyuni-docs/wiki/images/uyuni-logo.png" />
 </p>
 
