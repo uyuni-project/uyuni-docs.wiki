@@ -1,5 +1,4 @@
-Galaxy Doc Squad
-[[/images/m51-logo-thumb.png]] 
+[[/images/m51-logo-thumb.png]] Galaxy Docs 
 --
 [Home](home) 
 
