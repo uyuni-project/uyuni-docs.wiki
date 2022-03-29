@@ -1,4 +1,4 @@
-[[/images/m51-logo-thumb.png]]
+[[/images/m51-logo-thumb.png]] Galaxy
 --
 [Home](home) 
 
