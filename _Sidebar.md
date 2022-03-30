@@ -1,12 +1,9 @@
-<styles>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-</styles>
 <p align="left">
   <img src="https://github.com/uyuni-project/uyuni-docs/wiki/images/uyuni-logo.png" /> 
 </p>
 <div align="left" ><h2>Uyuni Docs</h2></div>
 
- <i class="fa-solid fa-house"></i> [**Home**](home) 
+[**Home**](home) 
 
 **Team processes**    
 [Our team process](team-processes)
@@ -19,7 +16,7 @@
 [Building and testing docs](build-the-docs)    
 [Create a pull request](create-a-pr)    
 
-**How to publish**
+**Packaging and Publishing (SUSE Employees)**
 
 *Uyuni*    
 [Open build Service](publishing-to-obs)    
