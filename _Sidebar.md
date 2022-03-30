@@ -20,7 +20,7 @@
 
 *UYUNI*    
 [Open build Service](publishing-to-obs)    
-[Uyuni and GitHub pages](publish-to-ghpages)      
+[Community GitHub pages](publish-to-ghpages)      
 [API Uyuni](publish-api-uyuni)    
 
 *SUMA*    
