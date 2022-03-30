@@ -41,7 +41,8 @@ Use the sidebar for common tasks.
 .Toolchain architecture
 
 * link:wiki/toolchain-architecture[Toolchain architecture]
-
+* link:wiki/makefile-configuration[Makefile configuration]
+* link:wiki/weblate-component-configuration[How to setup weblate components for translation]
 
 
 
