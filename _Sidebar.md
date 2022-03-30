@@ -10,7 +10,7 @@
 
 
 
-**How to contribute**  
+**How to contribute (Community)**  
 [Clone the repository](clone-repo)    
 [Setup the toolchain](setup-toolchain)    
 [Building and testing docs](build-the-docs)    
