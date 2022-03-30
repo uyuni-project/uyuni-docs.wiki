@@ -25,7 +25,7 @@
 
 *SUMA*    
 [Internal build service](publishing-to-ibs)            
-[Suma and suse.com](publishing-to-enterprise-endpoints)            
+[Documentation.suse.com](publishing-to-enterprise-endpoints)            
 [API Suma](publish-api-suma)  
 
 **Our writing style**    
