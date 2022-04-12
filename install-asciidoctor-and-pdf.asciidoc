@@ -62,7 +62,7 @@ gem install prawn-gmagick -v 0.0.9
 
 
 
-Now that the primary build tools are installed and setup lets build the docs. link:building-documentation[Building the Docs!]
+Now that the primary build tools are installed and setup lets build the docs. link:install-po4a[Building the Docs!]
 
 
 
