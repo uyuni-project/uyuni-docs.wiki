@@ -50,6 +50,8 @@ Use the sidebar for common tasks.
 .Preparing a Pull Request
 See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
 
+
+## Setup Toolchain
 .**Procedure: Setup The Toolchain**
 . link:wiki/setup-ruby-and-rbenv[Setup rbenv and Ruby]
 +
