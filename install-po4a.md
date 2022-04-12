@@ -19,7 +19,7 @@ po4a >= 0.62 (we are using 0.66) is required for the AsciiDoc to gettext and bac
 * SLE 12 SP4: https://download.opensuse.org/repositories/devel:/languages:/perl/SLE_12_SP4/noarch/
 
 * SLE 15: https://download.opensuse.org/repositories/devel:/languages:/perl/SLE_15/noarch/
-* 
+
 * Ubuntu: https://launchpad.net/~pgquiles/+archive/ubuntu/uyuni
 
 Before installing ensure you have the required perl dependencies:
