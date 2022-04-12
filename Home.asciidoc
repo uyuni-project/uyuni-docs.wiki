@@ -28,7 +28,7 @@ Use the sidebar for common tasks.
 .Writing process and tools
 
 1. link:wiki/preparation[First steps]
-2. link:wiki/install-toolchain[Setup our toolchain]
+2. <<setup-toolchain>>
 3. link:wiki/building-documentation[Build the docs!]  
 4. link:wiki/create-a-pr[Create a pull request and have your work reviewed]
 5. link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
@@ -50,7 +50,7 @@ Use the sidebar for common tasks.
 .Preparing a Pull Request
 See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
 
-
+[[setup-toolchain]]
 ## Setup Toolchain
 .**Procedure: Setup The Toolchain**
 . link:wiki/setup-ruby-and-rbenv[Setup rbenv and Ruby]
