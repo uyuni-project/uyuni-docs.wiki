@@ -10,7 +10,16 @@ po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://gith
 
 po4a >= 0.62 (we are using 0.66) is required for the AsciiDoc to gettext and back to work, otherwise the PDF will not be correctly rendered.
 
+* OpenSUSE Leap 15.2: https://download.opensuse.org/repositories/devel:/languages:/perl/openSUSE_Leap_15.2/noarch/
+
 * openSUSE Leap 15.3:  https://download.opensuse.org/repositories/devel:/languages:/perl/openSUSE_Leap_15.3/noarch/
+
+* openSUSE Leap 15.4: https://download.opensuse.org/repositories/devel:/languages:/perl/15.4/noarch/
+
+* SLE 12 SP4: https://download.opensuse.org/repositories/devel:/languages:/perl/SLE_12_SP4/noarch/
+
+* SLE 15: https://download.opensuse.org/repositories/devel:/languages:/perl/SLE_15/noarch/
+* 
 * Ubuntu: https://launchpad.net/~pgquiles/+archive/ubuntu/uyuni
 
 Before installing ensure you have the required perl dependencies:
