@@ -37,15 +37,6 @@ Use the sidebar for common tasks.
 * link:wiki/asciidoc-getting-started[Getting started with Asciidoc] 
 * link:wiki/wug[Our writing and word usage guide]
 
-== For developers
-.Toolchain architecture
-
-* link:wiki/toolchain-architecture[Toolchain architecture]
-* link:wiki/makefile-configuration[Makefile configuration]
-* link:wiki/weblate-component-configuration[How to setup weblate components for translation]
-
-
-
 
 .Preparing a Pull Request
 See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
@@ -80,6 +71,12 @@ How to build our docs, tips and some gotchas.
 . link:wiki/optional-tools[Optional Tools]
 
 
+== For developers
+.Toolchain architecture
+
+* link:wiki/toolchain-architecture[Toolchain architecture]
+* link:wiki/makefile-configuration[Makefile configuration]
+* link:wiki/weblate-component-configuration[How to setup weblate components for translation]
 
 
 
