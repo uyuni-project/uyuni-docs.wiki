@@ -62,7 +62,7 @@ gem install prawn-gmagick -v 0.0.9
 
 
 
-Now that the primary build tools are installed and setup lets build the docs. link:install-po4a[Install Translation Tools (Po4a)]
+Install our translation toolchain (Without po4a you cannot build languages other than English) link:install-po4a[Install Translation Tools (Po4a)]
 
 
 
