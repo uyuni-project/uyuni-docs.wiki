@@ -51,4 +51,4 @@ bash: translations/es/modules/quickstart-public-cloud/nav-quickstart-public-clou
 make: *** [Makefile.es:135: modules/quickstart-public-cloud/nav-quickstart-public-cloud-guide.pdf.es.adoc] Error 1
 ```
 
-link:building-documentation[Building Documentation]
+Now that the toolchain is installed proceed with building docs! link:building-documentation[Building Documentation]
