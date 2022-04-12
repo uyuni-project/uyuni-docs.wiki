@@ -8,9 +8,8 @@ po4a can convert AsciiDoc to gettext (.po files) and back. [PR#325](https://gith
 
 # Installing po4a
 
-po4a >= 0.62 is required for the AsciiDoc to gettext and back to work, otherwise the PDF will not be correctly rendered.
+po4a >= 0.62 (we are using 0.66) is required for the AsciiDoc to gettext and back to work, otherwise the PDF will not be correctly rendered.
 
-As of this writing, no released operating system, not even openSUSE Tumbleweed, provides the required version of po4a. You are advised to use these repositories:
 * openSUSE Leap 15.3:  https://download.opensuse.org/repositories/devel:/languages:/perl/openSUSE_Leap_15.3/noarch/
 * Ubuntu: https://launchpad.net/~pgquiles/+archive/ubuntu/uyuni
 
