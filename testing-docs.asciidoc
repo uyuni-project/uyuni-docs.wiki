@@ -25,7 +25,7 @@ When writing docs for new features our policy is for you to test your build befo
 
 . If you already had the checkout, clean old stuff:
 
-  make
+  make clean
 
 . Run configure for either Uyuni or SUSE Manager (one of them):
 
@@ -33,10 +33,9 @@ When writing docs for new features our policy is for you to test your build befo
   make configure-suma 
 
 
-. To save time, build an individual language (This will skip building static html and pdf documents for each language). Unless you are working with translations you should only ever need to run a build against the English locale. For example the following command will build the English outputs only for SUSE Manager (change `suma` to `uyuni` if you want Uyuni):
-
+. To save time, build an individual language (This will skip building static html and pdf documents for each language). Unless you are working with translations you should only ever need to run a build against the English locale. For example for the english translation, use one of:
+  make antora-uyuni-en
   make antora-suma-en
-
 
 . The following command will build all of our translated html pages and PDF documents (Required for publishing to documentation.suse.com):
 
