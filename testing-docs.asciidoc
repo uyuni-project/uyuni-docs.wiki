@@ -24,34 +24,28 @@ When writing docs for new features our policy is for you to test your build befo
 . Checkout a local clone of our git repository and ensure you have followed our toolchain installation guide.
 
 . If you already had the checkout, clean old stuff:
-  ----
+
   make
-  ----
-. Run configure for either Uyuni or SUSE Manager:
-  Either:
-  ----
+
+. Run configure for either Uyuni or SUSE Manager (one of them):
+
   make configure-uyuni 
-  ----
-  or
-  ----
   make configure-uyuni 
-  ----
+
 
 . To save time, build an individual language (This will skip building static html and pdf documents for each language). Unless you are working with translations you should only ever need to run a build against the English locale. For example the following command will build the English outputs only for SUSE Manager (change `suma` to `uyuni` if you want Uyuni):
-+
-----
-make antora-suma-en
-----
+
+  make antora-suma-en
+
 
 . The following command will build all of our translated html pages and PDF documents (Required for publishing to documentation.suse.com):
-+
-----
-make antora-suma
-----
+
+  make antora-suma
+
 . Or, for Uyuni:
-----
-make antora-uyuni
-----
+
+  make antora-uyuni
+
 
 All documents are placed into the `build/LANG/` directory.
 
