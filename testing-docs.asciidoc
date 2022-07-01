@@ -34,6 +34,7 @@ When writing docs for new features our policy is for you to test your build befo
 
 
 . To save time, build an individual language (This will skip building static html and pdf documents for each language). Unless you are working with translations you should only ever need to run a build against the English locale. For example for the english translation, use one of:
+
   make antora-uyuni-en
   make antora-suma-en
 
