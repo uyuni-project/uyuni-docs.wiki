@@ -27,11 +27,11 @@ Use the sidebar for common tasks.
     
 .Writing process and tools
 
-1. link:wiki/preparation[First steps]
-2. <<setup-toolchain>>
-3. link:wiki/building-documentation[Build the docs!]  
-4. link:wiki/create-a-pr[Create a pull request and have your work reviewed]
-5. link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
+
+. <<setup-toolchain>>
+. link:wiki/building-documentation[Build the docs!]  
+. link:wiki/create-a-pr[Create a pull request and have your work reviewed]
+. link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
 
 .Additional Resources
 * link:wiki/asciidoc-getting-started[Getting started with Asciidoc] 
