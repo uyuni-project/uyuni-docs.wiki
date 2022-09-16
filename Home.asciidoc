@@ -69,12 +69,12 @@ How to build our docs, tips and some gotchas.
 . link:optional-tools[Optional Tools]
 
 
-== For developers
-.Toolchain architecture
+//== For developers
+//.Toolchain architecture
 
-* link:toolchain-architecture[Toolchain architecture]
-* link:makefile-configuration[Makefile configuration]
-* link:weblate-component-configuration[How to setup weblate components for translation]
+//* link:toolchain-architecture[Toolchain architecture]
+//* link:makefile-configuration[Makefile configuration]
+//* link:weblate-component-configuration[How to setup weblate components for translation]
 
 
 
