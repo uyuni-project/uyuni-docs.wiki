@@ -29,7 +29,7 @@ Use the sidebar for common tasks.
 
 
 . <<setup-toolchain>>
-. link:wiki/building-documentation[Build the docs!]  
+. link:building-documentation[Build the docs!]  
 . link:wiki/create-a-pr[Create a pull request and have your work reviewed]
 . link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
 
