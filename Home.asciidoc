@@ -30,12 +30,12 @@ Use the sidebar for common tasks.
 
 . <<setup-toolchain>>
 . link:building-documentation[Build the docs!]  
-. link:wiki/create-a-pr[Create a pull request and have your work reviewed]
-. link:wiki/packaging-and-publishing[Packaging and publishing (SUSE employees)]    
+. link:create-a-pr[Create a pull request and have your work reviewed]
+. link:packaging-and-publishing[Packaging and publishing (SUSE employees)]    
 
 .Additional Resources
-* link:wiki/asciidoc-getting-started[Getting started with Asciidoc] 
-* link:wiki/wug[Our writing and word usage guide]
+* link:asciidoc-getting-started[Getting started with Asciidoc] 
+* link:wug[Our writing and word usage guide]
 
 
 .Preparing a Pull Request
@@ -44,39 +44,39 @@ See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Mai
 [[setup-toolchain]]
 ## Setup Toolchain
 .**Procedure: Setup The Toolchain**
-. link:wiki/setup-ruby-and-rbenv[Setup rbenv and Ruby]
+. link:setup-ruby-and-rbenv[Setup rbenv and Ruby]
 +
 Easily manage your Ruby versions and gems with rbenv
 
-. link:wiki/install-nvm[Install NVM]
+. link:install-nvm[Install NVM]
 +
 Easily manage your node package versions with the Node Version Manager.
 
-. link:wiki/install-antora[Install Antora]
+. link:install-antora[Install Antora]
 +
 Upstream  tool for generating our static HTML documentation pages.
 
-. link:wiki/install-asciidoctor-and-pdf[Install Asciidoctor Gems]
+. link:install-asciidoctor-and-pdf[Install Asciidoctor Gems]
 +
 Upstream gems for our adoc and pdf outputs.
 
-. link:wiki/install-po4a[Install po4a]
+. link:install-po4a[Install po4a]
 +
 We use po4a to convert docs to gettext and back for translation.
 
-. link:wiki/building-documentation[How to Build Docs]
+. link:building-documentation[How to Build Docs]
 +
 How to build our docs, tips and some gotchas.
 
-. link:wiki/optional-tools[Optional Tools]
+. link:optional-tools[Optional Tools]
 
 
 == For developers
 .Toolchain architecture
 
-* link:wiki/toolchain-architecture[Toolchain architecture]
-* link:wiki/makefile-configuration[Makefile configuration]
-* link:wiki/weblate-component-configuration[How to setup weblate components for translation]
+* link:toolchain-architecture[Toolchain architecture]
+* link:makefile-configuration[Makefile configuration]
+* link:weblate-component-configuration[How to setup weblate components for translation]
 
 
 
