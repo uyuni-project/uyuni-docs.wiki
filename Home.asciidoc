@@ -29,9 +29,7 @@ Use the sidebar for common tasks.
 
 
 . <<setup-toolchain>>
-. link:building-documentation[Build the docs!]  
-. link:create-a-pr[Create a pull request and have your work reviewed]
-. link:packaging-and-publishing[Packaging and publishing (SUSE employees)]    
+. link:building-documentation[Build the docs!]     
 
 .Additional Resources
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
