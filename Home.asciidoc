@@ -35,10 +35,6 @@ Use the sidebar for common tasks.
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
 * link:wug[Our writing and word usage guide]
 
-
-.Preparing a Pull Request
-See link:https://github.com/uyuni-project/uyuni-docs/blob/master/README.adoc[Main repository README]
-
 [[setup-toolchain]]
 ## Setup Toolchain
 .**Procedure: Setup The Toolchain**
