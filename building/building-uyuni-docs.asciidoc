@@ -45,18 +45,31 @@ For more information on configuring OBS see the link:https://en.opensuse.org/ope
 
 === WEBUI playbook files
 
-. From your local git checkout of uyuni-docs in *uyuni-site.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
+. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
+//+
+//[source, yaml]
+//----
+//site:
+//  title: Uyuni Documentation
+//  start_page: uyuni::index
+//  url: https://www.uyuni-project.org/uyuni-docs/
+//----
+//+
+
 +
 [source, yaml]
 ----
 site:
-  title: Uyuni Documentation
-  start_page: uyuni::index
-  url: https://www.uyuni-project.org/uyuni-docs/
+      - attribute: title
+        value: "Uyuni Documentation"
+      - attribute: start_page
+        value: "uyuni::index"
+      - attribute: url
+        value: https://www.uyuni-project.org/uyuni-docs/
 ----
 +
 
-. Check the following attributes in the **uyuni-site.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
 +
 [source, yaml]
 ----
