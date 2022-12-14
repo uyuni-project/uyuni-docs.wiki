@@ -130,7 +130,7 @@ make obs-packages-uyuni
 ----
 OBS_USER=keichwa
 OBS_USER=jcayouette
-OBS_USER=ornela // Ornela please add your user here
+OBS_USER=omaric
 ----
 
 . Add the target OBS repo.
