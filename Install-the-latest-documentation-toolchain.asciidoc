@@ -177,7 +177,7 @@ gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 +
 
 ----
-sudo zypper install GraphicsMagick GraphicsMagick-devel
+sudo zypper install -n GraphicsMagick GraphicsMagick-devel
 ----
 
 . Install support library:
@@ -193,7 +193,7 @@ gem install prawn-gmagick -v 0.0.9
 +
 
 ----
-sudo zypper in po4a
+sudo zypper install -n po4a
 ----
 
 == Install required po4a perl libraries
@@ -206,6 +206,15 @@ sudo cpan install Locale::gettext
 sudo cpan install Text::WrapI18N
 sudo cpan install Term::ReadKey
 sudo cpan install Unicode::GCString
+----
+
+== Install Required python 3 libraries:
+
+. Install jinja2 and pyyaml:
++
+
+----
+sudo zypper install -n python3-Jinja2 python3-PyYAML
 ----
 
 
