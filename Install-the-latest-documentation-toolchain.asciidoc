@@ -1,0 +1,221 @@
+= Install the latest toolchain
+:version: 2023
+:toc:
+:openSUSE: Leap 15.4
+:antora: Antora 3.1
+
+This installation covers installation of the latest *{version}* tool-chain on a fresh *{openSUSE}* system with no additional packages installed.
+
+
+== Install base requirements
+On a fresh system:
+
+. Install Git:
++
+----
+sudo zypper in git
+----
+
+. Clone the doc repo:
++
+----
+git clone git@github.com:uyuni-project/uyuni-docs.git
+----
+
+== Install Required openSUSE Patterns
+
+. Install the Required patterns:
++
+----
+sudo zypper in -t pattern devel_C_C++ devel_python3 devel_perl
+----
++
+
+[NOTE]
+====
+You can search for available patterns with:
+
+`sudo zypper search -t pattern`
+====
+
+== Install Ruby for building PDF's 
+
+. Install required libraries:
++
+
+----
+sudo zypper install libyaml-devel sqlite3-devel readline-devel  libopenssl-devel
+----
+
+. Install rbenv the ruby version manager:
++
+
+----
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+----
+
+. Add rbenv to path:
++
+
+----
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+----
+
+. Add init to bashrc:
++
+
+----
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+----
+
+. Update terminal with latest bashrc:
++
+
+----
+source ~/.bashrc
+----
+
+. Install rbenv ruby-build tools:
++
+
+----
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+----
+
+. List ruby versions:
++
+
+----
+> rbenv install -l
+...
+2.7.7
+3.0.5
+3.1.3
+3.2.0
+...
+----
+
+. Install Ruby:
++
+
+----
+rbenv install 3.2.0
+----
+
+. Set global version of ruby:
++
+
+----
+rbenv global 3.2.0
+----
+
+== Install NVM and Node
+
+. Install NVM
++
+
+----
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+----
+
+. Update terminal:
++
+
+----
+source ~/.bashrc
+----
+
+. Install LTS version of node:
++
+
+----
+nvm install --lts
+----
+
+== Install Antora 3.1 and Lunrjs extension
+
+. Install antora 3.1:
++
+
+----
+npm i -g @antora/cli@3.1 @antora/site-generator@3.1
+----
+
+. Install Lunrjs extension:
++
+
+----
+npm i -g @antora/lunr-extension
+----
+
+== Install Asciidoctor
+
+. Install Ruby Asciidoctor:
++
+
+----
+gem install asciidoctor
+----
+
+== Install Asciidoctor-pdf
+
+. Install asciidoctor-pdf:
++
+
+----
+gem install asciidoctor-pdf --pre
+----
+
+. Install pdf support packages:
++
+
+----
+gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
+----
+
+. Install image optimization libraries:
++
+
+----
+sudo zypper install GraphicsMagick GraphicsMagick-devel
+----
+
+. Install support library:
++
+
+----
+gem install prawn-gmagick -v 0.0.9
+----
+
+== Install Po4a translation tools
+
+. Install po4a (Requires >= 0.62 or you will encounter build failures):
++
+
+----
+sudo zypper in po4a
+----
+
+== Install required po4a perl libraries
+
+. Install perl libraries. Run each of the following commands one at a time:
++
+
+----
+sudo cpan install Locale::gettext
+sudo cpan install Text::WrapI18N
+sudo cpan install Term::ReadKey
+sudo cpan install Unicode::GCString
+----
+
+
+
+
+
+
+
+
+
+
+
+
