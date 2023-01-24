@@ -99,14 +99,14 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 +
 
 ----
-rbenv install 3.2.0
+rbenv install 3.0.0
 ----
 
 . Set global version of ruby:
 +
 
 ----
-rbenv global 3.2.0
+rbenv global 3.0.0
 ----
 
 == Install NVM and Node
@@ -154,7 +154,7 @@ npm i -g @antora/lunr-extension
 +
 
 ----
-gem install asciidoctor
+gem install asciidoctor -v 2.0.17
 ----
 
 == Install Asciidoctor-pdf
@@ -163,7 +163,7 @@ gem install asciidoctor
 +
 
 ----
-gem install asciidoctor-pdf --pre
+gem install asciidoctor-pdf -v 1.6.2
 ----
 
 . Install pdf support packages:
