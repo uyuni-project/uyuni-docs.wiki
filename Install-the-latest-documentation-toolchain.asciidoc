@@ -132,6 +132,13 @@ source ~/.bashrc
 nvm install --lts
 ----
 
+. Use the latest version of node (prevents conflicts with older versions of antora):
++
+
+----
+nvm use --lts
+----
+
 == Install Antora 3.1 and Lunrjs extension
 
 . Install antora 3.1:
