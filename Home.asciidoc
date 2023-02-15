@@ -24,14 +24,11 @@ Use the sidebar for common tasks.
 
 
 == For contributors
-    
-.Writing process and tools
-
-
+ 
 .Setup the toolchain
-. link:Install-the-latest-documentation-toolchain[Setup the toolchain]     
+* link:Install-the-latest-documentation-toolchain[Setup the toolchain]     
 
-.Additional Resources
+.Writing Syntax and Resources
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
 * link:wug[Our writing and word usage guide]
 
