@@ -29,7 +29,7 @@ Use the sidebar for common tasks.
 
 
 . <<setup-toolchain>>
-. link:building-documentation[Build the docs!]     
+. link:Install-the-latest-documentation-toolchain[Build the docs!]     
 
 .Additional Resources
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
