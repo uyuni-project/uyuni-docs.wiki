@@ -49,7 +49,7 @@ git push
 * You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
 For more information on configuring OBS, see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
-* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
 
 
 === Configuring `parameters.yml` for the product WEBUI
@@ -434,7 +434,7 @@ daps --styleroot="/usr/share/xml/docbook/stylesheet/suse2013-ns" \
 * You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
 For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
 
-* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki#setup-and-build-manual-method[Toolchain Installation]
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
 
 ==== Build the API docs (4.2 only)
 
