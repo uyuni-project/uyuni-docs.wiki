@@ -28,14 +28,13 @@ Use the sidebar for common tasks.
 .Writing process and tools
 
 
-. <<setup-toolchain>>
-. link:Install-the-latest-documentation-toolchain[Build the docs!]     
+.Setup the toolchain
+. link:Install-the-latest-documentation-toolchain[Setup the toolchain]     
 
 .Additional Resources
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
 * link:wug[Our writing and word usage guide]
 
-[[setup-toolchain]]
 ## Setup Toolchain
 .**Procedure: Setup The Toolchain**
 . link:setup-ruby-and-rbenv[Setup rbenv and Ruby]
