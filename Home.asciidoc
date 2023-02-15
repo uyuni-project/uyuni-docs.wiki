@@ -35,35 +35,6 @@ Use the sidebar for common tasks.
 * link:asciidoc-getting-started[Getting started with Asciidoc] 
 * link:wug[Our writing and word usage guide]
 
-## Setup Toolchain
-.**Procedure: Setup The Toolchain**
-. link:setup-ruby-and-rbenv[Setup rbenv and Ruby]
-+
-Easily manage your Ruby versions and gems with rbenv
-
-. link:install-nvm[Install NVM]
-+
-Easily manage your node package versions with the Node Version Manager.
-
-. link:install-antora[Install Antora]
-+
-Upstream  tool for generating our static HTML documentation pages.
-
-. link:install-asciidoctor-and-pdf[Install Asciidoctor Gems]
-+
-Upstream gems for our adoc and pdf outputs.
-
-. link:install-po4a[Install po4a]
-+
-We use po4a to convert docs to gettext and back for translation.
-
-. link:building-documentation[How to Build Docs]
-+
-How to build our docs, tips and some gotchas.
-
-. link:optional-tools[Optional Tools]
-
-
 //== For developers
 //.Toolchain architecture
 
