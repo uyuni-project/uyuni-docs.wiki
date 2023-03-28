@@ -116,7 +116,7 @@ Make sure that you adjust the SUMA section and not the Uyuni section.
 
 . To build the packages from the *uyuni-docs-helper* directory run: 
 
-[[#remote-build-command]]
+[#remote-build-command]
 .Remote build
 
 The following command builds the docs from the remote repository:
@@ -125,7 +125,7 @@ The following command builds the docs from the remote repository:
 ----
 
 
-[[#local-build-command]]
+[#local-build-command]
 .Local build
 
 The following command builds the docs from the local uyuni-docs checkout:
