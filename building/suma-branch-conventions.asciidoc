@@ -42,9 +42,7 @@ git checkout -b manager-x.y
 
 
 
-
-
-=== Maintenance version release process (minor releas)
+=== Maintenance version release process (minor release)
 
 . To create a maintenance update (*minor release*) create a new branch from the target *major branch*. (For example *manager-4.3*) 
 +
