@@ -39,12 +39,12 @@ link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[The OBS Tutorial]
 
 For a remote build you need to adjust the *parameters.yml* file for your target (RPM product docs). 
 
-If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. Then follow the remote build commands.
+If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. Then follow the remote build commands below.
 
 
 ==== Local Build
 
-If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and follow the local build commands.
+If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and then follow the local build commands below.
 
 
 === Configuring parameters for IBS
@@ -136,8 +136,8 @@ The following command builds the docs from the local uyuni-docs checkout:
 
 .*Example*
 ----
-OBS_USER=keichwa
 OBS_USER=jcayouette
+OBS_USER=keichwa
 OBS_USER=omaric
 ----
 
