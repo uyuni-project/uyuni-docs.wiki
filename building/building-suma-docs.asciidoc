@@ -1,5 +1,5 @@
 = Building SUSE Manager Docs
-Joseph Cayouette <jcayouette@suse.de>
+Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
 :note-caption: :information_source:

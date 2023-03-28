@@ -30,7 +30,7 @@ Requirements::
 
 // link:building-suma-docs[Building  and publishing SUMA documentation]
 
-* link:suma-product-docs-ibs[SUSE Manager product docs for the IBS] 
+* link:suma-product-docs-ibs[SUSE Manager product docs for IBS] 
 
 * link:suma-enterprise-docs-dsc[SUSE Manager docs for D.S.C]
 
@@ -43,13 +43,14 @@ Requirements::
 
 * link:suma-enterprise-docs-dsc[Uyuni docs for www.uyuni-project.org]
 
-=== Testing local documentation
+=== Testing local and remote documentation
 
 * link:testing-local-docs[Testing your changes to docs locally]
 
-=== Testing remote documentation
-
 * link:testing-remote-docs[Testing your changes to docs via a remote build]
+
+
+
 
 
 
