@@ -1,4 +1,4 @@
-= SUSE Manager product docs for IBS
+= Packaging internal build service docs (SUMA)
 Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
@@ -18,14 +18,170 @@ endif::[]
 
 
 
-
 == Building SUMA packages with the uyuni-docs-helper
 
 
 === Requirements
 
-* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
-For more information on configuring OBS, see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+* You have the SUSE Open build service tools setup on your local machine.
+  * You have an internal account at `build.suse.de`
+  * You also must have secondary authentication setup
+  
+For more information on configuring OBS, see:
+link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[The OBS Tutorial]
 
-* Our documentation container should be setup. See: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[Container Setup and Use]
+* Setup the *uyuni-docs-helper* container, see: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
+
+
+=== Build options
+
+==== Remote Build
+
+For a remote build you need to adjust the *parameters.yml* file for your target (RPM product docs). 
+
+If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. Then follow the remote build commands.
+
+<<remote-build-command>>
+
+
+
+==== Local Build
+
+If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and follow the local build commands.
+
+<<local-build-command>>
+
+=== Configuring parameters for IBS
+
+. Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. For the WebUI the url value should be set to `/`
++
+
+.*Exampale*
+[source, yaml]
+----
+    site:
+      - attribute: title
+        value: "SUSE Manager Documentation"
+      - attribute: start_page
+        value: "suse-manager::index"
+      - attribute: url
+        value: /
+----
++
+
+. Check the following version attributes in **parameters.yml** ensuring the numbers are correct:
++
+
+.*Example*
+[source, yaml]
+----
+  suma:
+    asciidoc:
+      - attribute: productnumber
+        value: "4.3"
+      - attribute: docversion
+        value: "4.3"
+      - attribute: minorversion
+        value: "4.3.5"
+      - attribute: saltversion
+        value: 3004
+      - attribute: sles-version
+        value: 15
+      - attribute:  sp-version
+        value: SP4
+      - attribute: smrproductnumber
+        value: 4.2
+      - attribute: opensuse-version
+        value: 15.4
+----
++
+
+. Select the following *ui.bundle* and *supplemental_files* values for the SUMA webui:
++
+
+[WARNING]
+====
+Make sure that you adjust the SUMA section and not the Uyuni section.
+====
+
++
+[source, yaml]
+----
+      supplemental_files: ./branding/supplemental-ui/suma/webui-2023
+----
+
+. Push your changes to the remote release branch.
+
+=== Build the packages
+
+. To build the packages from the *uyuni-docs-helper* directory run: 
+
+[[remote-build-command]]
+.Remote build
+
+The following command builds the docs from the remote repository:
+----
+./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c obs-packages-suma-en -p suma
+----
+
+
+[[local-build-command]]
+.Local build
+
+The following command builds the docs from the local uyuni-docs checkout:
+----
+./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-suma-en -p suma
+----
+
+
+=== Set the OBS Environment Variables
+
+. Once the packages are built configure your environment variables for OBS on the CLI:
++
+
+.*Example*
+----
+OBS_USER=keichwa
+OBS_USER=jcayouette
+OBS_USER=omaric
+----
+
+. Add the target project repository.
++
+
+.*Example*
+----
+OBS_REPO=Devel:Galaxy:Manager:4.2      # Maintained major release
+OBS_REPO=Devel:Galaxy:Manager:4.3      # Latest major release
+OBS_REPO=Devel:Galaxy:Manager:Head     # Alpha and beta releases
+----
++
+
+. Checkout the docs package from OBS:
++
+
+For SUSE Manager:
++
+
+----
+osc -A https://api.suse.de bco $OBS_REPO susemanager-docs_en
+----
++
+
+If this fails with a 404, go to the build.suse.de site and log in, then try again.
++ 
+. Copy the two new English packages located in *build/packages* into"
++
+----
+build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
+----
+
+. Change into the OBS checkout dir:
++
+
+----
+cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
+----
+
+. Update the changes files using our changelog. Manager 4.2 and Manager 4.3 both use slightly different changelog update methods.
 
