@@ -35,9 +35,13 @@ Once a year we create a new branch from the `uyuni-docs` master branch for the S
 # For major releases
 
 git checkout master
+
 git fetch --all
+
 git pull -ff
-git checkout -b manager-x.y              
+
+git checkout -b manager-x.y  
+# For example: manager-4.5            
 ----
 
 
@@ -55,7 +59,9 @@ git checkout manager-x.y
 # For example: manager-4.3
 
 git fetch --all
+
 git pull -ff
+
 git checkout -b manager-x.y-MU-x.y.z
 # For example: manager-4.3-MU-4.3.5              
 ----
