@@ -19,20 +19,12 @@ endif::[]
 == About
 
 On this page you will find build procedures for all of our endpoints.
+At the end of the page you will find guides on building and testing docs as a contributor from a local or remote source using our helper container.
 
 Requirements::
 * You have setup our *uyuni-docs-helper* container: 
   link:https://github.com/uyuni-project/uyuni-docs-helper[uyuni-docs-helper]
 
-
-
-=== Testing local documentation
-
-* link:testing-local-docs[Testing your changes to docs locally]
-
-=== Testing remote documentation
-
-* link:testing-remote-docs[Testing your changes to docs via a remote build]
 
 === Building SUSE Manager documentation
 
@@ -51,7 +43,13 @@ Requirements::
 
 * link:suma-enterprise-docs-dsc[Uyuni docs for www.uyuni-project.org]
 
+=== Testing local documentation
 
+* link:testing-local-docs[Testing your changes to docs locally]
+
+=== Testing remote documentation
+
+* link:testing-remote-docs[Testing your changes to docs via a remote build]
 
 
 
