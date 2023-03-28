@@ -25,24 +25,26 @@ Requirements::
   link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
 
+
 === Building SUSE Manager documentation
 
-. link:suma-branch-conventions[SUMA branch conventions]
+. link:suma-branch-conventions[Branch conventions]
 
-. link:suma-update-actions[SUMA GitHub actions update] 
+. link:suma-update-actions[GitHub actions update] 
 
-. link:suma-product-docs-ibs[SUMA docs for IBS(RPM)] 
+. link:suma-product-docs-ibs[Packaging internal build service docs] 
 
-. link:suma-enterprise-docs-dsc[SUMA docs for documentation.suse.com]
+. link:suma-enterprise-docs-dsc[Publishing to documentation.suse.com]
+
 
 
 === Building Uyuni documentation
 
-. link:uyuni-branch-conventions[Uyuni branch conventions]
+. link:uyuni-branch-conventions[Branch conventions]
 
-. link:uyuni-product-docs-obs[Uyuni docs for OBS(RPM)]
+. link:uyuni-product-docs-obs[Packaging open build service docs]
 
-. link:uyuni-community-project-docs[Uyuni community docs]
+. link:uyuni-community-project-docs[Publishing Uyuni community docs]
 
 
 
