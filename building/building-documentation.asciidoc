@@ -1,5 +1,5 @@
-= Building Documentation
-Joseph Cayouette <jcayouette@suse.de>
+= SUMA and Uyuni documentation build procedures
+Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
 :note-caption: :information_source:
@@ -16,24 +16,46 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
-== Introduction
+== About
 
-From this page you will find an overview of our build process and resources for building and publishing our outputs.
+On this page you will find build procedures for all of our endpoints.
 
 Requirements::
-* **You have setup our toolchain**
-
-* **You have cloned the uyuni-project repository**
-
+* You have setup our *uyuni-docs-helper* container: 
+  link:https://github.com/uyuni-project/uyuni-docs-helper[uyuni-docs-helper]
 
 
-== Overview and guides
 
-* link:testing-docs[Testing local documentation]
+=== Testing local documentation
 
-* link:building-uyuni-docs[Building and publishing UYUNI documentation] 
+* link:testing-local-docs[Testing your changes to docs locally]
 
-* link:building-suma-docs[Building  and publishing SUMA documentation] 
+=== Testing remote documentation
+
+* link:testing-remote-docs[Testing your changes to docs via a remote build]
+
+=== Building SUSE Manager documentation
+
+// link:building-suma-docs[Building  and publishing SUMA documentation]
+
+* link:suma-product-docs-ibs[SUSE Manager product docs for the IBS] 
+
+* link:suma-enterprise-docs-dsc[SUSE Manager docs for D.S.C]
+
+
+=== Building Uyuni documentation
+
+//*  link:building-uyuni-docs[Building and publishing UYUNI documentation]
+
+* link:suma-product-docs-ibs[Uyuni product docs for the OBS]
+
+* link:suma-enterprise-docs-dsc[Uyuni docs for www.uyuni-project.org]
+
+
+
+
+
+
 
 
 
