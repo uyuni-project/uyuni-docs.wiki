@@ -18,36 +18,33 @@ endif::[]
 
 == About
 
-On this page you will find build procedures for all of our endpoints.
-At the end of the page you will find guides on building and testing docs as a contributor from a local or remote source using our helper container.
+On this page you will find the build procedures for all of our publishing endpoints.
 
 Requirements::
 * You have setup our *uyuni-docs-helper* container: 
-  link:https://github.com/uyuni-project/uyuni-docs-helper[uyuni-docs-helper]
+  link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
 
 === Building SUSE Manager documentation
 
-// link:building-suma-docs[Building  and publishing SUMA documentation]
+. link:suma-branch-conventions[SUMA branch conventions]
 
-* link:suma-product-docs-ibs[SUSE Manager product docs for IBS] 
+. link:suma-update-actions[SUMA GitHub actions update] 
 
-* link:suma-enterprise-docs-dsc[SUSE Manager docs for D.S.C]
+. link:suma-product-docs-ibs[SUMA product docs for IBS] 
+
+. link:suma-enterprise-docs-dsc[SUMA docs for D.S.C]
 
 
 === Building Uyuni documentation
 
-//*  link:building-uyuni-docs[Building and publishing UYUNI documentation]
+. link:uyuni-branch-conventions[Uyuni branch conventions]
 
-* link:suma-product-docs-ibs[Uyuni product docs for the OBS]
+. link:uyuni-product-docs-obs[Uyuni product docs for OBS]
 
-* link:suma-enterprise-docs-dsc[Uyuni docs for www.uyuni-project.org]
+. link:uyuni-community-project-docs[Uyuni community docs]
 
-=== Testing local and remote documentation
 
-* link:testing-local-docs[Testing your changes to docs locally]
-
-* link:testing-remote-docs[Testing your changes to docs via a remote build]
 
 
 

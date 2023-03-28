@@ -1,0 +1,68 @@
+= SUMA GitHub actions update
+Joseph Cayouette
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+== About
+Every major and minor release requires a small update in several of our GitHub action workflows. This document explains this process.
+
+[WARNING]
+====
+Prior to modifying these files inform the translation team on slack. 
+
+`#team-susemanager-translation`
+
+Also Weblate must be locked prior to modifying these files otherwise conflicts will arise. After modifying the files unlock weblate and inform our translators so they can continue.
+====
+
+
+
+=== Updating GitHub actions
+
+. Update the GitHub action workflow files with the new correct branch name for your major or minor release. Did you already review link:suma-branch-conventions[SUMA branch conventions]? 
+
+These actions are stored in `uyuni-docs/.github/workflows`.
+The current workflow files that require modification are:
+
+* main_uyuni.yml
+
+* translation_tests_cs_CZ.yml
+
+* translation_tests_en_US.yml
+
+* translation_tests_es_ES.yml
+
+* translation_tests_ja_JP.yml
+
+* translation_tests_ko_KR.yml
+
+* translation_tests_zh_CN.yml
+
+* update_gettext.yml
+
+.Example
+In the file *main_uyuni.yml* change the branch from **master to manager-4.5**.
+----
+name: build_test_deploy_uyuni
+
+on:
+  push:
+    branches:  
+      - manager-4.5 
+env:
+  LANG: "en_US.UTF-8"
+----
+
