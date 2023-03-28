@@ -31,16 +31,16 @@ Requirements::
 
 . link:suma-update-actions[SUMA GitHub actions update] 
 
-. link:suma-product-docs-ibs[SUMA product docs for IBS] 
+. link:suma-product-docs-ibs[SUMA docs for IBS(RPM)] 
 
-. link:suma-enterprise-docs-dsc[SUMA docs for D.S.C]
+. link:suma-enterprise-docs-dsc[SUMA docs for documentation.suse.com]
 
 
 === Building Uyuni documentation
 
 . link:uyuni-branch-conventions[Uyuni branch conventions]
 
-. link:uyuni-product-docs-obs[Uyuni product docs for OBS]
+. link:uyuni-product-docs-obs[Uyuni docs for OBS(RPM)]
 
 . link:uyuni-community-project-docs[Uyuni community docs]
 
