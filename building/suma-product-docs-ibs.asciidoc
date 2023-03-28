@@ -41,15 +41,11 @@ For a remote build you need to adjust the *parameters.yml* file for your target 
 
 If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. Then follow the remote build commands.
 
-<<remote-build-command, Remote build command>>
-
-
 
 ==== Local Build
 
 If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and follow the local build commands.
 
-<<local-build-command, local build command>>
 
 === Configuring parameters for IBS
 
@@ -116,7 +112,7 @@ Make sure that you adjust the SUMA section and not the Uyuni section.
 
 . To build the packages from the *uyuni-docs-helper* directory run: 
 
-[#remote-build-command]
+
 .Remote build
 
 The following command builds the docs from the remote repository:
@@ -125,7 +121,6 @@ The following command builds the docs from the remote repository:
 ----
 
 
-[#local-build-command]
 .Local build
 
 The following command builds the docs from the local uyuni-docs checkout:
