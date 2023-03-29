@@ -17,47 +17,6 @@ endif::[]
 :sectlinks:
 
 
-== Branch conventions
-
-.**Procedure: Configuring SUMA docs for publishing**
-We use the following version conventions for publishing for all targets.
-
-. Create a new branch from *master* for a major or minor release, and push it:
-+
-----
-git checkout -b manager-x.y-betax        # for development
-
-git checkout -b manager-x.y              # for major release
-
-git push
-----
-
-. Create a new branch from *manager-x.y* for a maintenace update (MU), and push it:
-+
-----
-git checkout -b manager-x.y-MU-x.y.z     // for a maintenance update
-
-git push
-----
-
-
-== Building SUMA IBS packages
-
-
-=== Requirements
-
-* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.suse.de`.
-For more information on configuring OBS, see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
-
-* Our documentation container should be setup. See: link:https://github.com/uyuni-project/uyuni-docs-helper[Container Setup and Use]
-
-
-
-
-
-
-
-
 
 == Publishing for documentation.suse.com
 
