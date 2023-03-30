@@ -56,7 +56,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
 ====
 +
 
-.*Exampale*
+.*Example*
 [source, yaml]
 ----
     site:
