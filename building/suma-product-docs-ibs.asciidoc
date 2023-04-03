@@ -69,7 +69,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
 ----
 +
 
-. Check the following version attributes in **parameters.yml** ensuring the numbers are correct:
+. Check the following versions in **parameters.yml** ensuring the numbers are correct. The yaml or attributes themselves should not be adjusted. Only adjust the version numbers:
 +
 
 .*Example*
