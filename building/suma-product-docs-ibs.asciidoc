@@ -25,7 +25,7 @@ endif::[]
 
 * You have the SUSE Open build service tools setup on your local machine.
   * You have an internal account at `build.suse.de`
-  * You also must have secondary authentication setup
+  * You also must have secondary authentication setup https://confluence.suse.com/pages/viewpage.action?pageId=1013514400[(details here)]
   
 For more information on configuring OBS, see:
 link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[The OBS Tutorial]
