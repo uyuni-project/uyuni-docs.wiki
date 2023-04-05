@@ -13,7 +13,7 @@ link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Bui
 link:https://github.com/uyuni-project/uyuni-docs/wiki/create-a-pr[First Contribution]
 
 
-=== Packaging and Publishing (SUSE Employees)
+=== Packaging and Publishing
 
 link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation#building-uyuni-documentation[UYUNI]
 
