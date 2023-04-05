@@ -3,21 +3,22 @@ image::https://github.com/uyuni-project/uyuni-docs/wiki/images/uyuni-logo.png[]
 
 == Home
 
-=== How to Contribute
+=== Doc squad
 link:https://github.com/uyuni-project/uyuni-docs/wiki/team-processes[Team Processes]
+
+=== How to Contribute
 
 link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Setup the toolchain (manual method)]
 
-link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building Documentation]
-
 link:https://github.com/uyuni-project/uyuni-docs/wiki/create-a-pr[First Contribution]
+
+link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building Documentation]
 
 
 === Packaging and Publishing
 
-link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation#building-uyuni-documentation[UYUNI]
+link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[UYUNI & SUMA]
 
-link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation#building-suse-manager-documentation[SUMA]
 
 === Our writing style 
 
