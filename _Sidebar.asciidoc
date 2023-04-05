@@ -12,20 +12,17 @@ link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documen
 
 link:https://github.com/uyuni-project/uyuni-docs/wiki/create-a-pr[First Contribution]
 
+link:https://github.com/uyuni-project/uyuni-docs/wiki/asciidoc-getting-started[Getting Started with Asciidoc]
+
 link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building Documentation]
+
+link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing and word use guide]
 
 
 === Packaging and Publishing
 
 link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[UYUNI & SUMA]
 
-
-=== Our writing style 
-
-link:https://github.com/uyuni-project/uyuni-docs/wiki/asciidoc-getting-started[Getting Started with Asciidoc]
-
-link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing and word use guide]
-   
  
 === Additional resources
 
