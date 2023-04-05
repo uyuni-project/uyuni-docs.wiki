@@ -23,10 +23,13 @@ This is the official wiki for Uyuni and SUSE Manager documentation.
 Use the sidebar for common tasks.
 
 
-== For contributors
+== How to contribute
  
 .Setup the toolchain
 * link:Install-the-latest-documentation-toolchain[Setup the toolchain]
+
+.First contribution
+* link:https://github.com/uyuni-project/uyuni-docs/wiki/create-a-pr[First contribution]
 
 .Building Documentation
 * link:building-documentation[Building Documentation]     
