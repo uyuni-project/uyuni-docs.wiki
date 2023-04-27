@@ -299,3 +299,5 @@ osc sr -m 'update'
 ----
 
 This concludes submitting doc packages on IBS.
+
+*For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
