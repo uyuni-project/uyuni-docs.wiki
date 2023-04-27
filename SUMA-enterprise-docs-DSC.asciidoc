@@ -275,3 +275,5 @@ make antora-suma
 * link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma/-/tree/master/4.2/api[]
 
 . Create a merge request and ping Julio, Stefan or Frank.
+
+*For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
