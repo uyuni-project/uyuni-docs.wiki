@@ -183,6 +183,8 @@ If this fails with a 404, go to the build.suse.de site and log in, then try agai
 home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
 ----
 
+
+
 === Package change entries
 
 You need to update the changes files using our changelog at `uyuni-docs/changelog`. 
@@ -268,15 +270,15 @@ cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
 +
 
-Add the latest changes from the `uyuni-docs/changelog` to the following file:
+. Add the latest changes from the `uyuni-docs/changelog` by running:
 +
 
 ----
- susemanager-docs_en.changes
+ osc vc susemanager-docs_en.changes
 ----
 +
 
-It should look something like this:
+. It should look something like this:
 +
 
 .*susemanager-docs_en.changes*
@@ -295,6 +297,8 @@ Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
 -------------------------------------------------------------------
 
 ----
++
+. Save the file and proceed to https://github.com/uyuni-project/uyuni-docs/wiki/SUMA-product-docs-IBS/_edit#check-in-the-changes[Check in the Changes].
 
 
 === Check in the Changes
