@@ -36,16 +36,18 @@ endif::[]
 
 ==== Remote Build
 
-For a remote build you need to adjust the *parameters.yml* file for your target (RPM product docs). 
+For a remote build, you need to adjust the *parameters.yml* file for your target (RPM product docs). 
 
-If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. Then follow the remote build commands below.
+If you are using the *uyuni-docs-helper* image to build from the remote source, make the following example changes to your local `uyuni-docs/` checkout and then push them to the remote repository on GitHub. 
+Then follow the remote build commands below.
 
 
 ==== Local Build
 
 If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and then follow the local build commands below.
 
-. Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. For the WebUI the url value should be set to `/`
+. Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. 
+  For the WebUI the url value should be set to `/`
 +
 
 [WARNING]
@@ -94,7 +96,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
 ----
 +
 
-. Add the correct *supplemental_files* value for the SUMA webui theme:
+. Add the correct *supplemental_files* value for the SUMA WebUI theme:
 +
 
 [source, yaml]
@@ -104,23 +106,29 @@ While working on the parameters file make sure that you adjust the SUMA section 
 
 . Push your changes to the remote repository release branch.
 
+
+
 === Build the packages
 
-There are two methods to build the packages from the *uyuni-docs-helper* directory. You can build either from a remote source or a local repository clone. Select one of the following two methods: 
+There are two methods to build the packages from the *uyuni-docs-helper* directory. 
+You can build either from a remote source or a local repository clone. 
+Select one of the following two methods: 
+
 
 Remote build:: The following command builds the docs from the **remote repository**.
 
-.Example
+.*Example*
 ----
 ./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c obs-packages-suma-en -p suma
 ----
 
 Local build:: The following command builds the docs from the *local* uyuni-docs checkout:
 
-.Example
+.*Example*
 ----
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-suma-en -p suma
 ----
+
 
 
 === Set the OBS Environment Variables
@@ -146,7 +154,7 @@ OBS_REPO=Devel:Galaxy:Manager:Head     # Alpha and beta releases
 ----
 +
 
-. Checkout the docs package from OBS:
+. Check out the docs package from OBS:
 +
 
 For SUSE Manager:
