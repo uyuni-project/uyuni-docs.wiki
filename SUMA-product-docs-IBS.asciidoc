@@ -115,15 +115,20 @@ You can build either from a remote source or a local repository clone.
 Select one of the following two methods: 
 
 
-Remote build:: The following command builds the docs from the **remote repository**.
+Remote build:: 
 
+The following command builds the docs from the **remote repository**.
++
 .*Example*
 ----
 ./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c obs-packages-suma-en -p suma
 ----
 
-Local build:: The following command builds the docs from the *local* uyuni-docs checkout:
 
+Local build:: 
+
+The following command builds the docs from the *local* uyuni-docs checkout:
++
 .*Example*
 ----
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-suma-en -p suma
