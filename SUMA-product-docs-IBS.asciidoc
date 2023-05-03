@@ -247,10 +247,11 @@ osc vc susemanager-doc-indexes.changes
 
 [WARNING]
 ====
-Make sure the changes are exactly the same!
-The changes files must be located in the *home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the new package files you created earlier.
+* Make sure the changes are exactly the same!
 
-If the files are different, they will be rejected by the release manager.
+* The changes files must be located in the *home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the new package files you created earlier.
+
+* If the files are different, they will be rejected by the release manager.
 ====
 
 +
