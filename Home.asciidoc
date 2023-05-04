@@ -25,15 +25,15 @@ Use the sidebar for common tasks.
 
 == How to contribute
 
-. link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Setup the toolchain]
+. link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Set up the toolchain]
 
 . link:https://github.com/uyuni-project/uyuni-docs/wiki/create-a-pr[Making your first contribution]
 
-. link:asciidoc-getting-started[Getting started with Asciidoc] 
+. link:asciidoc-getting-started[Getting started with AsciiDoc] 
 
-. link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building Documentation]     
+. link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation]     
 
-. link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing and word usage guide]
+. link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing style and word usage guide (WUG)]
 
 
 
