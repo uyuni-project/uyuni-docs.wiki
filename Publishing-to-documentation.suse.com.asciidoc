@@ -132,11 +132,14 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 Have you cloned the gitlab.suse.de repo?
 Within this repo the following directory structure exists:
 
-- 3.2
-- 4.0
-- 4.1
-- 4.2
-- 4.3
+.docserv-external-tree-suma
+----
+3.2/
+4.0/
+4.1/
+4.2/
+4.3/
+----
 
 . Pull the latest changes from master.
 
@@ -169,6 +172,52 @@ git checkout -b manager-4.3-MU-4.3.6-ja
 . This completes updating product documentation on D.S.C
 
 === Updating API docs on D.S.C
+
+This section assumes you have cloned the link:https://github.com/uyuni-project/uyuni-docs-api[Uyuni Docs API Repository].
+
+. Pull the latest changes from master
+. Checkout your feature branch:
++
+
+----
+git checkout -b manager-4.3-MU-4.3.6-api
+----
++
+. Grab the latest spacewalk-java-apidoc-sources rpm.
++
+
+* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/4.3/SLE_15_SP4/noarch/
++
+. Untar the RPM and copy the contents of the **asciidoc** directory into your feature branch `modules/api/pages/` directory.
+
+. Compare the content in `modules/api/pages/apilist.adoc` with `modules/ROOT/pages/index.adoc` and ensure no new api method calls have been added. (It should be developer responsibility to let us know about such changes) If new pages exist, add them to the `modules/ROOT/pages/index.adoc` file and to the `modules/api/nav-api-guide.adoc` file. 
+
+. Add, commit and push your changes to your feature branch. 
+
+. Build the API docs with `make antora-suma`
+
+
+
+==== Prepare API Merge Request for D.S.C 
+
+. Create a new feature branch on the *docserv-external-tree-suma* repository for the merge request. For example:
++
+----
+git checkout -b manager-4.3-MU-4.3.6-api
+----
+
+. Copy the build contents into `docserv-external-tree-suma/4.3/api/`
+
+. Cut the API PDF to `4.3/pdf/` and rename it to match the existing document `4.3_pdf_susemanager_api_doc_color_en.pdf`
+
+. Add, commit and push your feature branch. 
+
+. Create the merge request and merge with master.
+
+=== Update DBSchema Docs for D.S.C
+
+
+  
 
  
 
