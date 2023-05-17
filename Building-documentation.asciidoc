@@ -34,7 +34,7 @@ Requirements::
 
 . link:suma-product-docs-ibs[Packaging internal build service docs] 
 
-. link:suma-enterprise-docs-dsc[Publishing to documentation.suse.com] [WIP]
+. link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com] [WIP]
 
 
 
