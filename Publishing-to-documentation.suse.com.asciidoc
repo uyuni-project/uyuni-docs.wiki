@@ -214,9 +214,6 @@ git checkout -b manager-4.3-MU-4.3.6-api
 
 . Create the merge request and merge with master.
 
-=== Update DBSchema Docs for D.S.C
-
-
 === Troubleshooting API Doc builds
 
 There are a few *gotchas* with our API toolchain. The following are solutions to the two most common issues you will face. 
@@ -225,7 +222,7 @@ There are a few *gotchas* with our API toolchain. The following are solutions to
 
 ==== suma-api-site.yml Gotchas!
 
-  
+=== Update DBSchema Docs for D.S.C
 
  
 
