@@ -224,6 +224,7 @@ There are a few *gotchas* with our API toolchain. The following are solutions to
 
 === Update DBSchema Docs for D.S.C
 
+=== Requesting a D.S.C Update from the SUSE Doc Team
  
 
 
