@@ -22,7 +22,7 @@ endif::[]
 === Requirements
 
 * You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]*
-* You have access to the SUSE internal gitlab.suse.de on your machine
+* You have access to the our internal gitlab.suse.de link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA] with write access
 
 
 === Configuring parameters for D.S.C
@@ -38,6 +38,9 @@ Then follow the remote build commands below.
 ==== Local Build
 
 If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and then follow the local build commands below.
+
+
+=== Configuring Parameters
 
 . Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. 
 +
@@ -123,4 +126,51 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 ----
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c antora-suma -p suma
 ----
+
+=== Updating content on GitLab.suse.de
+
+Have you cloned the gitlab.suse.de repo?
+Within this repo the following directory structure exists:
+
+- 3.2
+- 4.0
+- 4.1
+- 4.2
+- 4.3
+
+. Pull the latest changes from master.
+
+. Create a copy of the build directory (the content you just created with `make antora-suma`) containing the generated html and put it somewhere safe. 
+
+. You will now create branches for merging each language
+
+. Create the first branch for English:
++
+----
+git checkout -b manager-4.3-MU-4.3.6-en
+----
+
+. Overwrite the content in the `4.3/en` directory with the content from your latest build.
+
+. Push the new branch
+
+. Checkout master again and create your new feature branch Japanese:
++
+----
+git checkout -b manager-4.3-MU-4.3.6-ja
+----
+
+. Continue these steps until all languages have their own branch.  __(yes this is ugly but gitlab has memory limits. We have a card for tracking the fix)__
+
+. On Gitlab create merge requests with master from each language branch.
+
+. Merge them with master
+
+. This completes updating product documentation on D.S.C
+
+=== Updating API docs on D.S.C
+
+ 
+
+
 
