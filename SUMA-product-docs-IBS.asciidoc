@@ -309,7 +309,7 @@ Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
 osc ci -m "update"
 ----
 
-. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
+. It will take about 15 minutes for all the packages to build. You can check the progress of the build (project results) with:
 +
 
 ----
@@ -317,12 +317,16 @@ osc pr
 ----
 +
  
-. Once you are certain doc packages are building properly on OBS submit an service request to *@susemanager-releng* on slack. If everything looks good they will accept your service request and the docs will be included in the new RPM's.
+. When the new Service Request needs to be created, or when teh new one needs to supersede the existing SR, run the command below. Make sure you answer the question `Supersede the old request? (y/n/c)` adequately:
 +
 
 ----
 osc sr -m 'update'
 ----
+
+. Once you are certain doc packages are built properly on OBS, inform @susemanager-releng on Slack about the SR. 
+
+. If everything looks good, rlease manager will accept the service request and the docs will be included in the new RPMs.
 
 This concludes submitting doc packages on IBS.
 
