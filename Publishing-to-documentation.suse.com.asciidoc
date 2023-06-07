@@ -229,7 +229,7 @@ To update the database scheme documentation perform the following steps.
 
 . Login to build.suse.de
 . Go to the project of interest, for example: `Devel:Galaxy:Manager:4.3/susemanager-docs-en`
-. Download the `areportdb-schmea-docs.tar.xz` file
+. Download the `reportdb-schema-docs.tar.xz` file
 . Untar it.
 . On your merge request branch, copy the contents of the new dbschema directory into your target product version: `docserve-external-tree-suma/4.3/database/schema`
 . submit your merge request and merge with master.
