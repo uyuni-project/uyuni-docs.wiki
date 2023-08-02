@@ -60,7 +60,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
       - attribute: start_page
         value: "suse-manager::index"
       - attribute: url
-        value: /
+        value: https://documentation.suse.com/suma/4.3/
 ----
 +
 
