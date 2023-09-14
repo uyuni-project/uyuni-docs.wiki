@@ -79,30 +79,17 @@ asciidoc:
 ----
 +
 
-. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
-+
-[source, asciidoc]
-----
-:productnumber: 2021.07
-:docversion: 2021.07
-:saltversion: 3002
-:sles-version: 15
-:sp-version: SP3
-:sp-version-l: sp3
-:opensuse-version: 15.3
-----
-+
-
-. Select the following *ui.bundle* key using comments `webui-branding-2020-default_ui.zip` and *ui.supplemental_files* `webui-branding-2020`.
+. Select the following *ui.bundle* key using comments `ui-bundle.zip` and *ui.supplemental_files* `uyuni-2023`.
 +
 [source, yaml]
 ----
-ui:
-  bundle:
-    url: ./branding/default-ui/suma/latest-bundle.zip
-    snapshot: true
-
-  supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-webui
+   ui:
+      bundle:
+        - attribute: url
+          value: ./branding/default-ui/suma/ui-bundle.zip
+        - attribute: snapshot
+          value: true
+      supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-2023
 ----
 
 === Build the packages
