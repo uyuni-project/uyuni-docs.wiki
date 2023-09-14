@@ -42,7 +42,7 @@ Requirements::
 
 . link:uyuni-branch-conventions[Branch conventions]
 
-. link:uyuni-product-docs-obs[Packaging open build service docs]
+. link:Building-Uyuni-docs-for-the-Open-Build-Service[Build Uyuni docs for the Open Build Service]
 
 . link:uyuni-community-project-docs[Publishing Uyuni community docs]
 
