@@ -38,7 +38,7 @@ For more information on configuring OBS see the link:https://en.opensuse.org/ope
 //site:
 //  title: Uyuni Documentation
 //  start_page: uyuni::index
-//  url: https://www.uyuni-project.org/uyuni-docs/
+//  url: /
 //----
 //+
 
