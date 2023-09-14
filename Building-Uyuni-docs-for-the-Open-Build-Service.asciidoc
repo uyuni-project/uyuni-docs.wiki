@@ -60,18 +60,22 @@ site:
 [source, yaml]
 ----
 asciidoc:
-  attributes:
-    productname: 'Uyuni'
-    productnumber: '2021.07'
-    docversion: '2021.07'
-    minorversion: '2021.07'
-    saltversion: 3002
-    sles-version: 15
-    sp-version: sp3
-    sp-vert: sp3 # use for terminal block
-    sp-version-l: sp3
-    smrproductnumber: 4.2
-    opensuse-version: 15.3
+  - attribute: opensuse-version
+    value: 15.5
+  - attribute: saltversion
+    value: 3006.0
+  - attribute: postgresql
+    value: PostgreSQL
+  - attribute: postgresql-version
+    value: 14
+  - attribute: sles-version
+    value: 15
+  - attribute:  sp-version
+    value: SP5 #use for normal text
+  - attribute: sp-vert
+    value: sp5 #use for terminal block
+  - attribute: sp-version-l
+    value: sp5
 ----
 +
 
