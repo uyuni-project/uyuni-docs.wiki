@@ -1,0 +1,314 @@
+= Building Uyuni Docs
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+:table-stripes: none
+
+== Branch conventions
+
+
+.**Procedure: Configuring UYUNI docs for publishing**
+We use the following version conventions for publishing for all targets.
+
+. Create a new branch from *master* for this release, and push it:
++
+----
+git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month
+
+git push
+----
+
+
+== Building UYUNI OBS packages
+
+
+=== Requirements for building
+
+* You have the SUSE Open build service tools setup on your local machine, and you have an account at `build.suse.org`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
+
+
+=== WEBUI playbook files
+
+. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
+//+
+//[source, yaml]
+//----
+//site:
+//  title: Uyuni Documentation
+//  start_page: uyuni::index
+//  url: https://www.uyuni-project.org/uyuni-docs/
+//----
+//+
+
++
+[source, yaml]
+----
+site:
+      - attribute: title
+        value: "Uyuni Documentation"
+      - attribute: start_page
+        value: "uyuni::index"
+      - attribute: url
+        value: https://www.uyuni-project.org/uyuni-docs/
+----
++
+
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
++
+[source, yaml]
+----
+asciidoc:
+  attributes:
+    productname: 'Uyuni'
+    productnumber: '2021.07'
+    docversion: '2021.07'
+    minorversion: '2021.07'
+    saltversion: 3002
+    sles-version: 15
+    sp-version: sp3
+    sp-vert: sp3 # use for terminal block
+    sp-version-l: sp3
+    smrproductnumber: 4.2
+    opensuse-version: 15.3
+----
++
+
+. Check the following attributes in the **branding/pdf/entities.adoc** ensuring the file version numbers are correct:
++
+[source, asciidoc]
+----
+:productnumber: 2021.07
+:docversion: 2021.07
+:saltversion: 3002
+:sles-version: 15
+:sp-version: SP3
+:sp-version-l: sp3
+:opensuse-version: 15.3
+----
++
+
+. Select the following *ui.bundle* key using comments `webui-branding-2020-default_ui.zip` and *ui.supplemental_files* `webui-branding-2020`.
++
+[source, yaml]
+----
+ui:
+  bundle:
+    url: ./branding/default-ui/suma/latest-bundle.zip
+    snapshot: true
+
+  supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-webui
+----
+
+=== Build the packages
+
+. Build the OBS packages. From the local checkout directory on the command line run:
++
+.example
+----
+make obs-packages-uyuni
+----
+
+. Once packages are built configure the correct environment variables for OBS:
++
+.example
+----
+OBS_USER=keichwa
+OBS_USER=jcayouette
+OBS_USER=omaric
+----
+
+. Add the target OBS repo.
+For Uyuni, use:
++
+.example
+----
+OBS_REPO=systemsmanagement:Uyuni:Master
+----
+
+. Checkout the docs package from OBS:
+
++
+----
+osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
+----
++
+*If this fails with a 404, login to your account at build.suse.org and try again.*
++
+. Copy the two new packages located in *build/packages* into:
++
+`build/home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en`
+
+. Change into the OBS checkout dir:
++
+----
+cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
+----
+
+. Create the changes files. You need to have the exact same changes in two files.
++
+For Uyuni, they are named:
+
+* ``uyuni-docs_en.changes``
+* ``uyuni-doc-indexes.changes``
+
++
+----
+osc vc uyuni-docs_en.changes
+----
+
+. Copy the changes from the .changelog file under the timestamp, and save. release number as the top entry in both files.
+It should look something like this:
++
+.*uyuni-docs_en.changes*
+
+.example
+----
+
+-------------------------------------------------------------------
+Wed July 7 15:16:07 UTC 2021 - Joseph Cayouette <USER-EMAIL@suse.com>
+
+- Version 2021.07   <---- BUMP VERSION
+- Updated wording for prometheus section
+- Jeos VM update
+- Port 8050 for graphical console display
+- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+
+-------------------------------------------------------------------
+----
+
+. Repeat for the other file:
++
+----
+osc vc uyuni-doc-indexes.changes
+----
++
+*Make sure the changes are exactly the same!*
+The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
+
+. For Uyuni, you need to update the version release number in the .spec files.
+Open the following files in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
+
+* ``uyuni-docs_en.spec``
+* ``uyuni-doc-indexes.spec``
++
+.example
+----
+Name:           uyuni-doc-indexes
+Version:        2020.06
+Release:        0
+----
++
+Save the files.
+
+. Check in the changes. This will also start the build:
++
+----
+osc ci -m "update"
+----
+
+. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
++
+----
+osc pr
+----
++
+Alternatively, you can go to the OBS site to monitor progress.
+
+. Once you are certain that doc packages are building properly on OBS submit an service request to Julio (After a successful review he will accept the *service request*, and the docs will be included in the new RPM's.):
++
+----
+osc sr -m 'update'
+----
+
+
+== Publishing Uyuni Documentation to ghpages
+
+=== Publishing Uyuni API Docs
+
+==== Requirements
+
+* You have the SUSE Open build service tools setup on your local machine, and you have an internal account at `build.opensuse.org`.
+For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
+
+* Our documentation tool chain should be installed. See: https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
+
+==== Build the Uyuni API docs (HTML)
+
+The following guide will walk you through updating API content at: http://www.uyuni-project.org/uyuni-docs-api/uyuni/index.html
+. Clone our API docs repository at: link:https://github.com/uyuni-project/uyuni-docs-api[]
+
+. Create a new branch from *master* for this release:
++
+----
+git checkout -b uyuni-api-yyyy.mm-beta       // for development
+
+git checkout -b uyuni-api-yyy.mm              // for major release
+
+git push
+----
+
+. On OBS search for `https://download.opensuse.org/repositories/systemsmanagement:/Uyuni:/`. Click Repositories, then one of the `standard` links.
+
+. Use the `Download` button next to a `spacewalk-java-apidoc-sources-{VERSION}.noarch.rpm`.
+
+. Extract the asciidoc files:
++
+----
+unrpm -v spacewalk-java-apidoc-sources-VERSION.noarch.rpm
+----
+
+. Enter the rpm directory:
++
+----
+cd usr/share/doc/packages/spacewalk-java/asciidoc/
+----
+
+. Open either the *apilist.adoc* or the xml file from asciidoctor/docbook sources and verify the version number before building
+
+. Drop the adoc files into your local clone located:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/api/pages[]
++
+
+[IMPORTANT]
+====
+For each release the API is updated with new functionality. Ensure that the list of calls contained in the RPM within *apilist.adoc* matches the list located in our *api nav* and *index.adoc* at the following locations:
+
+* link:https://github.com/uyuni-project/uyuni-docs-api/modules/root/pages/index.adoc[Root Index]
+
+* link:https://raw.githubusercontent.com/uyuni-project/uyuni-docs-api/master/modules/api/nav-api-guide.adoc[API Nav]
+====
++
+
+. After verifying the index and api nav lists match the current calls build the api docs with:
++
+
+----
+make antora-suma
+----
+
+. Copy the `build/` contents to a temporary location.
+
+. Checkout the ghpages branch: `git checkout gh-pages`
+
+. Create a new PR branch for gh-pages: `git checkout -b uyuni-api-yyyy.mm`
+
+. Create a merge request and ping Julio or Jordi.
