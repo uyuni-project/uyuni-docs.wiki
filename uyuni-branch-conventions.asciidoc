@@ -1,0 +1,13 @@
+= Uyuni Branch conventions
+
+
+.**Procedure: Configuring UYUNI docs for publishing**
+We use the following version conventions for publishing for all targets.
+
+. Create a new branch from *master* for this release, and push it:
++
+----
+git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month
+
+git push
+----
