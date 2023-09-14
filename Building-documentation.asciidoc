@@ -40,7 +40,7 @@ Requirements::
 
 === Building Uyuni documentation
 
-. link:uyuni-branch-conventions[Branch conventions]
+. link:uyuni-branch-conventions[Uyuni Branch conventions]
 
 . link:Building-Uyuni-docs-for-the-Open-Build-Service[Build Uyuni docs for the Open Build Service]
 
