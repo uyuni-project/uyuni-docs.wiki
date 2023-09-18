@@ -137,13 +137,11 @@ osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
 ----
 
-. Create the changes files. You need to have the exact same changes in two files.
+. Create the changes file.
 +
-For Uyuni, they are named:
+For Uyuni, it is named:
 
 * ``uyuni-docs_en.changes``
-* ``uyuni-doc-indexes.changes``
-
 +
 ----
 osc vc uyuni-docs_en.changes
@@ -171,14 +169,7 @@ Wed July 7 15:16:07 UTC 2021 - Joseph Cayouette <USER-EMAIL@suse.com>
 -------------------------------------------------------------------
 ----
 
-. Repeat for the other file:
-+
-----
-osc vc uyuni-doc-indexes.changes
-----
-+
-*Make sure the changes are exactly the same!*
-The changes files must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
+The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
 . For Uyuni, you need to update the version release number in the .spec files.
 Open the following files in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
@@ -209,7 +200,7 @@ osc pr
 +
 Alternatively, you can go to the OBS site to monitor progress.
 
-. Once you are certain that doc packages are building properly on OBS submit an service request to Julio (After a successful review he will accept the *service request*, and the docs will be included in the new RPM's.):
+. Once you are certain that doc packages are building properly on OBS submit an service request to Marina or Raul.  After a successful review they will accept the *service request*, and the docs will be included in the new RPM's.):
 +
 ----
 osc sr -m 'update'
