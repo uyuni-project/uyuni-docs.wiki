@@ -46,6 +46,7 @@ This page describes writing style and word usage guide.
   * <<contractions>>
   * <<file_system>>
   * <<for_see>>
+  * <<hostname>>
   * <<latin_abbreviations>>
   * <<proxy_server>>
   * <<upgrade_update_migrate>>
@@ -352,6 +353,12 @@ When linking or cross-referencing, use this sentence construction:
 ``For more information on <topic>, see \xref:examplebook:topic.adoc[].``
 
 Do not use a mask in the cross-reference syntax.
+
+
+[[hostname]]
+=== Hostname
+
+One word.
 
 
 [[latin_abbreviations]]
