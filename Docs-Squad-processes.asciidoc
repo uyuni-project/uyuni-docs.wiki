@@ -1,4 +1,4 @@
-= Team Processes and Procedures
+= Documentation Squad Processes and Procedures
 
 ifdef::env-github[]
 // Admonitions
