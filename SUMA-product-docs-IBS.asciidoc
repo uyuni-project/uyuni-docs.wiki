@@ -191,74 +191,6 @@ You need to update the changes files using our changelog at `uyuni-docs/changelo
 
 **Manager 4.2** and **Manager 4.3** both use slightly different changelog update methods.
 
-
-==== The Manager 4.2 Changelog entries
-
-. Change into the OBS checkout dir:
-+
-
-----
-cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
-----
-+
-
-. Your changes need to be duplicated in the two following files (including date and time):
-
-*  ``susemanager-docs_en.changes``
-*  ``susemanager-doc-indexes.changes``
-+
-
-. Edit the first file:
-+
-
-----
-osc vc susemanager-docs_en.changes
-----
-+
-
-. Copy the changes from the *.changelog* file including the timestamp with user and email, and save.
-It should look something like this:
-+
-
-.*susemanager-docs_en.changes*
-----
-
--------------------------------------------------------------------
-Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
-
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
-
--------------------------------------------------------------------
-
-----
-
-. Use an exact copy of the first entry for the second file:
-+
-
-----
-osc vc susemanager-doc-indexes.changes
-----
-+
-
-[WARNING]
-====
-* Make sure the changes are exactly the same!
-
-* The changes files must be located in the *home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the new package files you created earlier.
-
-* If the files are different, they will be rejected by the release manager.
-====
-
-+
-. Save the file and proceed to https://github.com/uyuni-project/uyuni-docs/wiki/SUMA-product-docs-IBS/_edit#check-in-the-changes[Check in the Changes].
-
-
-
 ==== The Manager 4.3 Changelog entry
 
 From Manager 4.3 and onward the changelog entries have been simplified. You no longer need to dupilicate both index and docs_en files.
@@ -333,3 +265,70 @@ This concludes submitting doc packages on IBS.
 *Next, see https://github.com/uyuni-project/uyuni-docs/wiki/suma-enterprise-docs-dsc[Publishing to documentation.suse.com].*
 
 *For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
+
+
+
+==== The Manager 4.2 Changelog entries
+
+. Change into the OBS checkout dir:
++
+
+----
+cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
+----
++
+
+. Your changes need to be duplicated in the two following files (including date and time):
+
+*  ``susemanager-docs_en.changes``
+*  ``susemanager-doc-indexes.changes``
++
+
+. Edit the first file:
++
+
+----
+osc vc susemanager-docs_en.changes
+----
++
+
+. Copy the changes from the *.changelog* file including the timestamp with user and email, and save.
+It should look something like this:
++
+
+.*susemanager-docs_en.changes*
+----
+
+-------------------------------------------------------------------
+Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
+
+- Updated wording for prometheus section
+- Jeos VM update
+- Port 8050 for graphical console display
+- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+
+-------------------------------------------------------------------
+
+----
+
+. Use an exact copy of the first entry for the second file:
++
+
+----
+osc vc susemanager-doc-indexes.changes
+----
++
+
+[WARNING]
+====
+* Make sure the changes are exactly the same!
+
+* The changes files must be located in the *home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the new package files you created earlier.
+
+* If the files are different, they will be rejected by the release manager.
+====
+
++
+. Save the file and proceed to https://github.com/uyuni-project/uyuni-docs/wiki/SUMA-product-docs-IBS/_edit#check-in-the-changes[Check in the Changes].
