@@ -247,9 +247,11 @@ osc ci -m "update"
 ----
 osc pr
 ----
-+
- 
-. When the new Service Request needs to be created, or when teh new one needs to supersede the existing SR, run the command below. Make sure you answer the question `Supersede the old request? (y/n/c)` adequately:
+
+=== Create the Service Request (or supersede the existing one)
+
+. When the new Service Request needs to be created, or when the new one needs to supersede the existing SR, run the command below. 
+  Make sure you answer the question `Supersede the old request? (y/n/c)` adequately:
 +
 
 ----
