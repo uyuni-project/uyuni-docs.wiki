@@ -21,7 +21,7 @@ link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing and word use g
 
 === Packaging and publishing
 
-link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[UYUNI & SUMA]
+link:https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Uyuni & SUMA]
 
  
 === Additional resources
