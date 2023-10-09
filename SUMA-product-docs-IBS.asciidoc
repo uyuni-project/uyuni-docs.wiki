@@ -189,7 +189,7 @@ home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
 
 You need to update the changes files using our changelog at `uyuni-docs/changelog`. 
 
-**Manager 4.2** and **Manager 4.3** both use slightly different changelog update methods.
+**Manager 4.3** uses slightly different changelog update methods compared to older version **Manager 4.2**.
 
 ==== The Manager 4.3 Changelog entry
 
@@ -223,9 +223,11 @@ Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
 - Updated wording for prometheus section
 - Jeos VM update
 - Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
+- Content life-cycle docs are not enough for customer to understand 
+  (bsc#1137955)
 - Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+- Certificate verify failed when using vmware esxi virtual host 
+  gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
 
@@ -235,7 +237,8 @@ Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
 
 
 === Check in the Changes
-. Check in the changes. This will also initiate the build:
+. Check in the changes. 
+  This will also initiate the build:
 +
 ----
 osc ci -m "update"
@@ -268,7 +271,7 @@ This concludes submitting doc packages on IBS.
 
 *For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
 
-
+/////////
 
 ==== The Manager 4.2 Changelog entries
 
