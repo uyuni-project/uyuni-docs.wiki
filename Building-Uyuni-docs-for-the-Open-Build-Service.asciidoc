@@ -172,14 +172,13 @@ Wed July 7 15:16:07 UTC 2021 - Joseph Cayouette <USER-EMAIL@suse.com>
 The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
 . For Uyuni, you need to update the version release number in the .spec files.
-Open the following files in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
+Open the following file in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
 
 * ``uyuni-docs_en.spec``
-* ``uyuni-doc-indexes.spec``
 +
 .example
 ----
-Name:           uyuni-doc-indexes
+Name:           uyuni-docs_en
 Version:        2020.06
 Release:        0
 ----
@@ -200,11 +199,13 @@ osc pr
 +
 Alternatively, you can go to the OBS site to monitor progress.
 
-. Once you are certain that doc packages are building properly on OBS submit an service request to Marina or Raul.  After a successful review they will accept the *service request*, and the docs will be included in the new RPM's.):
+. When you are certain that doc packages are building properly on OBS submit an service request to Marina or Raul:
 +
 ----
 osc sr -m 'update'
 ----
++
+After a successful review they will accept the *service request* (SR).
 
 
 == Publishing Uyuni Documentation to ghpages
