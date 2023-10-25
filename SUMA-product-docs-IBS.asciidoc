@@ -157,7 +157,7 @@ OBS_REPO=Devel:Galaxy:Manager:Head     # Alpha and beta releases
 ----
 +
 
-. Check out the docs package from OBS:
+. Check out the `susemanager-docs_en` package from OBS:
 +
 
 For SUSE Manager:
@@ -185,7 +185,7 @@ home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en*
 
 === Package change entries
 
-You need to update the changes files using our changelog at `uyuni-docs/changelog`. 
+You need to update the changes file using our changelog at `uyuni-docs/.changelog`. 
 
 **Manager 4.3** uses slightly different changelog update methods compared to older version **Manager 4.2**.
 
