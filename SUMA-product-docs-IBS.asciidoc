@@ -30,8 +30,6 @@ endif::[]
 
 
 
-
-
 === Configuring parameters for IBS
 
 ==== Remote Build
@@ -47,7 +45,7 @@ Then follow the remote build commands below.
 If you are using the *uyuni-docs-helper* image to build from your local git checkout, modify the local *parameters.yml* file and then follow the local build commands below.
 
 . Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. 
-  For the WebUI the url value should be set to `/`
+  For the WebUI the url value should be set to `/`.
 +
 
 [WARNING]
@@ -193,17 +191,22 @@ You need to update the changes files using our changelog at `uyuni-docs/changelo
 
 ==== The Manager 4.3 Changelog entry
 
-From Manager 4.3 and onward the changelog entries have been simplified. You no longer need to dupilicate both index and docs_en files.
-
-. Change into the OBS checkout dir:
+. Change into the OBS checkout directory:
 +
 
 ----
 cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 ----
-+
 
-. Add the latest changes from the `uyuni-docs/changelog` by running:
+. In the `.spec` file set `Version:` to the release version. For example:
++
+----
+Name:           susemanager-docs_en
+Version:        4.3.9
+Release:        0
+----
+
+. Add the latest changes from `uyuni-docs/.changelog` and the release version number by running:
 +
 
 ----
@@ -220,14 +223,15 @@ cd home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en
 -------------------------------------------------------------------
 Wed Jun 19 15:16:07 UTC 2019 - <FIRSTNAME> <LASTNAME> <USER-EMAIL@suse.com>
 
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand 
-  (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host 
-  gatherer (bsc#1136561)
+- Version 4.3.9
+  - Updated wording for Prometheus section
+  - Jeos VM update
+  - Port 8050 for graphical console display
+  - Content life-cycle docs are not enough for customer to understand 
+    (bsc#1137955)
+  - Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+  - Certificate verify failed when using vmware esxi virtual host 
+    gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
 
