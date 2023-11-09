@@ -102,6 +102,11 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 rbenv install 3.0.0
 ----
 
+[NOTE]
+====
+Ruby 3.0.0 build depends on libopenssl 1.0.0 and libopenssl-devel 1.0.0.  If Ruby 3.0.0 installation fails, install libopenssl-devel 1.0.0 with yast or zypper.  In case of a package conflict, remove a later devel package temporarily.  After Ruby installation you can re-install any other devel version again.
+====
+
 . Set global version of ruby:
 +
 
