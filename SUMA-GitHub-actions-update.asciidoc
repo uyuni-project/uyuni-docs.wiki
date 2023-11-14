@@ -25,7 +25,7 @@ Prior to modifying these files inform the translation team on slack.
 
 `#team-susemanager-translation`
 
-Also Weblate must be locked prior to modifying these files otherwise conflicts will arise. After modifying the files unlock weblate and inform our translators so they can continue.
+Weblate must be locked prior to modifying these files; otherwise, conflicts will arise. After modifying the files, unlock Weblate and inform translators so they can continue working.
 ====
 
 
