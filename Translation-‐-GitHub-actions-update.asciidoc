@@ -1,4 +1,4 @@
-= Translation -  GitHub actions update
+= Translation: GitHub actions update
 Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
