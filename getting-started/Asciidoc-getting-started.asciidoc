@@ -348,11 +348,11 @@ https://asciidoctor.org[Asciidoctor]
 https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
 ----
 
-https://asciidoctor.org - automatic!
+link:https://asciidoctor.org - automatic!
 
-https://asciidoctor.org[Asciidoctor]
+link:https://asciidoctor.org[Asciidoctor]
 
-https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
+link:https://github.com/asciidoctor[Asciidoctor @ *GitHub*]
 
 '''
 
