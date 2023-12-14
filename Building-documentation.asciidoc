@@ -30,7 +30,7 @@ Requirements::
 
 . link:suma-branch-conventions[Branch conventions]
 
-. link:suma-github-actions-update[GitHub actions update] 
+. link:GitHub-actions-update[GitHub actions update] 
 
 . link:suma-product-docs-ibs[Packaging internal build service docs] 
 
