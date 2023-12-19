@@ -131,7 +131,7 @@ osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 cd home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en
 ----
 
-. Create the changes file.
+. Update the changes file.
 +
 For Uyuni, it is named:
 
