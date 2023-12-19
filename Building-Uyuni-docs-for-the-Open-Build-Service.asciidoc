@@ -51,7 +51,7 @@ site:
       - attribute: start_page
         value: "uyuni::index"
       - attribute: url
-        value: /
+        value: https://www.uyuni-project.org/uyuni-docs/
 ----
 +
 
