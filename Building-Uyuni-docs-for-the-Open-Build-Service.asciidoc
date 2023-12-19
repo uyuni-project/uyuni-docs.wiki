@@ -77,20 +77,7 @@ asciidoc:
   - attribute: sp-version-l
     value: sp5
 ----
-+
 
-. Select the following *ui.bundle* key using comments `ui-bundle.zip` and *ui.supplemental_files* `uyuni-2023`.
-+
-[source, yaml]
-----
-   ui:
-      bundle:
-        - attribute: url
-          value: ./branding/default-ui/suma/ui-bundle.zip
-        - attribute: snapshot
-          value: true
-      supplemental_files: ./branding/supplemental-ui/uyuni/uyuni-2023
-----
 
 === Build the packages
 
