@@ -141,7 +141,7 @@ For Uyuni, it is named:
 osc vc uyuni-docs_en.changes
 ----
 
-. Copy the changes from the .changelog file under the timestamp, and save. release number as the top entry in both files.
+. Copy the latest changes from the CHANGELOG.md in the `uyuni-docs` repo. Paste the changes under the timestamp, and update and adjust for correct line length and spelling. Try not to use acronyms. The release number should be the top most entry in this file and must be bumped for each new release.
 It should look something like this:
 +
 .*uyuni-docs_en.changes*
