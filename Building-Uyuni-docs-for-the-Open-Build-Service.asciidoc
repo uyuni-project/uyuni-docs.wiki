@@ -46,7 +46,10 @@ site:
 ----
 +
 
-Check the Uyuni version number in the parameters.yml. This should be adjusted to the release version.
+. Check the Uyuni version number in the parameters.yml. This should be adjusted to the release version.
++
+
+[source, yaml]
 ----
     asciidoc:
       - attribute: productname
@@ -58,7 +61,6 @@ Check the Uyuni version number in the parameters.yml. This should be adjusted to
       - attribute: minorversion
         value: "2023.12"
 ----
-+
 
 . Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
 +
@@ -148,15 +150,17 @@ It should look something like this:
 ----
 
 -------------------------------------------------------------------
-Wed July 7 15:16:07 UTC 2021 - Joseph Cayouette <USER-EMAIL@suse.com>
+Wed December 19 15:16:07 UTC 2023 - Joseph Cayouette <USER-EMAIL@suse.com>
 
-- Version 2021.07   <---- BUMP VERSION
-- Updated wording for prometheus section
-- Jeos VM update
-- Port 8050 for graphical console display
-- Content life-cycle docs are not enough for customer to understand (bsc#1137955)
-- Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
-- Certificate verify failed when using vmware esxi virtual host gatherer (bsc#1136561)
+- Version 2023.12   <---- BUMP VERSION
+ * Updated wording for prometheus section
+ * Jeos VM update
+ * Port 8050 for graphical console display
+ * Content life-cycle docs are not enough for customer to understand 
+   (bsc#1137955)
+ * Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
+ * Certificate verify failed when using vmware esxi virtual host gatherer 
+   (bsc#1136561)
 
 -------------------------------------------------------------------
 ----
@@ -171,7 +175,7 @@ Open the following file in your text editor, and update the ``Version:`` entry (
 .example
 ----
 Name:           uyuni-docs_en
-Version:        2020.06
+Version:        2023.12
 Release:        0
 ----
 +
