@@ -18,6 +18,7 @@ endif::[]
 :sectlinks:
 :table-stripes: none
 
+{docdate}
 == Building UYUNI Community Documentation
 
 **WORK IN PROGRESS**
