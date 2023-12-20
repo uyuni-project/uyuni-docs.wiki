@@ -27,16 +27,17 @@ endif::[]
 
 === Verify WebUI playbook file attributes
 
-. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
+. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org. We support two outputs **SUSE Manager** and **Uyuni**. Check that you are modifying the correct yaml block. 
 
 +
 [source, yaml]
 ----
-site:
+  uyuni:
+    site:
       - attribute: title
         value: "Uyuni Documentation"
       - attribute: start_page
-        value: "uyuni::index"
+        value: "uyuni::index.adoc"
       - attribute: url
         value: https://www.uyuni-project.org/uyuni-docs/
 ----
@@ -96,9 +97,55 @@ make antora-uyuni
 
 . Backup your new build:
 +
-.example
+
 ----
-cp -r build/ ../uyuni-2023.12
+cp -R build/ ../uyuni-2023.12
 ----
 
+. Clean up your build:
++
+
+----
+make clean
+----
+
+. Checkout the **gh-pages** branch:
++
+
+----
+git checkout gh-pages
+----
+
+. Update your local checkout:
++
+
+----
+git pull
+----
+
+. Create your new release branch for **gh-pages**:
++
+
+----
+git checkout -b gh-pages-uyuni-2023.12
+----
+
+. Copy the contents of the build directory backup into the new release branch.
+. Push your local release branch.
++
+----
+git add . 
+git commit -am "gh-pages update for uyuni-2023.12"
+git push
+----
+
+. From the GitHub webui select the new branch you pushed for creating a PR
+
+. **IMPORTANT!** Select gh-pages as the branch to merge into.
+
+. Create the pull request and hand it off to rel-engineers. 
+
+=== Preparing the Database Schema content
+
+=== Preparing Uyuni API documentation
 
