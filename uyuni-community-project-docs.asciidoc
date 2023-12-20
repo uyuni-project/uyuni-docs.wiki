@@ -18,11 +18,13 @@ endif::[]
 :sectlinks:
 :table-stripes: none
 
-**Last modified:** {docdate} {datetime}
+
 
 == Building UYUNI Community Documentation
 
 **WORK IN PROGRESS**
+
+**Last modified:** {docdate} {datetime}
 
 === Requirements for building
 
