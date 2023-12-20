@@ -1,0 +1,103 @@
+= Building Uyuni Community Documentation
+Joseph Cayouette <jcayouette@suse.de>
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+:table-stripes: none
+
+== Building UYUNI Community Documentation
+
+
+=== Requirements for building
+
+* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
+
+=== Verify WebUI playbook file attributes
+
+. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
+
++
+[source, yaml]
+----
+site:
+      - attribute: title
+        value: "Uyuni Documentation"
+      - attribute: start_page
+        value: "uyuni::index"
+      - attribute: url
+        value: https://www.uyuni-project.org/uyuni-docs/
+----
++
+
+. Check the Uyuni version number in the parameters.yml. This should be adjusted to the release version.
++
+
+[source, yaml]
+----
+    asciidoc:
+      - attribute: productname
+        value: "Uyuni"
+      - attribute: productnumber
+        value: "2023.12"
+      - attribute: docversion
+        value: "2023.12"
+      - attribute: minorversion
+        value: "2023.12"
+----
+
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`. Feel free to ping release engineers for further clarification.
++
+[source, yaml]
+----
+asciidoc:
+  - attribute: opensuse-version
+    value: 15.5
+  - attribute: saltversion
+    value: 3006.0
+  - attribute: postgresql
+    value: PostgreSQL
+  - attribute: postgresql-version
+    value: 14
+  - attribute: sles-version
+    value: 15
+  - attribute:  sp-version
+    value: SP5 #use for normal text
+  - attribute: sp-vert
+    value: sp5 #use for terminal block
+  - attribute: sp-version-l
+    value: sp5
+----
+
+=== Build the Static HTML from source
+
+. Build the Static HTML. From the local checkout directory on the command line run:
++
+.example
+----
+make clean
+make configure-uyuni
+make antora-uyuni
+----
+
+=== Preparing the release PR for the gh-pages branch
+
+. Backup your new build:
++
+.example
+----
+cp -r build/ ../uyuni-2023.12
+----
+
+
