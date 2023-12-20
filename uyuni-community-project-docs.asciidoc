@@ -8,7 +8,7 @@ ifdef::env-github,backend-html5,backend-docbook5[]
 :warning-caption: :warning:
 endif::[]
 :toc:
-:docdate: December 20, 2023
+:docdate:
 :datetime:
 :productname1: SUSE Manager
 :productname2: Uyuni
@@ -18,7 +18,8 @@ endif::[]
 :sectlinks:
 :table-stripes: none
 
-{docdate}
+**Last modified:** {docdate} {datetime}
+
 == Building UYUNI Community Documentation
 
 **WORK IN PROGRESS**
