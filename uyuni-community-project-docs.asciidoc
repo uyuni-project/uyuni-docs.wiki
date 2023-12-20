@@ -19,6 +19,7 @@ endif::[]
 
 == Building UYUNI Community Documentation
 
+**WORK IN PROGRESS**
 
 === Requirements for building
 
