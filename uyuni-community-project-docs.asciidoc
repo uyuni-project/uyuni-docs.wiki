@@ -8,6 +8,7 @@ ifdef::env-github,backend-html5,backend-docbook5[]
 :warning-caption: :warning:
 endif::[]
 :toc:
+:docdate:
 :datetime:
 :productname1: SUSE Manager
 :productname2: Uyuni
