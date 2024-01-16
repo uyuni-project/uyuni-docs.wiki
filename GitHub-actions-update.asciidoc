@@ -17,7 +17,7 @@ endif::[]
 :sectlinks:
 
 == About
-Every major and minor release requires an update to our GitHub action workflows. This document will guide you through this step.
+Each major and minor release requires an update to our GitHub action workflows for the branch being released. This document will guide you through this step.
 
 [WARNING]
 ====
@@ -32,7 +32,7 @@ Weblate must be **locked** prior to modifying these files; otherwise, **conflict
 
 === Updating GitHub actions
 
-. Update the following GitHub action workflow files with the correct branch name for your major or minor release. Did you already review link:suma-branch-conventions[SUMA branch conventions]? 
+. Update the following GitHub action workflow files by adding the correct branch name for your major or minor release. This should only be changed **on the release branch** Have you reviewed link:suma-branch-conventions[SUMA branch conventions]? 
 
 These actions are stored in `uyuni-docs/.github/workflows`.
 The current workflow files that require modification are:
