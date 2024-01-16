@@ -221,7 +221,7 @@ To update the database scheme documentation perform the following steps.
 . On your featuuree branch, copy the contents of the new dbschema directory into your target product version directory: `docserve-external-tree-suma/4.3/database/schema/`
 . Submit your merge request and then merge with master.
 
-=== Sync with Documentation.suse.com
+=== Inform release managers
 
 Inform release managers that content (New docs, API, and dbschema) has been merged with DocServ.
 
