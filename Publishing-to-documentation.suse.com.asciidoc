@@ -180,7 +180,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 +
 
 ----
-git checkout -b manager-4.3-MU-4.3.6-api
+git checkout -b manager-4.3-MU-4.3.11-content-update
 ----
 +
 . Grab the latest spacewalk-java-apidoc-sources rpm.
@@ -190,11 +190,14 @@ git checkout -b manager-4.3-MU-4.3.6-api
 +
 . Untar the RPM and copy the contents of the **asciidoc** directory into your feature branch `modules/api/pages/` directory.
 
-. Compare the content in `modules/api/pages/apilist.adoc` with `modules/ROOT/pages/index.adoc` and ensure no new api method calls have been added. (It should be developer responsibility to let us know about such changes) If new pages exist, add them to the `modules/ROOT/pages/index.adoc` file and to the `modules/api/nav-api-guide.adoc` file. 
+. Compare the content in `modules/api/pages/apilist.adoc` with `modules/ROOT/pages/index.adoc` and ensure no new api method calls have been added. It should be the developers responsibility to let us know about such changes. If new pages exist, add the xrefs to the `modules/ROOT/pages/index.adoc` file and to the `modules/api/nav-api-guide.adoc` file. 
 
-. Add, commit and push your changes to your feature branch. 
-
+. Add, commit and push your changes to your feature branch.
+. create a merge request with master and merge 
+. switch to the master branch.
 . Build the API docs with `make antora-suma`
+
+If you run into issues with index-not-found errors, check the antora.yml file stored in the repository. You need to manually update this file to reflect which product you are building. We do not yet have intelligent logic like our uyuni-docs repo. When you build from your local system the command `make antora-suma or make antora-uyuni will always look at this antora.yml file. If the wrong product is commented out, Antora will throw this index not found error.
 
 
 
