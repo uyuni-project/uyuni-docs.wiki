@@ -54,7 +54,7 @@ The current workflow files that require modification are:
 * update_gettext.yml
 
 .Example
-For a **major release** in the file *main_uyuni.yml* change the branch from `master > manager-5.0` or for a **minor release** `manager-4.3 > manager-4.3-MU-4.3.11`.
+For each of the files above, adjust the branch name. Either for a major or minor release.
 
 .Major Release
 ----
