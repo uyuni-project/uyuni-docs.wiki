@@ -216,12 +216,12 @@ To update the database scheme documentation perform the following steps.
 . Go to the project of interest, for example: `Devel:Galaxy:Manager:4.3/susemanager-docs-en`
 . Download the `reportdb-schema-docs.tar.xz` file
 . Untar it.
-. On your merge request branch, copy the contents of the new dbschema directory into your target product version: `docserve-external-tree-suma/4.3/database/schema`
-. submit your merge request and merge with master.
-. Upon request to the SUSE Documentation team the docs on D.S.C will be updated.
+. on the command line go to your local **docserve-external-tree-suma** checkout.
+. Create a new feature branch from master (make sure you pull the latest changes!).
+. On your featuuree branch, copy the contents of the new dbschema directory into your target product version directory: `docserve-external-tree-suma/4.3/database/schema/`
+. Submit your merge request and then merge with master.
+. Release managers will make a request to the SUSE Documentation team and the docs on docserv will be synced to documentation.suse.com.
 
-
-=== Requesting a D.S.C Update from the SUSE Doc Team
  
 
 
