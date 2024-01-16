@@ -77,9 +77,9 @@ While working on the parameters file make sure that you adjust the SUMA section 
       - attribute: docversion
         value: "4.3"
       - attribute: minorversion
-        value: "4.3.5"
+        value: "4.3.11"
       - attribute: saltversion
-        value: 3004
+        value: 3006
       - attribute: sles-version
         value: 15
       - attribute:  sp-version
