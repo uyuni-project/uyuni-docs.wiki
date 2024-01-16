@@ -130,13 +130,10 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 === Updating content on GitLab.suse.de
 
 Have you cloned the gitlab.suse.de repo?
-Within this repo the following directory structure exists:
+Within this repo, the following directory structure exists:
 
 .docserv-external-tree-suma
 ----
-3.2/
-4.0/
-4.1/
 4.2/
 4.3/
 ----
@@ -145,31 +142,19 @@ Within this repo the following directory structure exists:
 
 . Create a copy of the build directory (the content you just created with `make antora-suma`) containing the generated html and put it somewhere safe. 
 
-. You will now create branches for merging each language
-
-. Create the first branch for English:
+. Create the merge branch for this release:
 +
 ----
-git checkout -b manager-4.3-MU-4.3.6-en
+git checkout -b manager-4.3-MU-4.3.11
 ----
 
-. Overwrite the content in the `4.3/en` directory with the content in `en` from your latest build.
+. Overwrite the content in the `4.3/` directory with the content from your latest build.
 
 . Push the new branch
 
-. Checkout master again and create your new feature branch Japanese:
-+
-----
-git checkout -b manager-4.3-MU-4.3.6-ja
-----
+. On gitlab, create the merge request with master.
 
-. Continue these steps until all languages have their own branch.  __(yes this is ugly but gitlab has memory limits. We have a card for tracking the fix)__
 
-. On Gitlab create merge requests with master from each language branch.
-
-. Merge them with master
-
-. This completes updating product documentation on D.S.C
 
 === Updating API docs on D.S.C
 
@@ -209,7 +194,7 @@ If you run into issues with **index-not-found errors**, check the **antora.yml**
 . Create a new feature branch on the *docserv-external-tree-suma* repository for the merge request. For example:
 +
 ----
-git checkout -b manager-4.3-MU-4.3.6-api
+git checkout -b manager-4.3-MU-4.3.11-api
 ----
 
 . Copy the build contents into `docserv-external-tree-suma/4.3/api/`
