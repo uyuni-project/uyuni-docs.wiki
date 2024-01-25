@@ -44,7 +44,7 @@ Requirements::
 
 . link:Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
 
-. link:uyuni-community-project-docs[Publishing to link:https://www.uyuni-project.org/[uyuni-project.org]]
+. link:uyuni-community-project-docs[Publishing to uyuni-project.org]
 
 
 
