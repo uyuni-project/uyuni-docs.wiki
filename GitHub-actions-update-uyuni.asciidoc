@@ -1,0 +1,5 @@
+= Translation: GitHub actions update
+
+GitHub actions are not updated for Uyuni translations as we are always branching from master.
+
+*Previous: https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*

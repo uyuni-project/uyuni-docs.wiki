@@ -82,3 +82,5 @@ env:
   LANG: "en_US.UTF-8"
 ----
 
+*Previous: https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
+
