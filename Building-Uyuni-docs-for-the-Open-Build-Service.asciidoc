@@ -55,11 +55,11 @@ site:
       - attribute: productname
         value: "Uyuni"
       - attribute: productnumber
-        value: "2023.12"
+        value: "2024.01"
       - attribute: docversion
-        value: "2023.12"
+        value: "2024.01"
       - attribute: minorversion
-        value: "2023.12"
+        value: "2024.01"
 ----
 
 . Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`:
@@ -88,14 +88,14 @@ asciidoc:
 
 === Build the packages
 
-. Build the OBS packages. From the local checkout directory on the command line run:
+. Build the OBS packages. From the local checkout directory on the command line, run:
 +
 .example
 ----
 make obs-packages-uyuni
 ----
 
-. Once packages are built configure the correct environment variables for OBS:
+. Once packages are built, configure the correct environment variables for OBS:
 +
 .example
 ----
@@ -112,7 +112,7 @@ For Uyuni, use:
 OBS_REPO=systemsmanagement:Uyuni:Master
 ----
 
-. Checkout the docs package from OBS:
+. Checkout the document package from OBS:
 
 +
 ----
@@ -141,7 +141,7 @@ For Uyuni, it is named:
 osc vc uyuni-docs_en.changes
 ----
 
-. Copy the latest changes from the CHANGELOG.md in the `uyuni-docs` repo. Paste the changes under the timestamp, and update and adjust for correct line length and spelling. Try not to use acronyms. The release number should be the top most entry in this file and must be bumped for each new release.
+. Copy the latest changes from CHANGELOG.md in the `uyuni-docs` repo. Paste the changes under the timestamp, and update and adjust for correct line length and spelling. Try not to use acronyms. The release number should be the topmost entry in this file and must be bumped for each new release.
 It should look something like this:
 +
 .*uyuni-docs_en.changes*
@@ -150,7 +150,7 @@ It should look something like this:
 ----
 
 -------------------------------------------------------------------
-Wed December 19 15:16:07 UTC 2023 - Joseph Cayouette <USER-EMAIL@suse.com>
+Wed December 19 15:16:07 UTC 2023 - FirstName LastName <USER-EMAIL@suse.com>
 
 - Version 2023.12   <---- BUMP VERSION
  * Updated wording for prometheus section
@@ -167,7 +167,7 @@ Wed December 19 15:16:07 UTC 2023 - Joseph Cayouette <USER-EMAIL@suse.com>
 
 The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
-. For Uyuni, you need to update the version release number in the .spec files.
+. For Uyuni, you need to update the version release number in the **.spec** files.
 Open the following file in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
 
 * ``uyuni-docs_en.spec``
@@ -175,7 +175,7 @@ Open the following file in your text editor, and update the ``Version:`` entry (
 .example
 ----
 Name:           uyuni-docs_en
-Version:        2023.12
+Version:        2024.01
 Release:        0
 ----
 +
@@ -195,13 +195,13 @@ osc pr
 +
 Alternatively, you can go to the OBS site to monitor progress.
 
-. When you are certain that doc packages are building properly on OBS submit an service request to Marina or Raul:
+. When you are certain that document packages are built properly on OBS, submit a service request to @rel-engineers on Slack:
 +
 ----
 osc sr -m 'update'
 ----
 +
-After a successful review they will accept the *service request* (SR).
+After a successful review, they will accept the **service request** (SR).
 
 
 == Publishing Uyuni Documentation to ghpages
