@@ -30,7 +30,7 @@ Requirements::
 
 . link:suma-branch-conventions[SUMA Branch conventions]
 
-. link:GitHub-actions-update[GitHub actions update] 
+. link:GitHub-actions-update-suma[SUMA GitHub actions update] 
 
 . link:suma-product-docs-ibs[Packaging internal build service docs] 
 
@@ -41,6 +41,8 @@ Requirements::
 === Building Uyuni documentation
 
 . link:uyuni-branch-conventions[Uyuni Branch conventions]
+
+. link:GitHub-actions-update-uyuni[Uyuni GitHub actions update]
 
 . link:Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
 
