@@ -20,16 +20,13 @@ endif::[]
 
 == Building UYUNI OBS packages
 
+=== Requirements
 
-=== Requirements for building
-
-* You have the SUSE Open build service tools setup on your local machine, and you have an account at `build.opensuse.org`.
-For more information on configuring OBS see the link:https://en.opensuse.org/openSUSE:Build_Service_Tutorial[OBS Tutorial].
-
-* Our documentation tool chain should be installed. See: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Toolchain Installation]
+* You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
+* You have access to link:build.opensuse.org[build.opensuse.org] 
 
 
-=== WEBUI playbook files
+=== WEBUI playbook files (UYUNI)
 
 . From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org.
 
@@ -152,7 +149,7 @@ It should look something like this:
 -------------------------------------------------------------------
 Wed December 19 15:16:07 UTC 2023 - FirstName LastName <USER-EMAIL@suse.com>
 
-- Version 2023.12   <---- BUMP VERSION
+- Version 2024.01   <---- BUMP VERSION
  * Updated wording for prometheus section
  * Jeos VM update
  * Port 8050 for graphical console display
@@ -204,7 +201,6 @@ osc sr -m 'update'
 After a successful review, they will accept the **service request** (SR).
 
 
-== Publishing Uyuni Documentation to ghpages
 
 === Publishing Uyuni API Docs
 
