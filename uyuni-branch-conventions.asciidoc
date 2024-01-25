@@ -1,13 +1,48 @@
-= Uyuni Branch conventions
+= Uyuni branch conventions
+Joseph Cayouette
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+== Branch conventions
+
+We use the following version conventions for branch management.
+
+Under normal circumstances we create a new branch from the `uyuni-docs` master branch for the {productname2} *release* once per month.
 
 
-.**Procedure: Configuring UYUNI docs for publishing**
-We use the following version conventions for publishing for all targets.
 
-. Create a new branch from *master* for this release, and push it:
+== Major version release process
+
+.**Procedure: Major release branch conventions**
+. Create a new branch from *master* for the {productname2} release. 
 +
-----
-git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month
 
-git push
+.Example
 ----
+git checkout master
+
+git fetch --all
+
+git pull -ff
+
+git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month           
+----
+
+== GitHub Actions, Translations and Uyuni
+
+GitHub actions are not updated for translations as we are always branching from master.
+
+*For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
