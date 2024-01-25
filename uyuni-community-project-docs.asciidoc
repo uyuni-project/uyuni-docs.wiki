@@ -147,7 +147,7 @@ We provide database schema documentation when we publish to link:https://www.uyu
 
 . Login to link:build.opensuse.org[build.opensuse.org]
 
-. Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en``
+. Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en`
 
 . Download the reportdb-schema-docs.tar.xz file
 
