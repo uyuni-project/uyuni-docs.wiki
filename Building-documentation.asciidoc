@@ -28,7 +28,7 @@ Requirements::
 
 === Building SUSE Manager documentation
 
-. link:suma-branch-conventions[Branch conventions]
+. link:suma-branch-conventions[SUMA Branch conventions]
 
 . link:GitHub-actions-update[GitHub actions update] 
 
@@ -42,7 +42,7 @@ Requirements::
 
 . link:uyuni-branch-conventions[Uyuni Branch conventions]
 
-. link:Building-Uyuni-docs-for-the-Open-Build-Service[Build Uyuni docs for the Open Build Service]
+. link:Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
 
 . link:uyuni-community-project-docs[Publishing Uyuni community docs]
 
