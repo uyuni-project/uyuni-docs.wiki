@@ -137,8 +137,37 @@ git checkout -b gh-pages-uyuni-2024.01
 ----
 
 . Copy the contents of your build directory backup into the new release branch.
+
+. Move onto the next step to add database schema content.
+
+
+=== Preparing the Database Schema content
+
+We provide database schema documentation when we publish to link:https://www.uyuni-project.org/uyuni-docs/reporting-db-schema/[Database Schema]. To update the database schema documentation perform the following steps.
+
+. Login to link:build.opensuse.org[build.opensuse.org]
+
+. Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en``
+
+. Download the reportdb-schema-docs.tar.xz file
+
+. Untar it.
+
+. on the command line go to your local uyuni-docs checkout.
+
+. If you have not checked it out previously checkout the gh-pages branch.
++
+
+----
+git checkout gh-pages
+----
++
+
+. Add the **contents** of the untarred directory  to the `gh-pages/reporting-db-schema` branch/directory. **Do not remove the .nojekyll file from the gh-pages checkout. This will break this publication! If you remove it, and notice something is wrong on the endpoint, add a new `.nojekyll file to the reporting-db-schema directory.**
+
 . Push your local release branch.
 +
+
 ----
 git add . 
 git commit -am "gh-pages update for uyuni-2024.01"
@@ -149,9 +178,7 @@ git push
 
 . **IMPORTANT!** **Select gh-pages as the branch to merge into**!
 
-. Create the pull request and hand it off to **@rel-engineers** on Slack. 
-
-=== Preparing the Database Schema content
+. Create the pull request for gh-page merge and hand it off to **@rel-engineers** on Slack. 
 
 === Preparing Uyuni API documentation
 
