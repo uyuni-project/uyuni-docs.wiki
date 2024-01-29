@@ -204,7 +204,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Add, commit, and push your changes to your feature branch.
 
-. Create a pr content request with the master branch at the Uyuni-docs-api repository and merge.
+. Create a pr content request with the master branch at the Uyuni-docs-api repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge.
 
 . Switch to the master branch.
 
