@@ -101,20 +101,6 @@ make configure-uyuni
 make antora-uyuni
 ----
 
-. Backup your new build:
-+
-
-----
-cp -R build/ ../uyuni-2024.01
-----
-
-. Clean up your build:
-+
-
-----
-make clean
-----
-
 . Checkout the **gh-pages** branch:
 +
 
