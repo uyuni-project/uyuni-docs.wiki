@@ -200,7 +200,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Switch to the master branch.
 
-. Build the API documents with make antora-suma
+. Build the API documents with `make antora-suma`
 +
 
 [IMPORTANT]
