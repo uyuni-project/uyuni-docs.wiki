@@ -122,7 +122,7 @@ git pull
 git checkout -b gh-pages-uyuni-2024.01
 ----
 
-. Copy the contents of your build directory backup into the new release branch.
+. Copy the contents of your **build/** directory into the root of the new release branch. `cd build/ && cp -r . ../`
 
 . Move onto the next step to add database schema content.
 
