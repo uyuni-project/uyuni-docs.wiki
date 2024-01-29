@@ -182,7 +182,7 @@ git push
 
 === Preparing Uyuni API documentation
 
-This section assumes you have cloned the Uyuni Docs API Repository.
+This section assumes you have cloned the link:https://github.com/uyuni-project/uyuni-docs-api[Uyuni Docs API Repository].
 
 . Pull the latest changes from master
 
@@ -196,11 +196,12 @@ This section assumes you have cloned the Uyuni Docs API Repository.
 
 . Add, commit, and push your changes to your feature branch.
 
-. Create a merge request with the master branch at the Uyuni-API-docs repository and merge.
+. Create a pr content request with the master branch at the Uyuni-docs-api repository and merge.
 
 . Switch to the master branch.
 
 . Build the API documents with make antora-suma
++
 
 [IMPORTANT]
 ====
@@ -209,5 +210,25 @@ If you run into issues with **index-not-found** errors, check the **antora.yml**
 
 We do not yet have jinja2 logic as in our uyuni-docs repo. When you build from your local system, the command make antora-suma or make antora-uyuni will always look at this antora.yml file. **If the wrong product is commented out** (for the command you input), Antora will throw this index-not-found error.
 ====
+
+. Once content is built store the contents of the `build directory` someplace safe. 
+
+. Checkout the **gh-pages branch** and create your new **uyuni-2024.01-api-gh-pages** feature branch.
++
+
+----
+git checkout gh-pages
+git checkout -b uyuni-2024.01-api-ghpages
+----
+
+. **Overwrite** content in the directory with the new API content
+
+. Do not remove the `.nojekyll` file. It is used by GitHub to properly publish our sources.
+
+. Add, commit and push your new branch with the content update.
+
+. Create your PR against gh-pages.
+
+. Inform release managers and provide the pr URL.
 
 
