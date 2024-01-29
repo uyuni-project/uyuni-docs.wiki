@@ -188,7 +188,15 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Checkout your feature branch: `git checkout -b uyuni-2024.01-API-content-update`
 
-. Grab the latest spacewalk-java-apidoc-sources rpm. link:https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/4.3/SLE_15_SP4/noarch/[]
+. Grab the latest spacewalk-java-apidoc-sources rpm. https://build.opensuse.org/ use the search bar to find: systemsmanagement:Uyuni:Master
+
+. Click the repositories tab
+
+. Under the latest leap release click the download repository button.
+
+. Select noarch then search for api.
+
+. download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm**
 
 . Untar the RPM and copy the contents of the asciidoc directory into your feature branch `modules/api/pages/` directory.
 
