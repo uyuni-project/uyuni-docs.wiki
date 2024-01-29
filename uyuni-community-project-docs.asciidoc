@@ -139,17 +139,17 @@ We provide database schema documentation when we publish to link:https://www.uyu
 
 . Untar it.
 
-. on the command line go to your local uyuni-docs checkout.
+. On the command line go to your uyuni-docs checkout.
 
-. If you have not checked it out previously checkout the gh-pages branch.
+. Checkout your gh-pages feature branch.
 +
 
 ----
-git checkout gh-pages
+git checkout gh-pages-your-branch
 ----
 +
 
-. Add the **contents** of the untarred directory  to the `gh-pages/reporting-db-schema` branch/directory. **Do not remove the .nojekyll file from the gh-pages checkout. This will break this publication! If you remove it, and notice something is wrong on the endpoint, add a new `.nojekyll file to the reporting-db-schema directory.**
+. Add all the **contents** of the untarred directory to the `gh-pages/reporting-db-schema` directory. **Do not remove the .nojekyll file from the gh-pages checkout. This will break this publication! If you remove it, and notice something is wrong on the endpoint, add a new `.nojekyll file to the reporting-db-schema directory.**
 
 . Push your local release branch.
 +
