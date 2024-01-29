@@ -236,6 +236,11 @@ git checkout -b uyuni-2024.01-api-ghpages
 . Add, commit and push your new branch with the content update.
 
 . Create your PR against gh-pages.
++
+[IMPORTANT]
+====
+Make sure that you are merging the api-ghpages branch into **gh-pages** and **NOT MASTER**
+====
 
 . Inform release managers and provide the pr URL.
 
