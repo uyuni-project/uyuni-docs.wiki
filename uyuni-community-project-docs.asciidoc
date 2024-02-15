@@ -100,7 +100,7 @@ make clean
 make configure-uyuni
 make antora-uyuni
 ----
-
+(This will take about 15 minutes)
 . Checkout the **gh-pages** branch:
 +
 
