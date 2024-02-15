@@ -71,7 +71,7 @@ asciidoc:
   - attribute: postgresql
     value: PostgreSQL
   - attribute: postgresql-version
-    value: 14
+    value: 14 // for Uyuni. For SUMA it is 16 - confirm this!
   - attribute: sles-version
     value: 15
   - attribute:  sp-version
@@ -116,7 +116,7 @@ OBS_REPO=systemsmanagement:Uyuni:Master
 osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 ----
 +
-*If this fails with a 404, login to your account at build.suse.org and try again.*
+*If this fails with a 404, login to your account at build.opensuse.org and try again.*
 +
 . Copy the two new packages located in *build/packages* into:
 +
