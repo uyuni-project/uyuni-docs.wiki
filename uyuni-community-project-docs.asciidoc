@@ -135,7 +135,7 @@ We provide database schema documentation when we publish to link:https://www.uyu
 
 . Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en`
 
-. Download the reportdb-schema-docs.tar.xz file
+. Download the *reportdb-schema-docs.tar.xz* file
 
 . Untar it.
 
