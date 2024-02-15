@@ -180,7 +180,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Under the latest leap release click the download repository button.
 
-. Select noarch then search for api.
+. Select *noarch* then search for api.
 
 . download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm**
 
