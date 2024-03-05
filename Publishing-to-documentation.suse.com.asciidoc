@@ -91,7 +91,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
 ----
 +
 
-. Add the correct *supplemental_files* value for the SUMA **susecom** theme:
+. Fix the *supplemental_files* value for the SUMA **susecom** so it looks like:
 +
 
 [source, yaml]
