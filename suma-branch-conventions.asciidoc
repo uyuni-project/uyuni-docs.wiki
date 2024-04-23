@@ -27,7 +27,7 @@ Once a year we create a new branch from the `uyuni-docs` master branch for the S
 === Major version release process
 
 .**Procedure: Major release branch conventions**
-. Create a new branch from *master* for the major release. 
+. Create a new branch from *master* for the major release.
 +
 
 .Example
@@ -40,15 +40,15 @@ git fetch --all
 
 git pull -ff
 
-git checkout -b manager-x.y  
-# For example: manager-4.5            
+git checkout -b manager-x.y
+# For example: manager-4.5
 ----
 
 
 
 === Maintenance version release process (minor release)
 
-. To create a maintenance update (*minor release*) create a new branch from the target *major branch*. (For example *manager-4.3*) 
+. To create a maintenance update (*minor release*) create a new branch from the target *major branch*. (For example *manager-4.3*)
 +
 
 .Example
@@ -61,11 +61,10 @@ git checkout manager-x.y
 git pull
 
 git checkout -b manager-x.y-MU-x.y.z
-# For example: manager-4.3-MU-4.3.5              
+# For example: manager-4.3-MU-4.3.5
 ----
 
-* Next, see link:GitHub-actions-update-suma[SUMA GitHub actions update].
+*Next, see link:GitHub-actions-update-suma[SUMA GitHub actions update].*
 
-*was https://github.com/uyuni-project/uyuni-docs/wiki/suma-github-actions-update[SUMA GitHub actions update].*
+*For more topics on building documentation, see link:Building-documentation[Building documentation].*
 
-*For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
