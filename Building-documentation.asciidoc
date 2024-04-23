@@ -23,7 +23,7 @@ On this page you will find the build procedures for all of our publishing endpoi
 
 There are two options for using our tool-chain. A container which contains the entire tool-chain ecosystem preinstalled, or optionally you can opt in to using the manual tool-chain.
 
-* Set up the *uyuni-docs-helper* container: 
+* Set up the *uyuni-docs-helper* container:
   link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
 * If you prefer you can also setup the toolchain on your local system via our manual method: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Manual Toolchain Installation]
@@ -34,9 +34,9 @@ There are two options for using our tool-chain. A container which contains the e
 
 . link:suma-branch-conventions[SUMA Branch conventions]
 
-. link:GitHub-actions-update-suma[SUMA GitHub actions update] 
+. link:GitHub-actions-update-suma[SUMA GitHub actions update]
 
-. link:suma-product-docs-ibs[Packaging internal build service docs] 
+. link:suma-product-docs-ibs[Packaging internal build service docs]
 
 . link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com]
 
