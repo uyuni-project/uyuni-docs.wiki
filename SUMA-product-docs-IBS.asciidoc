@@ -341,3 +341,10 @@ osc vc susemanager-doc-indexes.changes
 
 +
 . Save the file and proceed to https://github.com/uyuni-project/uyuni-docs/wiki/SUMA-product-docs-IBS/_edit#check-in-the-changes[Check in the Changes].
+
+
+== Navigation
+
+. Previous: link:GitHub-actions-update-suma[SUMA GitHub actions update]
+. Next: link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]

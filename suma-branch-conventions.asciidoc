@@ -64,7 +64,9 @@ git checkout -b manager-x.y-MU-x.y.z
 # For example: manager-4.3-MU-4.3.5
 ----
 
-*Next, see link:GitHub-actions-update-suma[SUMA GitHub actions update].*
+== Navigation
 
-*For more topics on building documentation, see link:Building-documentation[Building documentation].*
+. Next: link:GitHub-actions-update-suma[SUMA GitHub actions update]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]
+
 

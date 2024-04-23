@@ -1,4 +1,4 @@
-= Publishing to D.S.C
+= Publishing to documentation.suse.de (D.S.C)
 Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
@@ -227,7 +227,8 @@ Inform release managers that content (New docs, API, and dbschema) has been merg
 
 Release managers will make the sync request to the SUSE Documentation team once they are ready to release the latest major or minor version to the public.
 
- 
 
+== Navigation
 
-
+. Previous: link:suma-product-docs-ibs[Packaging internal build service docs]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]

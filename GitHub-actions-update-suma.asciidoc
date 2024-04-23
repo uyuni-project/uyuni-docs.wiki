@@ -30,7 +30,7 @@ Weblate must be **locked** prior to modifying these files; otherwise, **conflict
 
 
 
-=== Updating GitHub actions
+== Updating GitHub actions
 
 . Update the following GitHub action workflow files by adding the correct branch name for your major or minor release. This should only be changed **on the release branch** Have you reviewed link:suma-branch-conventions[SUMA branch conventions]? 
 
@@ -81,6 +81,8 @@ on:
 env:
   LANG: "en_US.UTF-8"
 ----
+
+== Navigation
 
 . Previous: link:suma-branch-conventions[SUMA Branch conventions]
 . Next: link:suma-product-docs-ibs[Packaging internal build service docs]
