@@ -45,4 +45,8 @@ git checkout -b uyuni-yyyy.mm        // yyyy = year, mm = month
 
 GitHub actions are not updated for translations as we are always branching from master.
 
-*For more topics on building documentation, see https://github.com/uyuni-project/uyuni-docs/wiki/building-documentation[Building documentation].*
+
+== Navigation
+
+. Next: link:GitHub-actions-update-uyuni[Uyuni GitHub actions update]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]

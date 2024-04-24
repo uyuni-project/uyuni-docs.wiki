@@ -231,3 +231,7 @@ Make sure that you are merging the api-ghpages branch into **gh-pages** and **NO
 . Inform release managers and provide the pr URL.
 
 
+== Navigation
+
+. Previous: Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]

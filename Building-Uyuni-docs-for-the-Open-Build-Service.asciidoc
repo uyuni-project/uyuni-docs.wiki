@@ -200,3 +200,8 @@ osc sr -m 'update'
 +
 After a successful review, they will accept the **service request** (SR).
 
+== Navigation
+
+. Previous: link:GitHub-actions-update-uyuni[Uyuni GitHub actions update]
+. Next: link:uyuni-community-project-docs[Publishing to uyuni-project.org]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]
