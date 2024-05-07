@@ -20,7 +20,7 @@ endif::[]
 
 On this page you will find the build procedures for all of our publishing endpoints.
 
-= Tooling
+== Tooling
 
 Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
