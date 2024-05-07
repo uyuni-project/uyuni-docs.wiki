@@ -3,7 +3,7 @@
 ====
 **This method is deprecated and not supported!**
 
-Please use uyuni-docs-helper[https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md] instead!
+Please use link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper] instead!
 ====
 
 = Install the latest toolchain
