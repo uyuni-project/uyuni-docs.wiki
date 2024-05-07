@@ -20,7 +20,7 @@ endif::[]
 
 On this page you will find the build procedures for all of our publishing endpoints.
 
-=== Tooling
+= Tooling
 
 Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
@@ -29,7 +29,7 @@ Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-pr
 **DEPRECATED AND NOT SUPPORTED:** link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Manual Toolchain Installation]
 ====
 
-=== Building SUSE Manager documentation
+== Building SUSE Manager documentation
 
 . link:suma-branch-conventions[SUMA Branch conventions]
 
@@ -40,8 +40,7 @@ Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-pr
 . link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com]
 
 
-
-=== Building Uyuni documentation
+== Building Uyuni documentation
 
 . link:uyuni-branch-conventions[Uyuni Branch conventions]
 
