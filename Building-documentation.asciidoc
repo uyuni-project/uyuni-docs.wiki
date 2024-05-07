@@ -24,7 +24,10 @@ On this page you will find the build procedures for all of our publishing endpoi
 
 Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
+[WARNING]
+====
 **DEPRECATED AND NOT SUPPORTED:** link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Manual Toolchain Installation]
+====
 
 === Building SUSE Manager documentation
 
