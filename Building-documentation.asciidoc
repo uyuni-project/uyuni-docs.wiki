@@ -20,15 +20,11 @@ endif::[]
 
 On this page you will find the build procedures for all of our publishing endpoints.
 
+== Tooling
 
-There are two options for using our tool-chain. A container which contains the entire tool-chain ecosystem preinstalled, or optionally you can opt in to using the manual tool-chain.
+Set up the *uyuni-docs-helper* container image: link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
 
-* Set up the *uyuni-docs-helper* container:
-  link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]
-
-* If you prefer you can also setup the toolchain on your local system via our manual method: link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Manual Toolchain Installation]
-
-
+**DEPRECATED AND NOT SUPPORTED:** link:https://github.com/uyuni-project/uyuni-docs/wiki/Install-the-latest-documentation-toolchain[Manual Toolchain Installation]
 
 === Building SUSE Manager documentation
 
