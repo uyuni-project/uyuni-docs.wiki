@@ -60,7 +60,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
       - attribute: start_page
         value: "suse-manager::index"
       - attribute: url
-        value: https://documentation.suse.com/suma/4.3/
+        value: https://documentation.suse.com/suma/5.0/
 ----
 +
 
@@ -73,11 +73,11 @@ While working on the parameters file make sure that you adjust the SUMA section 
   suma:
     asciidoc:
       - attribute: productnumber
-        value: "4.3"
+        value: "5.0"
       - attribute: docversion
-        value: "4.3"
+        value: "5.0"
       - attribute: minorversion
-        value: "4.3.11"
+        value: "5.0"
       - attribute: saltversion
         value: 3006
       - attribute: sles-version
@@ -87,7 +87,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
       - attribute: smrproductnumber
         value: 4.2
       - attribute: opensuse-version
-        value: 15.4
+        value: 15.6
 ----
 +
 
@@ -136,6 +136,7 @@ Within this repo, the following directory structure exists:
 ----
 4.2/
 4.3/
+5.0/
 ----
 
 . Pull the latest changes from master.
@@ -145,10 +146,10 @@ Within this repo, the following directory structure exists:
 . Create the merge branch for this release:
 +
 ----
-git checkout -b manager-4.3-MU-4.3.11
+git checkout -b manager-5.0-RC
 ----
 
-. Overwrite the content in the `4.3/` directory with the content from your latest build.
+. Overwrite the content in the `5.0/` directory with the content from your latest build.
 
 . Push the new branch
 
@@ -165,13 +166,13 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 +
 
 ----
-git checkout -b manager-4.3-MU-4.3.11-content-update
+git checkout -b manager-5.0-content-update
 ----
 +
 . Grab the latest spacewalk-java-apidoc-sources rpm.
 +
 
-* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/4.3/SLE_15_SP4/noarch/
+* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/head/SLE_15_SP4/noarch/
 +
 . Untar the RPM and copy the contents of the **asciidoc** directory into your feature branch `modules/api/pages/` directory.
 
