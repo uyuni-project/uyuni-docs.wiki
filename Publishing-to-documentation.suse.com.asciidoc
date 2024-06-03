@@ -122,7 +122,7 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 Have you cloned the gitlab.suse.de repo?
 Within this repo, the following directory structure exists:
 
-.docserv-external-tree-suma
+.**docserv-external-tree-suma**
 ----
 4.2/
 4.3/
