@@ -21,7 +21,8 @@ endif::[]
 
 We use the following version conventions for branch management.
 
-Once a year we create a new branch from the `uyuni-docs` master branch for the SUSE Manager *major release*.
+For every SUSE Manager *major release*, we create a new branch from the `uyuni-docs` master branch.
+This usually happens once a year.
 
 
 === Major version release process
