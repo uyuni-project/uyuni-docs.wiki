@@ -1,4 +1,4 @@
-= Publishing to documentation.suse.de (D.S.C)
+= Publishing to documentation.suse.com (D.S.C)
 Joseph Cayouette
 ifdef::env-github,backend-html5,backend-docbook5[]
 :tip-caption: :bulb:
@@ -42,7 +42,7 @@ If you are using the *uyuni-docs-helper* image to build from your local git chec
 
 === Configuring Parameters
 
-. Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice. 
+. Ensure you are on the correct branch, then open *parameters.yml* in your editor of choice.
 +
 
 [WARNING]
@@ -131,7 +131,7 @@ Within this repo, the following directory structure exists:
 
 . Pull the latest changes from master.
 
-. Create a copy of the build directory (the content you just created with `make antora-suma`) containing the generated html and put it somewhere safe. 
+. Create a copy of the build directory (the content you just created with `make antora-suma`) containing the generated html and put it somewhere safe.
 
 . Create the merge branch for this release:
 +
@@ -170,7 +170,7 @@ git checkout -b manager-5.0-content-update
 It should be the developer's responsibility to let us know about such changes. 
 
 . Add, commit, and push your changes to your feature branch.
-. create a merge request with master and merge 
+. create a merge request with master and merge
 . switch to the master branch.
 . Build the API documents with `make antora-suma`
 
@@ -214,11 +214,10 @@ To update the database scheme documentation perform the following steps.
 
 === Inform release managers
 
-. Create PR (MR on gitlab) update content. 
-. Merge PR with master
+. Merge above created MR with master
 . Inform release managers that content (New docs, API, and dbschema) has been merged with DocServ.
 
-Release managers will make the sync request to the SUSE Documentation team once they are ready to release the latest major or minor version to the public.
+Release managers will make the sync request to the SUSE Documentation team when they are ready to release the latest major or minor version to the public.
 
 
 == Navigation
