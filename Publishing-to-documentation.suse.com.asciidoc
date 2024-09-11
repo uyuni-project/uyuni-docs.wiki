@@ -149,7 +149,8 @@ git checkout -b manager-5.0-RC
 
 === Updating API docs on D.S.C
 
-This section assumes you have cloned the link:https://github.com/uyuni-project/uyuni-docs-api[Uyuni Docs API Repository].
+This section assumes you have cloned the link:https://github.com/uyuni-project/uyuni-docs-api[Uyuni Docs API Repository (i.e. uyuni-project
+/uyuni-docs-api)].
 
 . Pull the latest changes from master
 . Checkout your feature branch:
