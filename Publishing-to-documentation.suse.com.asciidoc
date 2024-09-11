@@ -16,16 +16,28 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
+== Introduction
+
+This document describes the process of packaging documentation and preparing it for publishing.
+
+The output of the process are 3 separate PRs/MRs.
+
+
+
 == Building SUMA HTML with the uyuni-docs-helper
 
 
 === Requirements
 
 * You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]*
-* You have access to the our internal gitlab.suse.de link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA] with write access
+* You have access to the our internal *https://gitlab.suse.de link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA]* with write access
 
 
 === Configuring parameters for D.S.C
+
+D.S.C. refers to *documentation.suse.com*. 
+See link:https://documentation.suse.com/suma/5.0[SUMA Documentation].
+
 
 ==== Remote Build
 
@@ -124,7 +136,6 @@ Within this repo, the following directory structure exists:
 
 .**docserv-external-tree-suma**
 ----
-4.2/
 4.3/
 5.0/
 ----
@@ -133,10 +144,10 @@ Within this repo, the following directory structure exists:
 
 . Create a copy of the build directory (the content you just created with `make antora-suma`) containing the generated html and put it somewhere safe.
 
-. Create the merge branch for this release:
+. Create the merge branch for the current release, e.g.:
 +
 ----
-git checkout -b manager-5.0-RC
+git checkout -b manager-5.0-MU-5.0.1
 ----
 
 . Overwrite the content in the `5.0/` directory with the content from your latest build.
