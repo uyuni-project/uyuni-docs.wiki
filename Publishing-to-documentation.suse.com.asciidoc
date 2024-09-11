@@ -20,7 +20,7 @@ endif::[]
 
 This document describes the process of packaging documentation and preparing it for publishing.
 
-The output of the process are 3 separate PRs/MRs.
+The output of the process are ?? separate PRs/MRs (TBD: list them all here, link to examples).
 
 
 
@@ -30,7 +30,7 @@ The output of the process are 3 separate PRs/MRs.
 === Requirements
 
 * You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyuni-docs-helper]*
-* You have access to the our internal *https://gitlab.suse.de link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA]* with write access
+* You have access to the our internal *https://gitlab.suse.de* repository *link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA]* with write access
 
 
 === Configuring parameters for D.S.C
