@@ -164,6 +164,7 @@ Within this repo, the following directory structure exists:
 ----
 git checkout -b manager-5.0-MU-5.0.1
 ----
+  * TBD: Alternatively, name the branch *manager-5.0-MU-5.0.1-HTML* to specifically reflect its purpose. Follow this convention with all other branches. 
 
 . Overwrite the content in the `5.0/` directory with the content from your latest build.
 
