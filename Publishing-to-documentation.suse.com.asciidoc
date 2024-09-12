@@ -16,6 +16,13 @@ endif::[]
 :sectanchors:
 :sectlinks:
 
+[IMPORTANT]
+====
+TBD:
+Should this document be moved to Confluence?
+====
+
+
 == Introduction
 
 This document describes the process of packaging documentation and preparing it for publishing.
@@ -184,7 +191,7 @@ git checkout -b manager-5.0-content-update
 . Untar the RPM and copy the contents of the **asciidoc** directory into your feature branch `modules/api/pages/` directory.
 
 . Compare the content in `modules/api/pages/apilist.adoc` with `modules/api/nav-api-guide.adoc` and ensure no new API method calls have been added.
-It should be the developer's responsibility to let us know about such changes. 
+It should be the developer's responsibility to let us know about such changes. (TBC: What happens IF there are differences?)
 
 . Add, commit, and push your changes to your feature branch.
 . create a merge request with master and merge (TBC: No need to wait for approval.)
