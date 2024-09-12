@@ -29,6 +29,10 @@ This document describes the process of packaging documentation and preparing it 
 
 The output of the process are ?? separate PRs/MRs (TBD: list them all here, link to examples).
 
+TBD: The PRs / MRs need to:
+
+* Happen in the exact order in which they are described (or not?)
+* Are (not?) awaiting other processes to finish (e.g. packages to be built...)
 
 
 == Building SUMA HTML with the uyuni-docs-helper
