@@ -227,12 +227,14 @@ git checkout -b manager-4.3-MU-4.3.11-api
 We provide database schema documentation when we publish to documentation.suse.com.
 To update the database scheme documentation perform the following steps.
 
-. Login to build.suse.de
-. Go to the project of interest, for example: `Devel:Galaxy:Manager:4.3/susemanager-docs-en`
+. Log in to *build.suse.de*
+. Go to the project of interest, for example: 
+  * `Devel:Galaxy:Manager:5.0/susemanager-docs-en` link:https://https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/susemanager-docs_en[SUMA 5.0] 
+  * `Devel:Galaxy:Manager:4.3/susemanager-docs_en` link:https://https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/susemanager-docs_en[SUMA 4.3]
 . Download the `reportdb-schema-docs.tar.xz` file
 . Untar it.
 . on the command line go to your local **docserve-external-tree-suma** checkout.
-. Create a new feature branch from master (make sure you pull the latest changes!).
+. Create a new feature branch from master (make sure you pull the latest changes! TBD: new featrure as in 5.0.-MU-5.0.1, or 5.0-MU-5.0.1-DBschema?).
 . On your featuuree branch, copy the contents of the new dbschema directory into your target product version directory: `docserve-external-tree-suma/4.3/database/schema/`
 . Submit your merge request and then merge with master.
 
