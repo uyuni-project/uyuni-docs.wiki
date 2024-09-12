@@ -27,7 +27,9 @@ Should this document be moved to Confluence?
 
 This document describes the process of packaging documentation and preparing it for publishing.
 
-The output of the process are ?? separate PRs/MRs (TBD: list them all here, link to examples).
+The output of the process are up to ?? separate PRs/MRs (TBD: list them all here, link to examples).
+
+
 
 TBD: The PRs / MRs need to:
 
@@ -254,3 +256,28 @@ Release managers will make the sync request to the SUSE Documentation team when 
 
 . Previous: link:suma-product-docs-ibs[Packaging internal build service docs]
 . Up: For more topics on building documentation, see link:Building-documentation[Building documentation]
+
+
+
+== Final Check
+
+[cols="1,1,1,1", options="header"]
+.*[WIP] List of all PRs / MRs constituting a release*
+|===
+| Location / Repo
+| Link to repo
+| Used for...
+| Link to PR / MR
+
+| github/gitlab
+| link:github.com/uyuni-project/uyuni-docs[Documentation]
+| Web/HTML / Web/PDFs / DB schema ?API
+| Link to PR / MR
+
+| github/gitlab
+| link:github.com/uyuni-project/uyuni-docs[Documentation]
+| Web/HTML / Web/PDFs / DB schema ?API
+| Link to PR / MR
+
+|====
+
