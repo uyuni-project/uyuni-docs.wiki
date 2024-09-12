@@ -25,7 +25,7 @@ Should this document be moved to Confluence?
 
 == Introduction
 
-This document describes the process of packaging documentation and preparing it for publishing.
+This document describes the process of preparing the documentation for publishing on D.S.C (documentation.suse.com).
 
 The output of the process are up to ?? separate PRs/MRs (TBD: list them all here, link to examples).
 
