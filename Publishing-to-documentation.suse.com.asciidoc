@@ -194,7 +194,7 @@ git checkout -b manager-5.0-content-update
 It should be the developer's responsibility to let us know about such changes. (TBC: What happens IF there are differences?)
 
 . Add, commit, and push your changes to your feature branch.
-. create a merge request with master and merge (TBC: No need to wait for approval.)
+. create a merge request with master and merge (TBC: No need to wait for approval?)
 . switch to the master branch.
 . Build the API documents with `make antora-suma` (TBC: Why now? What are we expecting as an outcome, what is a possible issue?)
 
