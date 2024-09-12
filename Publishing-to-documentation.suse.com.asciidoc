@@ -239,7 +239,7 @@ To update the database scheme documentation perform the following steps.
 . Untar it.
 . on the command line go to your local **docserve-external-tree-suma** checkout.
 . Create a new feature branch from master (make sure you pull the latest changes! TBD: new featrure as in 5.0.-MU-5.0.1, or 5.0-MU-5.0.1-DBschema?).
-. On your featuuree branch, copy the contents of the new dbschema directory into your target product version directory: `docserve-external-tree-suma/4.3/database/schema/`
+. On your featuuree branch, copy the contents of the new dbschema directory (TBC: the one you just got by unpacking the downloaded package) into your target product version directory: `docserve-external-tree-suma/4.3/database/schema/`
 . Submit your merge request and then merge with master.
 
 === Inform release managers
