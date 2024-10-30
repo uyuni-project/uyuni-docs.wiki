@@ -169,11 +169,6 @@ npm i -g @antora/cli@3.1 @antora/site-generator@3.1
 npm i -g @antora/lunr-extension
 ----
 
-. Install Asciidoctor tabs
-+
-----
-npm i -g @asciidoctor/tabs
-----
 
 == Install Asciidoctor
 
@@ -183,6 +178,13 @@ npm i -g @asciidoctor/tabs
 ----
 gem install asciidoctor -v 2.0.17
 ----
+
+. Install Asciidoctor tabs
++
+----
+npm i -g @asciidoctor/tabs
+----
+
 
 == Install Asciidoctor-pdf
 
