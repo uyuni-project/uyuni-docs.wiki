@@ -265,7 +265,7 @@ osc pr
 osc sr -m 'update'
 ----
 
-. Once you are certain doc packages are built properly on OBS, inform @susemanager-releng on Slack about the SR. 
+. Once you are certain doc packages are built properly on OBS, inform @multi-linux-manager-releng on Slack about the SR. 
 
 . If everything looks good, release manager will accept the service request and the docs will be included in the new RPMs.
 
