@@ -1,11 +1,8 @@
 = Getting Started with Asciidoc : Syntax
-
-Joseph Cayouette
-v1.0, 2018-05-03
-
 :toc: auto
 :toclevels: 4
-
+Joseph Cayouette
+v1.0, 2018-05-03
 ifdef::env-github[]
 // Admonitions
 :tip-caption: :bulb:
