@@ -277,6 +277,72 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
+==== List and Example Block Translation fixes
+
+CJK languages cause breaks in lists without additional line breaks around concatenation + and list items due to conversion from adoc to pot files. To resolve this add a single line break between these blocks for correct formatting. This correctly converts each block into the expected output.
+
+.List Line Breaks for Translations
+```
+.Procedure: Starting and Checking Proxy Status
+
+. Start the proxy by calling:
+
++
+
+----
+mgrpxy start
+----
+
+. Check container status by calling:
+
++
+
+----
+mgrpxy status
+----
+
++
+
+Five {productname} Proxy containers should be present and should be part of the [literal]``proxy-pod`` container pod:
+
+* proxy-salt-broker
+* proxy-httpd
+* proxy-tftpd
+* proxy-squid
+* proxy-ssh
+```
+
+
+.Example Blocks
+```
+=== Configure Custom Persistent Storage
+
+This step is optional.
+However, if custom persistent storage is required for your infrastructure, use the [command]``mgr-storage-proxy`` tool.
+This tool simplifies creating the container storage and Squid cache volumes.
+
+Use the command in the following manner:
+
+[source,shell]
+----
+mgr-storage-proxy <storage-disk-device>
+----
+
+For example:
+
+[source, shell]
+----
+mgr-storage-proxy /dev/nvme1n1
+----
+
+For more information, type:
+
+[source, shell]
+----
+mgr-storage-proxy --help
+----
+```
+
 [#labeled]
 === Labeled Definitions
 
