@@ -3,6 +3,9 @@
 Joseph Cayouette
 v1.0, 2018-05-03
 
+:toc: auto
+:toclevels: 4
+
 ifdef::env-github[]
 // Admonitions
 :tip-caption: :bulb:
@@ -11,7 +14,6 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 // Table of contents
-:toc: true
 // Section options
 :sectlinks:
 :sectanchor:
@@ -24,10 +26,6 @@ endif::[]
 :uri-opera-extension: https://addons.opera.com/fr/extensions/details/asciidoctorjs-live-preview
 :experimental:
 
-[CAUTION]
-====
-This page is out of date!
-====
 
 == Introduction
 
