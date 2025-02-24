@@ -11,7 +11,7 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 // Table of contents
-:toc:
+:toc: true
 // Section options
 :sectlinks:
 :sectanchor:
