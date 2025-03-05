@@ -1,7 +1,6 @@
 = Install the Documentation Toolchain
 :version: 2025
 :toc:
-ifdef::env-github[]
 :opensuse: OpenSUSE Leap 15.6
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
