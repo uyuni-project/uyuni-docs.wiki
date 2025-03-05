@@ -19,7 +19,6 @@ ifdef::env-github[]
 
 This installation covers installation of the latest *{version}* of the local devel tool-chain on a fresh *{openSUSE}* or **{ubuntu}** system with no additional packages installed.
 
-.For Contributors
 [TIP]
 ====
 **This method is intended solely for tooling development and maintenance!**  
