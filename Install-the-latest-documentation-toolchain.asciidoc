@@ -1,11 +1,16 @@
 = Install the Documentation Toolchain
 :version: 2025
 :toc:
+ifdef::env-github[]
 :opensuse: OpenSUSE Leap 15.6
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
-:warning-caption: :warning:
+// Admonitions
+:tip-caption: :bulb:
 :note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
 
 
 
@@ -14,7 +19,7 @@
 
 This installation covers installation of the latest *{version}* of the local devel tool-chain on a fresh *{openSUSE}* or **{ubuntu}** system with no additional packages installed.
 
-[NOTE]
+[TIP]
 ====
 **This method is intended solely for tooling development and maintenance!**  
 
