@@ -18,12 +18,12 @@ link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[uyun
 
 This installation covers installation of the latest *{version}* of the local devel tool-chain on a fresh *{openSUSE}* or **{ubuntu}** system with no additional packages installed.
 
+== {opensuse}
 
-
-== Install Git and Clone Repository
+=== Install Git and Clone Repository
 On a fresh system:
 
-=== {opensuse}
+
 
 . Install Git:
 
@@ -43,32 +43,9 @@ sudo zypper in git
 git clone git@github.com:uyuni-project/uyuni-docs.git
 ----
 
-=== {ubuntu}
-
-. Install Git:
-
-+
-
-[source, shell]
-----
-sudo apt update
-sudo apt install git
-git --version
-----
-
-. Clone the doc repo:
-
-+
-
-[source, shell]
-----
-git clone git@github.com:uyuni-project/uyuni-docs.git
-----
 
 
-== Install Required Dependencies
-
-=== {opensuse}
+=== Install Build Dependencies
 
 . Install the Required patterns:
 +
@@ -84,23 +61,8 @@ You can search for available patterns with:
 `sudo zypper search -t pattern`
 ====
 
-=== ubuntu
+=== Install Ruby Dependencies
 
-Install Build Essentials:
-
-+
-
-[source, shell]
-----
-sudo apt update
-sudo apt install -y build-essential python3-dev libperl-dev libssl-dev
-----
-
-
-
-== Install Ruby for building PDF's 
-
-=== Ruby Dependencies: {opensuse}
 . Install required libraries:
 
 +
@@ -194,7 +156,44 @@ Ruby 3.0.0 build depends on libopenssl 1.0.0 and libopenssl-devel 1.0.0.  If Rub
 rbenv global 3.0.0
 ----
 
-=== Ruby Dependencies: {ubuntu}
+
+== {ubuntu}
+
+. Install Git:
+
++
+
+[source, shell]
+----
+sudo apt update
+sudo apt install git
+git --version
+----
+
+. Clone the doc repo:
+
++
+
+[source, shell]
+----
+git clone git@github.com:uyuni-project/uyuni-docs.git
+----
+
+
+
+=== Install Build Dependencies 
+
+Install Build Essentials:
+
+[source, shell]
+----
+sudo apt update
+sudo apt install -y build-essential python3-dev libperl-dev libssl-dev
+----
+
+
+
+=== Install Ruby Dependencies
 
 . Install required libraries:
 
@@ -274,13 +273,6 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 ----
 rbenv install 3.0.0
 ----
-
-+
-
-[NOTE]
-====
-Ruby 3.0.0 build depends on libopenssl 1.0.0 and libopenssl-devel 1.0.0.  If Ruby 3.0.0 installation fails, install libopenssl-devel 1.0.0 with yast or zypper.  In case of a package conflict, remove a later devel package temporarily.  After Ruby installation you can re-install any other devel version again.
-====
 
 . Set global version of ruby:
 
