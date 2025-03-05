@@ -28,6 +28,7 @@ On a fresh system:
 . Install Git:
 
 +
+
 [source, shell]
 ----
 sudo zypper in git
