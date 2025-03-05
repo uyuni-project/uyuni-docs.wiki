@@ -352,7 +352,7 @@ rbenv global 3.0.0
 
 
 
-=== Image Optimization Libraries
+=== Image Support Libraries
 
 Install image support libraries:
 
