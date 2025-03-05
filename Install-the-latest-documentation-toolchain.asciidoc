@@ -5,8 +5,9 @@
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
 :warning-caption: :warning:
+:note-caption: :note:
 
-[WARNING]
+[NOTE]
 ====
 **This method is intended solely for tooling development and maintenance!**  
 
