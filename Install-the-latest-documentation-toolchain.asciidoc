@@ -1,7 +1,7 @@
 = Install the Documentation Toolchain
 :version: 2025
 :toc:
-:openSUSE: Leap 15.4
+:opensuse: OpenSUSE Leap 15.6
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
 :warning-caption: :warning:
@@ -23,7 +23,7 @@ This installation covers installation of the latest *{version}* of the local dev
 == Install Git and Clone Repository
 On a fresh system:
 
-=== OpenSUS Leap 15.6
+=== {opensuse}
 
 . Install Git:
 
@@ -42,7 +42,7 @@ sudo zypper in git
 git clone git@github.com:uyuni-project/uyuni-docs.git
 ----
 
-=== Ubuntu 24.04
+=== {ubuntu}
 
 . Install Git:
 
@@ -67,7 +67,7 @@ git clone git@github.com:uyuni-project/uyuni-docs.git
 
 == Install Required Dependencies
 
-=== OpenSUSE Leap 15.6
+=== {opensuse}
 
 . Install the Required patterns:
 +
@@ -83,7 +83,7 @@ You can search for available patterns with:
 `sudo zypper search -t pattern`
 ====
 
-=== Ubuntu 24.04
+=== ubuntu
 
 Install Build Essentials:
 
@@ -99,7 +99,7 @@ sudo apt install -y build-essential python3-dev libperl-dev libssl-dev
 
 == Install Ruby for building PDF's 
 
-=== Ruby Dependencies: OpenSUSE Leap 15.6
+=== Ruby Dependencies: {opensuse}
 . Install required libraries:
 
 +
@@ -185,7 +185,7 @@ Ruby 3.0.0 build depends on libopenssl 1.0.0 and libopenssl-devel 1.0.0.  If Rub
 rbenv global 3.0.0
 ----
 
-=== Ruby Dependencies: Ubuntu 24.04
+=== Ruby Dependencies: {ubuntu}
 
 . Install required libraries:
 
