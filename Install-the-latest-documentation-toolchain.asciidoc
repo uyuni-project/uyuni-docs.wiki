@@ -12,6 +12,7 @@
 **This method is intended solely for tooling development and maintenance!**  
 
 This stack can be used locally for building. 
+
 However, we strongly recommend using the following container for regular contributions:
 
 link:https://github.com/uyuni-project/uyuni-docs-helper/blob/main/README.md[Uyuni Docs Helper] instead!
