@@ -5,7 +5,7 @@
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
 :warning-caption: :warning:
-:note-caption: :note:
+:note-caption: :information_source:
 
 [NOTE]
 ====
