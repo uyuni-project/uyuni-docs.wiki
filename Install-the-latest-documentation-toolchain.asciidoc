@@ -171,6 +171,57 @@ rbenv global 3.0.0
 ----
 
 
+
+=== Install Po4a translation tools
+
+. Install po4a (Requires >= 0.62 or you will encounter build failures):
+
++
+
+[source, shell]
+----
+sudo zypper install -n po4a
+----
+
+
+
+=== Image Optimization Libraries
+
+Install image optimization libraries:
+
+[source, shell]
+----
+sudo zypper install -n GraphicsMagick GraphicsMagick-devel
+----
+
+
+== Install required po4a perl libraries
+
+. Install perl libraries. Run each of the following commands one at a time:
+
++
+
+[source, shell]
+----
+sudo cpan install Locale::gettext
+sudo cpan install Text::WrapI18N
+sudo cpan install Term::ReadKey
+sudo cpan install Unicode::GCString
+----
+
+
+
+=== Install Required python 3 libraries:
+
+. Install jinja2 and pyyaml:
++
+
+----
+sudo zypper install -n python3-Jinja2 python3-PyYAML
+----
+
+
+
 == {ubuntu}
 
 === Install Git and Clone Repository
@@ -300,49 +351,130 @@ rbenv global 3.0.0
 ----
 
 
+
+=== Image Optimization Libraries
+
+Install image support libraries:
+
+[source, shell]
+----
+sudo apt install graphicsmagick graphicsmagick-libmagick-dev-compat
+
+----
+
+
+
+=== Image Optimization Libraries
+
+Install image optimization libraries:
+
+[source, shell]
+----
+sudo apt install libgraphicsmagick-dev
+----
+
+
+
+=== Install Po4a translation tools
+
+. Install po4a:
+
++
+
+[source, shell]
+----
+sudo apt install po4a
+----
+
+
+
+
+== Install Po4a Perl libraries
+
+This tools are required for build localized versions of documentation.
+
+. Install perl libraries. Run each of the following commands one at a time:
+
++
+
+[source, shell]
+----
+sudo cpan install Locale::gettext
+sudo cpan install Text::WrapI18N
+sudo cpan install Term::ReadKey
+sudo cpan install Unicode::GCString
+----
+
+
+=== Install Required python 3 libraries:
+
+. Install jinja2 and pyyaml:
+
++
+
+[source, shell]
+----
+sudo apt install python3-jinja2 python3-yaml
+----
+
+
+
 == Install NVM and Node
 
 . Install NVM
 
 +
 
+[source, shell]
 ----
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 ----
 
 . Update terminal:
+
 +
 
+[source, shell]
 ----
 source ~/.bashrc
 ----
 
 . Install LTS version of node:
+
 +
 
+[source, shell]
 ----
 nvm install --lts
 ----
 
 . Use the latest version of node (prevents conflicts with older versions of antora):
+
 +
 
+[source, shell]
 ----
 nvm use --lts
 ----
 
+
+
 == Install Antora 3.1 and Lunrjs extension
 
 . Install antora 3.1:
+
 +
 
+[source, shell]
 ----
 npm i -g @antora/cli@3.1 @antora/site-generator@3.1
 ----
 
 . Install Lunrjs extension:
+
 +
 
+[source, shell]
 ----
 npm i -g @antora/lunr-extension
 ----
@@ -351,87 +483,50 @@ npm i -g @antora/lunr-extension
 == Install Asciidoctor
 
 . Install Ruby Asciidoctor:
+
 +
 
+[source, shell]
 ----
 gem install asciidoctor -v 2.0.17
 ----
 
 . Install Asciidoctor tabs
+
 +
+
+[source, shell]
 ----
 npm i -g @asciidoctor/tabs
 ----
 
 
+
 == Install Asciidoctor-pdf
 
 . Install asciidoctor-pdf:
+
 +
 
+[source, shell]
 ----
 gem install asciidoctor-pdf -v 1.6.2
 ----
 
 . Install pdf support packages:
+
 +
 
+[source, shell]
 ----
 gem install rouge coderay rb-pygments concurrent-ruby asciidoctor-diagram
 ----
 
-. Install image optimization libraries:
+. Install Image support library:
+
 +
 
-----
-sudo zypper install -n GraphicsMagick GraphicsMagick-devel
-----
-
-. Install support library:
-+
-
+[source, shell]
 ----
 gem install prawn-gmagick -v 0.0.9
 ----
-
-== Install Po4a translation tools
-
-. Install po4a (Requires >= 0.62 or you will encounter build failures):
-+
-
-----
-sudo zypper install -n po4a
-----
-
-== Install required po4a perl libraries
-
-. Install perl libraries. Run each of the following commands one at a time:
-+
-
-----
-sudo cpan install Locale::gettext
-sudo cpan install Text::WrapI18N
-sudo cpan install Term::ReadKey
-sudo cpan install Unicode::GCString
-----
-
-== Install Required python 3 libraries:
-
-. Install jinja2 and pyyaml:
-+
-
-----
-sudo zypper install -n python3-Jinja2 python3-PyYAML
-----
-
-
-
-
-
-
-
-
-
-
-
-
