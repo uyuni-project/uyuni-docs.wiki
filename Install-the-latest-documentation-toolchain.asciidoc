@@ -200,6 +200,17 @@ sudo cpan install Unicode::GCString
 ----
 
 
+=== Add Supported locales to System
+
+Add Locales
+
+[source, shell]
+----
+sudo locale-gen ja_JP.UTF-8 zh_CN.UTF-8 ko_KR.UTF-8
+sudo update-locale
+locale -a | grep -E "ja_JP|zh_CN|ko_KR"
+----
+
 === Image Optimization Libraries
 
 Install image optimization libraries:
@@ -393,6 +404,20 @@ sudo cpan install Text::WrapI18N
 sudo cpan install Term::ReadKey
 sudo cpan install Unicode::GCString
 ----
+
+
+
+=== Add Supported locales to System
+
+Add Locales
+
+[source, shell]
+----
+sudo locale-gen ja_JP.UTF-8 zh_CN.UTF-8 ko_KR.UTF-8
+sudo update-locale
+locale -a | grep -E "ja_JP|zh_CN|ko_KR"
+----
+
 
 
 === Install Required python 3 libraries:
