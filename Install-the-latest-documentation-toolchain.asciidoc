@@ -104,14 +104,16 @@ sudo apt install -y build-essential python3-dev libperl-dev libssl-dev
 
 +
 
+[source, shell]
 ----
-sudo zypper install libyaml-devel sqlite3-devel readline-devel  libopenssl-devel
+sudo zypper install libyaml-devel sqlite3-devel readline-devel libopenssl-devel
 ----
 
 . Install rbenv the ruby version manager:
 
 +
 
+[source, shell]
 ----
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 ----
@@ -120,6 +122,7 @@ git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 
 +
 
+[source, shell]
 ----
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 ----
@@ -128,6 +131,7 @@ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 
 +
 
+[source, shell]
 ----
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 ----
@@ -136,6 +140,7 @@ echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 
 +
 
+[source, shell]
 ----
 source ~/.bashrc
 ----
@@ -144,6 +149,7 @@ source ~/.bashrc
 
 +
 
+[source, shell]
 ----
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 ----
@@ -152,6 +158,7 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 
 +
 
+[source, shell]
 ----
 > rbenv install -l
 ...
@@ -166,6 +173,7 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 
 +
 
+[source, shell]
 ----
 rbenv install 3.0.0
 ----
