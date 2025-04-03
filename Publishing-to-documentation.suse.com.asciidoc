@@ -190,7 +190,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 git checkout -b manager-5.0-content-update
 ----
 +
-. Grab the latest spacewalk-java-apidoc-sources rpm.
+. Grab the latest spacewalk-java-apidoc-sources rpm (Important: Remember to log in to `download.suse.de` before fetching the file):
 +
 
 * https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/head/SLE_15_SP4/noarch/
