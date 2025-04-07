@@ -206,7 +206,8 @@ It should be the developer's responsibility to let us know about such changes. (
 . Add, commit, and push your changes to your feature branch.
 . create a merge request with master and merge (TBC: 1. MR or PR? 2. No need to wait for approval?)
 . switch to the master branch.
-. Build the API documents with `make antora-suma` (TBC: Why now? What are we expecting as an outcome, what is a possible issue?)
+. Build the API documents with `make antora-suma`. You'll use the outcome of this build in later steps.
+. Make sure that the correct product is commented out in file `antora.yml`. Check the next section (Troubleshooting) about configuring file `antora/yml`.
 
 ==== Troubleshooting
 
