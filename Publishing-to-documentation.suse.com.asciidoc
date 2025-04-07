@@ -227,7 +227,7 @@ git checkout -b manager-4.3-MU-4.3.11-api
 
 . Copy the build contents into `docserv-external-tree-suma/4.3/api/` (TBC: From the build above / see question why now / what it is used for)
 
-. Cut the API PDF to `4.3/pdf/` and rename it to match the existing document `4.3_pdf_susemanager_api_doc_color_en.pdf`
+//. Cut the API PDF to `4.3/pdf/` and rename it to match the existing document `4.3_pdf_susemanager_api_doc_color_en.pdf`
 
 . Add, commit and push your feature branch. 
 
