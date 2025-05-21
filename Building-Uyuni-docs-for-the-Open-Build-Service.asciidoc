@@ -91,6 +91,8 @@ asciidoc:
 +
 .example
 ----
+make clean
+make configure-uyuni
 make obs-packages-uyuni
 ----
 
