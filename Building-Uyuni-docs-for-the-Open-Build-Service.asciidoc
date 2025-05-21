@@ -22,7 +22,7 @@ endif::[]
 
 === Requirements
 
-* You have *uyuni-docs-helper* container set up, see https://github.com/uyuni-project/uyuni-docs-helpe[https://github.com/uyuni-project/uyuni-docs-helper/tree/main]
+* You have *uyuni-docs-helper* container set up, see https://github.com/uyuni-project/uyuni-docs-helper[https://github.com/uyuni-project/uyuni-docs-helper/tree/main].
 
 
 * You have access to link:build.opensuse.org[build.opensuse.org] 
