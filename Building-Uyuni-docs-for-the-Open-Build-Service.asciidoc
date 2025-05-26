@@ -45,7 +45,8 @@ site:
 ----
 +
 
-. Check the Uyuni version number in the parameters.yml. This should be adjusted to the release version.
+. Check the Uyuni version number in the parameters.yml. 
+  This should be adjusted to the release version.
 +
 
 [source, yaml]
@@ -87,7 +88,8 @@ asciidoc:
 
 === Build the packages
 
-. Build the OBS packages. From the local checkout directory on the command line, run:
+. Build the OBS packages. 
+  From the local checkout directory on the command line, run:
 +
 .example
 ----
@@ -120,9 +122,9 @@ OBS_REPO=systemsmanagement:Uyuni:Master
 osc -A https://api.opensuse.org bco $OBS_REPO uyuni-docs_en
 ----
 +
-*If this fails with a 404, login to your account at build.opensuse.org and try again.*
+*If this fails with a 404, first login to your account at link:https://build.opensuse.org[build.opensuse.org], then try again.*
 +
-. Copy the two new packages located in *build/packages* into:
+. Copy the two new packages (_uyuni-docs_en-pdf.tar.gz_ and _uyuni-docs_en.tar.gz_) located in *build/packages* into:
 +
 `build/home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en`
 
@@ -142,8 +144,11 @@ For Uyuni, it is named:
 osc vc uyuni-docs_en.changes
 ----
 
-. Copy the latest changes from CHANGELOG.md in the `uyuni-docs` repo. Paste the changes under the timestamp, and update and adjust for correct line length and spelling. Try not to use acronyms. The release number should be the topmost entry in this file and must be bumped for each new release.
-It should look something like this:
+. Copy the latest changes from CHANGELOG.md in the `uyuni-docs` repo. 
+  Paste the changes under the timestamp, and update and adjust for correct line length and spelling. 
+  Do not to use acronyms. 
+. The release number should be the topmost entry in this file and must be bumped for each new release.
+  It should look something like this:
 +
 .*uyuni-docs_en.changes*
 
@@ -153,30 +158,31 @@ It should look something like this:
 -------------------------------------------------------------------
 Wed December 19 15:16:07 UTC 2023 - FirstName LastName <USER-EMAIL@suse.com>
 
-- Version 2024.01   <---- BUMP VERSION
+- Version 2024.12   <---- BUMP VERSION
  * Updated wording for prometheus section
  * Jeos VM update
  * Port 8050 for graphical console display
  * Content life-cycle docs are not enough for customer to understand 
    (bsc#1137955)
  * Salt boot formula fails for SLES11 SP3 terminal (bsc#1136857)
- * Certificate verify failed when using vmware esxi virtual host gatherer 
-   (bsc#1136561)
+ * Certificate verify failed when using vmware esxi virtual host 
+   gatherer (bsc#1136561)
 
 -------------------------------------------------------------------
 ----
++
 
-The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
+. The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
 
 . For Uyuni, you need to update the version release number in the **.spec** files.
-Open the following file in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
+  Open the following file in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
 
 * ``uyuni-docs_en.spec``
 +
 .example
 ----
 Name:           uyuni-docs_en
-Version:        2024.01
+Version:        2025.05
 Release:        0
 ----
 +
@@ -188,7 +194,8 @@ Save the files.
 osc ci -m "update"
 ----
 
-. It will take about 15 minutes for all the packages to build. You can check the build results in your home project; e.g. with:
+. It will take about 15 minutes for all the packages to build. 
+  You can check the build results in your home project with command:
 +
 ----
 osc pr
@@ -196,13 +203,16 @@ osc pr
 +
 Alternatively, you can go to the OBS site to monitor progress.
 
-. When you are certain that document packages are built properly on OBS, submit a service request to @rel-engineers on Slack:
+. When you are certain that document packages are built properly on OBS, submit a service request to release engineers on Slack.
+  Use channel *#team-multi-linux-manager-docs* to send message to *@multi-linux-manager-releng*.
 +
 ----
 osc sr -m 'update'
 ----
 +
 After a successful review, they will accept the **service request** (SR).
+
+. Proceed with the next stage, link:uyuni-community-project-docs[Publishing to uyuni-project.org].
 
 == Navigation
 
