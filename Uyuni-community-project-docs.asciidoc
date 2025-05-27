@@ -245,5 +245,5 @@ Make sure that you are merging the api-ghpages branch into **gh-pages** and **NO
 
 == Navigation
 
-. Previous: Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
+. Previous: link:https://github.com/uyuni-project/uyuni-docs/wiki/Building-Uyuni-docs-for-the-Open-Build-Service[Packaging for the Open Build Service]
 . Up: For more topics on building documentation, see link:Building-documentation[Building documentation]
