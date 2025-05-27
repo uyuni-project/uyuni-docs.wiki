@@ -171,7 +171,7 @@ git push
 
 . **IMPORTANT!** **Select gh-pages as the branch to merge into**!
 
-. Create the pull request for gh-page, merge it.
+. Create the pull request for gh-page, merge it. (TBD: Do we wait for the approval?)
 
 . Inform release engineers via Slack. Use *@multi-linux-manager-releng* on channel *#team-multilinux-manager-docs*. 
 
