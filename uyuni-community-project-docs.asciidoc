@@ -66,7 +66,7 @@ You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-pro
         value: "2025.05"
 ----
 
-. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`. Feel free to ping release engineers for further clarification.
+. Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`. Feel free to ping release engineers (*@multi-linux-manager-releng* on channel *#team-multilinux-manager-docs*) for further clarification.
 +
 [source, yaml]
 ----
@@ -129,7 +129,8 @@ git checkout -b gh-pages-uyuni-2025.05
 
 === Preparing the Database Schema content
 
-We provide database schema documentation when we publish to link:https://www.uyuni-project.org/uyuni-docs/reporting-db-schema/[Database Schema]. To update the database schema documentation perform the following steps.
+We provide database schema documentation when we publish to link:https://www.uyuni-project.org/uyuni-docs/reporting-db-schema/[Database Schema]. 
+To update the database schema documentation perform the following steps.
 
 . Login to link:build.opensuse.org[https://build.opensuse.org/]
 
@@ -149,8 +150,14 @@ git checkout gh-pages-your-branch
 ----
 +
 
-. Add all the **contents** of the untarred directory to the `gh-pages/reporting-db-schema` directory. **Do not remove the .nojekyll file from the gh-pages checkout. This will break this publication! If you remove it, and notice something is wrong on the endpoint, add a new `.nojekyll file to the reporting-db-schema directory.**
+. Add all the **contents** of the untarred directory to the `gh-pages/reporting-db-schema` directory. 
++
+[IMPORTANT]
+====
+**Do not remove the .nojekyll file from the gh-pages checkout, as this will break the publication!**
 
+**If you remove it, and notice something is wrong on the endpoint, add a new `.nojekyll file to the reporting-db-schema directory.**
+====
 . Push your local release branch.
 +
 
@@ -160,11 +167,14 @@ git commit -am "gh-pages update for uyuni-2025.05"
 git push
 ----
 
-. From the GitHub webui select the new branch you pushed for creating a PR
+. From the GitHub WebUI select the new branch you pushed for creating a PR.
 
 . **IMPORTANT!** **Select gh-pages as the branch to merge into**!
 
-. Create the pull request for gh-page merge and hand it off to **@rel-engineers** on Slack. 
+. Create the pull request for gh-page, merge it.
+
+. Inform release engineers via Slack. Use *@multi-linux-manager-releng* on channel *#team-multilinux-manager-docs*. 
+
 
 === Preparing Uyuni API documentation
 
@@ -182,7 +192,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Select *noarch* then search for api.
 
-. download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm**
+. Download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm**
 
 . Untar the RPM and copy the contents of the asciidoc directory into your feature branch `modules/api/pages/` directory.
 
@@ -228,7 +238,7 @@ git checkout -b uyuni-2025.05-api-ghpages
 Make sure that you are merging the api-ghpages branch into **gh-pages** and **NOT MASTER**
 ====
 
-. Inform release managers and provide the pr URL.
+. Inform release engineers via Slack. Use *@multi-linux-manager-releng* on channel *#team-multilinux-manager-docs* and provide the PR URL.
 
 
 == Navigation
