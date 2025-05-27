@@ -59,11 +59,11 @@ You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-pro
       - attribute: productname
         value: "Uyuni"
       - attribute: productnumber
-        value: "2024.01"
+        value: "2025.05"
       - attribute: docversion
-        value: "2024.01"
+        value: "2025.05"
       - attribute: minorversion
-        value: "2024.01"
+        value: "2025.05"
 ----
 
 . Check the following attributes in the **parameters.yml** ensuring the file version numbers are correct. These numbers can be found in the OBS package spec files. For example: `salt.spec`. Feel free to ping release engineers for further clarification.
@@ -119,7 +119,7 @@ git pull
 +
 
 ----
-git checkout -b gh-pages-uyuni-2024.01
+git checkout -b gh-pages-uyuni-2025.05
 ----
 
 . Copy the contents of your **build/** directory into the root of the new release branch. `cd build/ && cp -r . ../`
@@ -156,7 +156,7 @@ git checkout gh-pages-your-branch
 
 ----
 git add . 
-git commit -am "gh-pages update for uyuni-2024.01"
+git commit -am "gh-pages update for uyuni-2025.05"
 git push
 ----
 
@@ -172,7 +172,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Pull the latest changes from master
 
-. Checkout your feature branch: `git checkout -b uyuni-2024.01-API-content-update`
+. Checkout your feature branch: `git checkout -b uyuni-2025.05-API-content-update`
 
 . Grab the latest *spacewalk-java-apidoc-sources* rpm. https://build.opensuse.org/ use the search bar to find: systemsmanagement:Uyuni:Master
 
@@ -207,12 +207,12 @@ We do not yet have jinja2 logic as in our uyuni-docs repo. When you build from y
 
 . Once content is built store the contents of the `build directory` someplace safe. 
 
-. Checkout the **gh-pages branch** and create your new **uyuni-2024.01-api-gh-pages** feature branch.
+. Checkout the **gh-pages branch** and create your new **uyuni-2025.05-api-gh-pages** feature branch.
 +
 
 ----
 git checkout gh-pages
-git checkout -b uyuni-2024.01-api-ghpages
+git checkout -b uyuni-2025.05-api-ghpages
 ----
 
 . **Overwrite** content in the directory with the new API content
