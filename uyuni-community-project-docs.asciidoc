@@ -192,7 +192,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Select *noarch* then search for api.
 
-. Download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm**
+. Download the latest **spacewalk-java-apidoc-sources-version-number.1.1.uyuni3.noarch.rpm** (TBD: Version number is misleading. Change this.)
 
 . Untar the RPM and copy the contents of the asciidoc directory into your feature branch `modules/api/pages/` directory.
 
@@ -200,22 +200,24 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Add, commit, and push your changes to your feature branch.
 
-. Create a pr content request with the master branch at the Uyuni-docs-api repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge. (TBD: Does this means we don't wait for approval, but we just merge it?) 
+. Create a PR content request with the master branch at the Uyuni-docs-api repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge. (TBD: Does this means we don't wait for approval, but we just merge it?) 
 
-. Switch to the master branch.
+. Switch to the master branch. (TBD: Are we missing a step here to pull the latest changes _before_ building in the next step?)
 
 . Build the API documents with `make antora-uyuni`
 +
 
+.Troubleshooting
 [IMPORTANT]
 ====
-Troubleshooting
 If you run into issues with **index-not-found** errors, check the **antora.yml** file stored in the repository. You need to **manually update** this file to reflect which product you are building for. 
 
-We do not yet have jinja2 logic as in our uyuni-docs repo. When you build from your local system, the command make antora-suma or make antora-uyuni will always look at this antora.yml file. **If the wrong product is commented out** (for the command you input), Antora will throw this index-not-found error.
+We do not yet have jinja2 logic as in our uyuni-docs repo. When you build from your local system, the command `make antora-suma`, `make antora-mlm` or `make antora-uyuni` will always look at this antora.yml file. 
+
+**If the wrong product is commented out** (for the command you input), Antora will throw the *_index-not-found_* error.
 ====
 
-. Once content is built store the contents of the `build directory` someplace safe. 
+. Once content is built, store the contents of the `build directory` someplace safe. 
 
 . Checkout the **gh-pages branch** and create your new **uyuni-2025.05-api-gh-pages** feature branch.
 +
@@ -225,11 +227,11 @@ git checkout gh-pages
 git checkout -b uyuni-2025.05-api-ghpages
 ----
 
-. **Overwrite** content in the directory with the new API content
+. **Overwrite** content in the directory *uyuni/api* with the new API content (previously saved from the build you had run).
 
 . Do not remove the `.nojekyll` file. It is used by GitHub to properly publish our sources.
 
-. Add, commit and push your new branch with the content update.
+. Add the changes, commit and push your new branch with the content update.
 
 . Create your PR against gh-pages.
 +
