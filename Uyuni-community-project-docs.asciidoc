@@ -20,7 +20,7 @@ endif::[]
 
 
 
-== Building UYUNI Community Docs
+== Building Uyuni Community Documentation
 
 **Last modified:** {docdate} {datetime}
 
@@ -34,7 +34,7 @@ You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-pro
 
 === Verify WebUI playbook file attributes
 
-. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org. We support two outputs **SUSE Manager** and **Uyuni**. Check that you are modifying the correct yaml block. 
+. From your local git checkout of uyuni-docs in *parameters.yml* *verify* that the default value for `site.url` is *enabled* for uyuni-project.org. We support two outputs **SUSE Manager** ( **MLM Manager**) and **Uyuni**. Check that you are modifying the correct *yaml* block. 
 
 +
 [source, yaml]
@@ -163,7 +163,7 @@ git checkout gh-pages-your-branch
 
 ----
 git add . 
-git commit -am "gh-pages update for uyuni-2025.05"
+git commit -m "gh-pages update for Uyuni-2025.05"
 git push
 ----
 
