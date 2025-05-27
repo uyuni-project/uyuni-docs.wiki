@@ -131,9 +131,9 @@ git checkout -b gh-pages-uyuni-2024.01
 
 We provide database schema documentation when we publish to link:https://www.uyuni-project.org/uyuni-docs/reporting-db-schema/[Database Schema]. To update the database schema documentation perform the following steps.
 
-. Login to link:build.opensuse.org[build.opensuse.org]
+. Login to link:build.opensuse.org[https://build.opensuse.org/]
 
-. Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en`
+. Go to the project of interest, for example: `systemsmanagement:Uyuni:Master/uyuni-docs-en` `link:systemsmanagement:Uyuni:Master/uyuni-docs-en[https://build.opensuse.org/project/show/systemsmanagement:Uyuni:Master]`
 
 . Download the *reportdb-schema-docs.tar.xz* file
 
