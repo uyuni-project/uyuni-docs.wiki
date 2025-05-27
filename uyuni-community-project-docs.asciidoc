@@ -72,7 +72,7 @@ You have *uyuni-docs-helper* container set up, see *https://github.com/uyuni-pro
 ----
 asciidoc:
   - attribute: opensuse-version
-    value: 15.5
+    value: 15.6
   - attribute: saltversion
     value: 3006.0
   - attribute: postgresql
