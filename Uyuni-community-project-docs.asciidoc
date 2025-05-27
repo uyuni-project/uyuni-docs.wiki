@@ -242,7 +242,7 @@ Make sure that you are merging the api-ghpages branch into **gh-pages** and **NO
 
 . Inform release engineers via Slack. Use *@multi-linux-manager-releng* on channel *#team-multilinux-manager-docs* and provide the PR URL.
 
-== Merging the PRs
+=== Merging the PRs
 
 Do not merge the approved PRs until you are notified by the release managers that the release is complete. 
 
