@@ -233,7 +233,7 @@ git checkout -b uyuni-2025.05-api-ghpages
 
 . Add the changes, commit and push your new branch with the content update.
 
-. Create your PR against gh-pages.
+. Create your PR against gh-pages. It needs to be approved by someone other than its author before proceeding with the next step. 
 +
 [IMPORTANT]
 ====
