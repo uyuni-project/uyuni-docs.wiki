@@ -272,6 +272,49 @@ List should have an empty line both above and below them.
 ..... level 5
 . level 1
 
+=== Procedures
+
+A paragraph before the procedure.
+
+.Procedure: This is a procedure to be followed, using a quote block.
+[role=procedure]
+_____
+. This is step 1 of the procedure.
++
+An explanatory code block:
++
+[subs="+attributes", bash]
+----
+#!/bin/bash
+echo "Hello world!"
+----
++
+This is explanatory text for step 1.
++
+. This is step 2 of the procedure.
++
+An explanatory table for step 2.
++
+[cols="2,2",options="header"]
+|===
+|Header 1 |Header 2
+|Cell 1	 |Cell 2
+|Cell 3	 |Cell 4
+|===
++
+. This is step 3 of the procedure.
++
+A second explanatory code block:
++
+[subs="+attributes", bash]
+----
+#!/bin/bash
+echo "Goodbye world!"
+----
+_____
+
+A paragraph after the procedure.
+
 ==== List and Example Block Translation fixes
 
 CJK languages cause breaks in lists without additional line breaks around concatenation + and list items due to conversion from adoc to pot files. To resolve this add a single line break between these blocks for correct formatting. This correctly converts each block into the expected output.
