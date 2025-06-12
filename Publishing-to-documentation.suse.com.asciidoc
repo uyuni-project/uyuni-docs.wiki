@@ -187,7 +187,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 +
 
 ----
-git checkout -b manager-5.0-content-update
+git checkout -b manager-5.0-API-update
 ----
 +
 . Grab the latest spacewalk-java-apidoc-sources rpm:
