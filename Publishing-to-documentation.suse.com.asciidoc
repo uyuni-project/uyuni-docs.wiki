@@ -206,15 +206,17 @@ It should be the developer's responsibility to let us know about such changes. (
 . Add, commit, and push your changes to your feature branch.
 . create a merge request with master and merge (TBC: 1. MR or PR? 2. No need to wait for approval?)
 . switch to the master branch.
-. Build the API documents with `make antora-suma`. You'll use the outcome of this build in later steps.
 . Make sure that the correct product is commented out in file `antora.yml`. Check the next section (Troubleshooting) about configuring file `antora/yml`.
+. Build the API documents with `make antora-suma`. You'll use the outcome of this build in later steps.
 
-==== Troubleshooting
+[IMPORTANT]
+.Trubleshooting
+====
 
 If you run into issues with **index-not-found errors**, check the **antora.yml** file stored in the repository. You need to manually update this file to reflect which product you are building for. We do not yet have intelligent logic like our uyuni-docs repo. When you build from your local system, the command `make antora-suma` or `make antora-uyuni` will always look at this antora.yml file. If the wrong product is commented out (for the command you input), Antora will throw this index-not-found error.
 
 It is important that `antora.yml` file is configured properly on the master branch, i.e. it is not enough to just make a change lovally but it needs to be pushed and merged to the master before running `make antora-suma`. 
-
+====
 
 
 ==== Prepare API Merge Request for D.S.C 
