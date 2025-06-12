@@ -156,6 +156,7 @@ Within this repo, the following directory structure exists:
 ----
 4.3/
 5.0/
+5.1/
 ----
 
 . Pull the latest changes from master.
@@ -227,7 +228,7 @@ It is important that `antora.yml` file is configured properly on the master bran
 git checkout -b manager-4.3-MU-4.3.11-api
 ----
 
-. Copy the build contents into `docserv-external-tree-suma/4.3/api/` (TBC: From the build above / see question why now / what it is used for)
+. Copy the build contents into `docserv-external-tree-suma/4.3/api/` (TBC: From the build above / see question why now / what it is used for. ALSO: The structure of the two directories "to" and "from" are not identical. Clarify this in the future instructions. "to" has *docs" while "from" has *suse-manager* )
 
 //. Cut the API PDF to `4.3/pdf/` and rename it to match the existing document `4.3_pdf_susemanager_api_doc_color_en.pdf`
 
