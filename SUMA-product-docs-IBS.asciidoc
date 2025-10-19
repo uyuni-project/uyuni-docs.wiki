@@ -145,7 +145,6 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 .*Example*
 ----
 OBS_USER=jcayouette
-OBS_USER=keichwa
 OBS_USER=omaric
 ----
 
@@ -155,7 +154,8 @@ OBS_USER=omaric
 .*Example*
 ----
 OBS_REPO=Devel:Galaxy:Manager:4.3      # Maintained major release
-OBS_REPO=Devel:Galaxy:Manager:5.0      # Latest major release
+OBS_REPO=Devel:Galaxy:Manager:5.0      # Maintained major release
+OBS_REPO=Devel:Galaxy:Manager:5.1      # Latest major release
 OBS_REPO=Devel:Galaxy:Manager:Head     # Alpha and beta releases
 ----
 +
