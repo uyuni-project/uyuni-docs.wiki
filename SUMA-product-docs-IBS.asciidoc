@@ -98,11 +98,10 @@ While working on the parameters file make sure that you adjust the SUMA section 
 +
 
 . Add the correct *supplemental_files* value for the SUMA WebUI theme:
-+
 
 [source, yaml]
 ----
-      supplemental_files: ./branding/supplemental-ui/suma/webui-2025
+      supplemental_files: ./branding/supplemental-ui/mlm/webui-2025
 ----
 
 . Push your changes to the remote repository release branch.
@@ -121,10 +120,17 @@ Remote build::
 The following command builds the docs from the **remote repository**.
 +
 .*Example*
+
+Up to and including 5.0 release: 
 ----
 ./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c obs-packages-suma-en -p suma
 ----
 
+or for 5.1 and newer:
+
+----
+./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c obs-packages-mlm-en -p mlm
+----
 
 Local build:: 
 
@@ -133,6 +139,11 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 .*Example*
 ----
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-suma-en -p suma
+----
+
+or 
+----
+./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-mlm-en -p mlm
 ----
 
 
