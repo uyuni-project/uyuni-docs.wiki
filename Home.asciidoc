@@ -33,6 +33,12 @@ Use the sidebar for common tasks.
 
 . link:https://github.com/uyuni-project/uyuni-docs/wiki/wug[Writing style and word usage guide (WUG)]
 
+== Build System Documentation
+
+📚 link:Build-System-Documentation[*View Build System Documentation*] (9 documents)
+
+Topics: Architecture, Build Commands, Configuration, Workflows, Translation System
+
 
 
 
