@@ -196,9 +196,12 @@ git checkout -b manager-5.0-content-update
 
 * https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/head/SLE_15_SP4/noarch/
 +
-. For newer SUMA versions (*5.0 and later*) use:
+. For SUMA 5.0 use:
 * https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/5.0/SLE_15_SP6/noarch/
 +
+. (CONFIRM!!) For SUMA 5.1 use:
+* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/5.1/SLE_15_SP7/noarch/
+
 . Untar the RPM and copy the contents of the **asciidoc** directory into your feature branch `modules/api/pages/` directory.
 
 . Compare the content in `modules/api/pages/apilist.adoc` with `modules/api/nav-api-guide.adoc` and ensure no new API method calls have been added.
