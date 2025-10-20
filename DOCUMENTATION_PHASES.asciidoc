@@ -1,10 +1,11 @@
 
-link:Build-System-Documentation[⬅️ Back to Build System Documentation Index]
 
 = Build System Documentation Phases
 :toc:
 :toclevels: 3
 
+
+link:Build-System-Documentation[⬅️ Back to Build System Documentation Index]
 
 == Overview
 This document outlines the phased approach to documenting the uyuni-docs build system, which uses Antora for HTML generation, asciidoctor-pdf for PDF creation, and Weblate for translation management.
