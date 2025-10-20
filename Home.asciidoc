@@ -35,7 +35,7 @@ Use the sidebar for common tasks.
 
 == Build System Documentation
 
-. link:BuildSystemDocumentation[*View Build System Documentation*] (9 documents)
+. link:https://github.com/uyuni-project/uyuni-docs/wiki/Build-System-Documentation[*View Build System Documentation*] (9 documents)
 
 Topics: Architecture, Build Commands, Configuration, Workflows, Translation System
 
