@@ -114,7 +114,7 @@ While working on the parameters file make sure that you adjust the SUMA section 
 
 [source, yaml]
 ----
-      supplemental_files: ./branding/supplemental-ui/suma/susecom-2023
+      supplemental_files: ./branding/supplemental-ui/suma/susecom-2025
 ----
 
 . Push your changes to the remote repository release branch.
