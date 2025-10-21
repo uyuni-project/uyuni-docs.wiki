@@ -248,6 +248,7 @@ To update the database scheme documentation perform the following steps.
 
 . Log in to *build.suse.de*
 . Go to the project of interest, for example: 
+  * `Devel:Galaxy:Manager:5.1/susemanager-docs-en` link:https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/susemanager-docs_en[MLM 5.1] 
   * `Devel:Galaxy:Manager:5.0/susemanager-docs-en` link:https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/susemanager-docs_en[SUMA 5.0] 
   * `Devel:Galaxy:Manager:4.3/susemanager-docs_en` link:https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/susemanager-docs_en[SUMA 4.3]
 . Download the `reportdb-schema-docs.tar.xz` file
