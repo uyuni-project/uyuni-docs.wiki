@@ -174,7 +174,7 @@ git checkout -b manager-5.0-MU-5.0.1
 
 . Push the new branch
 
-. On gitlab, create the merge request with master.
+. On gitlab, create the merge request with master.* Important:* Proceed with merging it too - you don't need to wait for it to be approved.
 
 
 
