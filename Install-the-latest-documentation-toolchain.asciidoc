@@ -1,7 +1,8 @@
 = Install the Documentation Toolchain
 :version: 2025
 :toc:
-:opensuse: OpenSUSE Leap 15.6
+:opensuse_16: OpenSUSE Leap 16.0
+:opensuse_15: OpenSUSE Leap 15.6
 :ubuntu: Ubuntu 24.04
 :antora: Antora 3.1.10
 // Admonitions
@@ -31,8 +32,200 @@ However, we strongly recommend using the following container for regular contrib
 
 
 
+== {opensuse_16}
 
-== {opensuse}
+=== Install Git and Clone Repository
+On a fresh system:
+
+
+
+. Install Git:
+
++
+
+[source, shell]
+----
+sudo zypper in git
+----
+
+. Clone the doc repo:
+
++
+
+[source, shell]
+----
+git clone git@github.com:uyuni-project/uyuni-docs.git
+----
+
+
+
+=== Install Build Dependencies
+
+. Install the Required patterns:
++
+----
+sudo zypper in -t pattern devel_C_C++
+sudo zypper in perl python313-devel glibc-i18ndata
+----
++
+
+
+=== Install Ruby Dependencies
+
+. Install required libraries:
+
++
+
+[source, shell]
+----
+sudo zypper install libyaml-devel sqlite3-devel readline-devel libopenssl-devel
+----
+
+. Install rbenv the ruby version manager:
+
++
+
+[source, shell]
+----
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+----
+
+. Add rbenv to path:
+
++
+
+[source, shell]
+----
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+----
+
+. Add init to bashrc:
+
++
+
+[source, shell]
+----
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+----
+
+. Update terminal with latest bashrc:
+
++
+
+[source, shell]
+----
+source ~/.bashrc
+----
+
+. Install rbenv ruby-build tools:
+
++
+
+[source, shell]
+----
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+----
+
+. List ruby versions:
+
++
+
+[source, shell]
+----
+> rbenv install -l
+...
+3.2.9
+3.3.10
+3.4.7
+...
+----
+
+. Install Ruby:
+
++
+
+[source, shell]
+----
+rbenv install 3.2.0
+----
+
++
+
+
+. Set global version of ruby:
+
++
+
+----
+rbenv global 3.2.0
+----
+
+
+
+=== Install Po4a translation tools
+
+. Install po4a (Requires >= 0.62 or you will encounter build failures):
+
++
+
+[source, shell]
+----
+sudo zypper install -n po4a
+----
+
+
+
+=== Install Po4a Perl Libraries
+
+. Install perl libraries. Run each of the following commands one at a time:
+
++
+
+[source, shell]
+----
+sudo cpan install Locale::gettext
+sudo cpan install Text::WrapI18N
+sudo cpan install Term::ReadKey
+sudo cpan install Unicode::GCString
+----
+
+
+=== Add Supported locales to System
+
+Add Locales
+
+[source, shell]
+----
+sudo localedef -i ja_JP -f UTF-8 ja_JP.UTF-8
+sudo localedef -i zh_CN -f UTF-8 zh_CN.UTF-8
+sudo localedef -i ko_KR -f UTF-8 ko_KR.UTF-8
+locale -a | grep -E "ja_JP|zh_CN|ko_KR"
+----
+
+
+
+=== Image Optimization Libraries
+
+Install image optimization libraries:
+
+[source, shell]
+----
+sudo zypper install -n GraphicsMagick GraphicsMagick-devel
+----
+
+
+
+=== Install Required python 3 libraries:
+
+. Install jinja2 and pyyaml:
++
+
+----
+sudo zypper install -n python3-Jinja2 python3-PyYAML
+----
+
+
+== {opensuse_15}
 
 === Install Git and Clone Repository
 On a fresh system:
