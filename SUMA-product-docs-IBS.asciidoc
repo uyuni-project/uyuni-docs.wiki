@@ -167,7 +167,7 @@ OBS_USER=omaric
 OBS_REPO=Devel:Galaxy:Manager:4.3      # Maintained major release
 OBS_REPO=Devel:Galaxy:Manager:5.0      # Maintained major release
 OBS_REPO=Devel:Galaxy:Manager:5.1      # Latest major release
-OBS_REPO=Devel:Galaxy:Manager:Head     # Alpha and beta releases
+OBS_REPO=Devel:Galaxy:Manager:Main     # Alpha and beta releases, no longer Head
 ----
 +
 
