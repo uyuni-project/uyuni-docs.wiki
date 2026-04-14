@@ -157,6 +157,7 @@ or
 ----
 OBS_USER=jcayouette
 OBS_USER=omaric
+OBS_USER=lkucharczyk
 ----
 
 . Add the target project repository.
