@@ -136,10 +136,6 @@ The following command builds the docs from the **remote repository**.
 ----
 ./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c antora-suma -p suma
 
-or
-
-./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-mlm-en -p mlm
-
 ----
 
 
@@ -151,6 +147,12 @@ The following command builds the docs from the *local* uyuni-docs checkout:
 .*Example*
 ----
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c antora-suma -p suma
+
+
+or
+
+./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-mlm-en -p mlm
+
 ----
 
 === Updating content on GitLab.suse.de
@@ -190,7 +192,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 /uyuni-docs-api)].
 
 . Pull the latest changes from master
-. Checkout your feature branch:
+. Checkout your feature branch (and YES, call it **content-update** not API yet, there is separate step for API build below):
 +
 
 ----
