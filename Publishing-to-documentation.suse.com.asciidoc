@@ -135,7 +135,13 @@ The following command builds the docs from the **remote repository**.
 .*Example*
 ----
 ./uyuni-docs-helper -r manager-x.y-MU-x.y.z -o ./tmp -c antora-suma -p suma
+
+or
+
+./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-mlm-en -p mlm
+
 ----
+
 
 
 Local build:: 
