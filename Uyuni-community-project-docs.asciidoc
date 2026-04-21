@@ -184,7 +184,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Checkout your feature branch: `git checkout -b uyuni-2025.05-API-content-update`
 
-. Grab the latest *spacewalk-java-apidoc-sources* rpm. https://build.opensuse.org/ use the search bar to find: systemsmanagement:Uyuni:Master
+. Grab the latest *spacewalk-java-apidoc-sources* rpm from https://build.opensuse.org/project/show/systemsmanagement:Uyuni:Master
 
 . Click the repositories tab
 
