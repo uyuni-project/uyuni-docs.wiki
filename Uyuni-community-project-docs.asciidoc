@@ -202,7 +202,7 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Create a PR content request with the master branch at the Uyuni-docs-api repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge. (TBD: Does this means we don't wait for approval, but we just merge it?) 
 
-. Switch to the master branch. (TBD: Are we missing a step here to pull the latest changes _before_ building in the next step?)
+. Switch to the master branch **of the same repo + pull the changes you just merged.**
 
 . Build the API documents with `make antora-uyuni`
 +
