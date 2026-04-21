@@ -172,7 +172,7 @@ Wed December 19 15:16:07 UTC 2023 - FirstName LastName <USER-EMAIL@suse.com>
 ----
 +
 
-. The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/susemanager-docs_en* directory, along with the package files you created earlier.
+. The changes file must be located in the *build/home:$OBS_USER:branches:$OBS_REPO/uyuni-docs_en* directory, along with the package files you created earlier.
 
 . For Uyuni, you need to update the version release number in the **.spec** files.
   Open the following file in your text editor, and update the ``Version:`` entry (around L19) with the version you are preparing:
