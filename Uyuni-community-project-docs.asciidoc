@@ -200,9 +200,9 @@ This section assumes you have cloned the link:https://github.com/uyuni-project/u
 
 . Add, commit, and push your changes to your feature branch.
 
-. Create a PR content request with the master branch at the Uyuni-docs-api repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge. (TBD: Does this means we don't wait for approval, but we just merge it?) 
+. Create a PR content request with the master branch at the *uyuni-docs-api* repository. Add a helpful description and a label in the form of `API yyyy.mm` and merge. (TBD: Does this means we don't wait for approval, but we just merge it?) 
 
-. Switch to the master branch **of the same repo + pull the changes you just merged.**
+. Switch to the master branch **of the same repo uyuni-docs-api + pull the changes you just merged.**
 
 . Build the API documents with `make antora-uyuni`
 +
@@ -219,7 +219,7 @@ We do not yet have jinja2 logic as in our uyuni-docs repo. When you build from y
 
 . Once content is built, store the contents of the `build directory` someplace safe. 
 
-. Checkout the **gh-pages branch** and create your new **uyuni-2025.05-api-gh-pages** feature branch.
+. Checkout the **gh-pages branch** on the *uyuni-docs-api* and create your new **uyuni-2025.05-api-gh-pages** feature branch.
 +
 
 ----
