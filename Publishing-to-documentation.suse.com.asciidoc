@@ -98,14 +98,10 @@ While working on the parameters file make sure that you adjust the SUMA section 
 .*Example*
 [source, yaml]
 ----
-  suma:
+  mlm:
     asciidoc:
       - attribute: productnumber
-        value: "5.0"
-      - attribute: docversion
-        value: "5.0"
-      - attribute: minorversion
-        value: "5.0"
+        value: "5.1"
 ----
 +
 
