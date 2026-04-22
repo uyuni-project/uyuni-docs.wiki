@@ -149,6 +149,11 @@ or
 
 ./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c obs-packages-mlm-en -p mlm
 
+or 
+
+# HTML only, English only, much faster
+./uyuni-docs-helper -l ../uyuni-docs -r manager-x.y-MU-x.y.z -c html-mlm-en -p mlm
+
 ----
 
 === Updating content on GitLab.suse.de
