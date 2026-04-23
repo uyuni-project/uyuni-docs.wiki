@@ -244,7 +244,7 @@ Make sure that you are merging the api-ghpages branch into **gh-pages** and **NO
 
 === Merging the PRs
 
-Do not merge the approved PRs until you are notified by the release managers that the release is complete. 
+*Do not merge the approved PRs until you are notified by the release managers that the release is complete.* 
 
 
 == Navigation
