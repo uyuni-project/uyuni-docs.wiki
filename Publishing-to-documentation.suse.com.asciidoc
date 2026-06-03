@@ -202,8 +202,7 @@ git checkout -b manager-5.0-content-update
 +
 . Grab the latest *spacewalk-java-apidoc-sources* rpm:
 +
-
-* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/head/SLE_15_SP4/noarch/
+* https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/4.3/SLE_15_SP4/noarch/
 +
 . For SUMA 5.0 use:
 * https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/5.0/SLE_15_SP6/noarch/
