@@ -1,0 +1,290 @@
+= Publishing to documentation.suse.com (new toolchain)
+ifdef::env-github,backend-html5,backend-docbook5[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+:toc:
+:datetime:
+:productname1: SUSE Multi-Linux Manager
+:productname2: Uyuni
+:imagesdir: ./images/
+:toclevels: 5
+:sectanchors:
+:sectlinks:
+
+[IMPORTANT]
+====
+This article replaces link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com (D.S.C)] for release branches that carry the Taskfile toolchain, i.e. anything built from `manager-5.1` after commit `64192dcc0` (2026-06-17).
+
+The old article still applies to pre-migration branches such as `manager-5.1-MU-5.1.3`, which are still on the Makefile and `parameters.yml`.
+====
+
+
+== Introduction
+
+This document describes how to prepare {productname1} documentation for publishing on D.S.C (documentation.suse.com) using the Taskfile toolchain.
+
+The `uyuni-docs-helper` container is no longer used. Builds run through `task`, either natively or inside the `uyuni-docs-builder` container image.
+
+Up to three merge requests are produced against link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA]: content, API, and database schema. Only the content MR is required for a documentation-only refresh.
+
+
+=== What changed
+
+[cols="1,1,1",options="header"]
+|===
+| Step | Old | New
+
+| Configure
+| Hand-edit `parameters.yml`, flipping `site.url` between `/` and the canonical URL
+| Nothing to edit — `config.yml` declares `mlm-dsc` and `mlm-webui` as separate named outputs
+
+| Build
+| `./uyuni-docs-helper -c antora-suma -p suma`
+| `task container:publish:dsc`
+
+| Branding
+| `make for-publication` marker file
+| Selected by the output target (`mlm-dsc` uses `susecom-2025`)
+
+| API nav
+| Manually compare `apilist.adoc` with `nav-api-guide.adoc`
+| `task gen` regenerates it
+
+| API `antora.yml`
+| Manually comment out the wrong product
+| Generated from `config.yml`
+|===
+
+
+=== Requirements
+
+* `task` — see link:https://taskfile.dev[taskfile.dev]. Do not install it from `zypper` on Leap; the packaged version is too old.
+* Podman or Docker. Nothing else is needed — the builder image carries Go, Antora and Asciidoctor-PDF.
+* `glab`, authenticated against gitlab.suse.de. Check with `glab auth status`.
+* Write access to link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[Docserv External Tree SUMA].
+
+
+== Set the variables
+
+Every command below reads from these. Set them once per publish.
+
+[source,bash]
+----
+VERSION=5.1                                    # product version = docserv top-level dir
+BRANCH=manager-5.1-MU-5.1.6                    # docserv MR branch
+SRC=~/work/git/uyuni-docs
+API=~/work/git/uyuni-docs-api
+DOCSERV=~/work/git/docserv-external-tree-suma
+----
+
+NOTE: In fish, use `set BRANCH manager-5.1-MU-5.1.6` and so on.
+
+Naming `BRANCH`: use `manager-<VERSION>-MU-<x.y.z>` for a new maintenance update. When refreshing docs for an MU that already shipped, follow the existing patch precedent instead — for example `manager-5.1.4-patch` or `manager-5.1.4-font-patch`.
+
+
+== Prepare the source
+
+[source,bash]
+----
+cd $SRC
+git fetch origin
+git checkout manager-$VERSION && git pull
+----
+
+Build directly from `manager-$VERSION`. Since the toolchain migration no per-MU source branch is created in `uyuni-docs` — 5.1.4 and 5.1.5 were both published this way.
+
+[WARNING]
+====
+Do not branch from the `manager-5.1-MU-*` branches in `uyuni-docs`. They are pre-migration leftovers still on the Makefile toolchain, and some of them still receive Weblate commits, which makes them look active.
+
+Do not create a new `manager-<VERSION>-MU-*` branch there either. `.github/workflows/build_and_archive_release_docs.yml` triggers on that name pattern and runs `task obs:mlm`, producing OBS package artifacts that an online publish does not need.
+====
+
+Verify in `config.yml`:
+
+* `products.mlm.asciidoc.attributes.productnumber` matches `VERSION`
+* `currentversion` is empty
+* `productchartversion` matches the release
+* `outputs.mlm-dsc.site.url` ends in `/multi-linux-manager/<VERSION>/`
+
+Commit and push any version bumps.
+
+
+== Build the HTML and PDFs
+
+[source,bash]
+----
+task container:pull
+task clean
+task container:publish:dsc
+----
+
+`task container:publish:dsc` chains `draft:mlm-dsc`, `pdf:mlm`, `pdf-collect:mlm` and `pdf-zip:mlm`. Append `LANGUAGES=en` to any task to limit the languages while testing. Drop the `container:` prefix to use a local toolchain instead.
+
+[WARNING]
+====
+`task clean` matters. `draft:mlm-dsc` and `draft:uyuni-website` both write into `build/{lang}/` as different components, so a stale build tree ships the Uyuni component into the SUMA docserv tree.
+====
+
+Output:
+
+.**build/**
+----
+build/{lang}/          HTML + suse-multi-linux-manager-docs_{lang}-pdf.zip
+build/pdf/{lang}/      collected PDFs
+----
+
+This maps one-to-one onto the docserv layout. No reshuffling is needed.
+
+
+== Update content on GitLab.suse.de
+
+[source,bash]
+----
+cd $DOCSERV
+git checkout master && git pull
+git checkout -b $BRANCH
+----
+
+Sync from the build tree:
+
+[source,bash]
+----
+cd $SRC
+rsync -a --delete build/en build/ja build/ko build/zh_CN build/pdf \
+  $DOCSERV/$VERSION/
+----
+
+Use `rsync --delete`, not `cp -a`. A plain copy merges into the existing tree, so pages deleted or renamed since the last publish stay live on D.S.C with no signal.
+
+No trailing slash on the sources — `build/en` syncs the directory itself to `$VERSION/en/`, whereas `build/en/` would splat its contents into `$VERSION/`. `--delete` only applies within the directories being transferred, so `$VERSION/api/` and `$VERSION/database/` are left alone.
+
+[CAUTION]
+====
+Do not collapse this to `rsync -a --delete build/ $DOCSERV/$VERSION/`. That form deletes `api/` and `database/`, since neither exists under `build/`.
+====
+
+Check `git status`. Expect changes confined to `$VERSION/{en,ja,ko,zh_CN,pdf}` with no deletions. Then commit and open the merge request:
+
+[source,bash]
+----
+cd $DOCSERV
+git add $VERSION
+git commit -m "Content update for $BRANCH"
+glab mr create --fill --yes --target-branch master --remove-source-branch
+----
+
+`--fill` takes the title and description from the commit and implies `--push`, so the branch is pushed for you.
+
+No approval is required. Merge immediately:
+
+[source,bash]
+----
+glab mr merge --yes --auto-merge=false -d
+----
+
+NOTE: `--auto-merge` defaults to true, which only queues the merge behind a pipeline. Pass `=false` to merge right away.
+
+
+== Update the API documentation
+
+Skip this section and the next if the API content is unchanged.
+
+`uyuni-docs-api` migrated to the same toolchain. Use the `manager-$VERSION` branch, which is already configured for the right version.
+
+[source,bash]
+----
+cd $API
+git fetch origin
+git checkout -b manager-$VERSION-content-update origin/manager-$VERSION
+----
+
+Grab the latest `spacewalk-java-apidoc-sources` RPM:
+
+* MLM 5.1: https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/5.1/SLE_15_SP7/noarch/
+* SUMA 5.0: https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/5.0/SLE_15_SP6/noarch/
+* SUMA 4.3: https://download.suse.de/ibs/Devel:/Galaxy:/Manager:/4.3/SLE_15_SP5/noarch/
+
+Unpack it and copy the contents of the `asciidoc` directory into `modules/api/pages/`, then:
+
+[source,bash]
+----
+task gen
+task container:publish:mlm
+----
+
+`task gen` regenerates `nav-api-guide.adoc` from `apilist.adoc` and writes `antora.yml` from `config.yml`. The manual `apilist.adoc` comparison and the `antora.yml` product-commenting step from the old procedure are both gone, along with the index-not-found troubleshooting they caused.
+
+Commit, push, and merge into `manager-$VERSION`.
+
+
+== Prepare the API merge request for D.S.C
+
+[source,bash]
+----
+cd $DOCSERV
+git checkout master && git pull
+git checkout -b $BRANCH-api
+
+rsync -a --delete $API/build/en/ $DOCSERV/$VERSION/api/
+
+git add $VERSION/api
+git commit -m "API update for $BRANCH"
+glab mr create --fill --yes --target-branch master --remove-source-branch
+glab mr merge --yes --auto-merge=false -d
+----
+
+The API build output at `build/en/` already contains the `pdf/` subdirectory, so it maps directly onto `$VERSION/api/`.
+
+
+== Update the database schema docs
+
+Skip if the schema is unchanged.
+
+. Log in to *build.suse.de* and go to the project of interest:
++
+* link:https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/susemanager-docs_en[MLM 5.1]
+* link:https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/susemanager-docs_en[SUMA 5.0]
+* link:https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/susemanager-docs_en[SUMA 4.3]
+
+. Download `reportdb-schema-docs.tar.xz` and unpack it.
+
+. Sync it in and open the merge request:
++
+[source,bash]
+----
+cd $DOCSERV
+git checkout master && git pull
+git checkout -b $BRANCH-dbschema
+
+rsync -a --delete <extracted-dir>/ $DOCSERV/$VERSION/database/schema/
+
+git add $VERSION/database
+git commit -m "DB schema update for $BRANCH"
+glab mr create --fill --yes --target-branch master --remove-source-branch
+glab mr merge --yes --auto-merge=false -d
+----
+
+
+== Inform release managers
+
+Once the content, API and database schema MRs are merged with master, inform the release managers that the documentation has been merged to DocServ.
+
+Release managers make the sync request to the SUSE Documentation team when they are ready to release to the public.
+
+
+== Known issues
+
+The "Download the complete set of PDFs" link on the docs landing page is hardcoded to English in `en/modules/ROOT/pages/index.adoc`. The `ja`, `ko` and `zh` trees ship no `ROOT` module, so `task stage-content` falls back to the English page for every language. Each language therefore links to `..._en-pdf.zip` while shipping its own `..._{lang}-pdf.zip` alongside it, and the link 404s.
+
+This predates the migration — the legacy Makefile had the same hardcoded string — and is currently live on D.S.C.
+
+
+== Navigation
+
+. Legacy procedure: link:Publishing-to-documentation.suse.com[Publishing to documentation.suse.com (D.S.C)]
+. Up: For more topics on building documentation, see link:Building-documentation[Building documentation]
