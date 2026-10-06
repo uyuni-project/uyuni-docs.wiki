@@ -77,8 +77,6 @@ Publishing requires up to three merge requests on link:https://gitlab.suse.de/su
 
 Set these variables in your shell before you run the publishing commands:
 
-[role=procedure]
-_____
 [source,bash]
 ----
 VERSION=5.1                                    # Product version on DocServ
@@ -87,15 +85,12 @@ SRC=~/work/git/uyuni-docs
 API=~/work/git/uyuni-docs-api
 DOCSERV=~/work/git/docserv-external-tree-suma
 ----
-_____
 
 For a new maintenance update, name `BRANCH` as `manager-<VERSION>-MU-<x.y.z>`. For a documentation update to an existing maintenance update, use a patch suffix such as `manager-5.1.4-patch`.
 
 
 == Prepare the source repository
 
-[role=procedure]
-_____
 . Change to the repository directory and check out the target version branch:
 +
 [source,bash]
@@ -113,7 +108,6 @@ git checkout manager-$VERSION && git pull
 * `outputs.mlm-dsc.site.url` ends with `/multi-linux-manager/<VERSION>/`.
 
 . Commit and push version updates if you made changes.
-_____
 
 [WARNING]
 ====
@@ -125,8 +119,6 @@ Do not create a branch named `manager-<VERSION>-MU-*` in `uyuni-docs`. This bran
 
 == Build HTML and PDF files
 
-[role=procedure]
-_____
 . Pull the container image, clean previous build artifacts, and run the publish task:
 +
 [source,bash]
@@ -137,7 +129,6 @@ task container:publish:dsc
 ----
 +
 NOTE: To test a single language, add `LANGUAGES=en` to the task command. To use a local toolchain instead of a container, remove the `container:` prefix.
-_____
 
 [WARNING]
 ====
@@ -155,8 +146,6 @@ build/pdf/{lang}/      Individual PDF files
 
 == Update content on DocServ
 
-[role=procedure]
-_____
 . Check out a new branch in your DocServ repository clone:
 +
 [source,bash]
@@ -190,7 +179,6 @@ git push -u origin $BRANCH
 . Open a merge request against `master` on link:https://gitlab.suse.de/susedoc/docserv-external-tree-suma[GitLab].
 
 . Merge the merge request when ready. Approval is not required.
-_____
 
 [CAUTION]
 ====
@@ -213,8 +201,6 @@ glab mr merge --yes --auto-merge=false -d
 
 Skip this section if the API documentation has not changed.
 
-[role=procedure]
-_____
 . Check out a working branch in the `uyuni-docs-api` repository:
 +
 [source,bash]
@@ -241,13 +227,10 @@ task container:publish:mlm
 ----
 
 . Commit, push, and merge your changes into `manager-$VERSION`.
-_____
 
 
 == Create DocServ merge request for API
 
-[role=procedure]
-_____
 . Check out a branch for the API update in the DocServ repository:
 +
 [source,bash]
@@ -274,7 +257,6 @@ git push -u origin $BRANCH-api
 ----
 
 . Create and merge the merge request on GitLab.
-_____
 
 [TIP]
 ====
@@ -292,8 +274,6 @@ glab mr merge --yes --auto-merge=false -d
 
 Skip this section if the database schema has not changed.
 
-[role=procedure]
-_____
 . Open *build.suse.de* and navigate to the target package:
 +
 * MLM 5.1: link:https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/susemanager-docs_en[Devel:Galaxy:Manager:5.1/susemanager-docs_en]
@@ -328,7 +308,6 @@ git push -u origin $BRANCH-dbschema
 ----
 
 . Create and merge the merge request on GitLab.
-_____
 
 [TIP]
 ====
